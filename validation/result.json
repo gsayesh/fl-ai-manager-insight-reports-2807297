@@ -1,0 +1,523 @@
+{
+ "window": {
+  "from": "2026-11-16T07:00:00+11:00",
+  "to": "2026-11-27T07:00:00+11:00",
+  "runs": 10,
+  "cadence": "daily 07:00"
+ },
+ "tracked_delays": 20,
+ "flagged_before_due": 20,
+ "recall": 1.0,
+ "flagged_items": 31,
+ "flagged_and_late": 26,
+ "precision": 0.839,
+ "median_lead_days": 2.0,
+ "actionable_rate": 1.0,
+ "acceptance": {
+  "target_recall": 0.9,
+  "passed": true
+ },
+ "missed": [],
+ "false_alarms": [
+  "AAW-185",
+  "AAW-186",
+  "bitebuys/marketplace#187",
+  "bitebuys/marketplace#188",
+  "rlw/web#157"
+ ],
+ "per_run": [
+  {
+   "run": "2026-11-16T07:00:00+11:00",
+   "issue_findings": 7,
+   "all_findings": 14
+  },
+  {
+   "run": "2026-11-17T07:00:00+11:00",
+   "issue_findings": 7,
+   "all_findings": 14
+  },
+  {
+   "run": "2026-11-18T07:00:00+11:00",
+   "issue_findings": 5,
+   "all_findings": 11
+  },
+  {
+   "run": "2026-11-19T07:00:00+11:00",
+   "issue_findings": 5,
+   "all_findings": 11
+  },
+  {
+   "run": "2026-11-20T07:00:00+11:00",
+   "issue_findings": 9,
+   "all_findings": 15
+  },
+  {
+   "run": "2026-11-23T07:00:00+11:00",
+   "issue_findings": 12,
+   "all_findings": 18
+  },
+  {
+   "run": "2026-11-24T07:00:00+11:00",
+   "issue_findings": 15,
+   "all_findings": 22
+  },
+  {
+   "run": "2026-11-25T07:00:00+11:00",
+   "issue_findings": 17,
+   "all_findings": 24
+  },
+  {
+   "run": "2026-11-26T07:00:00+11:00",
+   "issue_findings": 15,
+   "all_findings": 22
+  },
+  {
+   "run": "2026-11-27T07:00:00+11:00",
+   "issue_findings": 14,
+   "all_findings": 21
+  }
+ ],
+ "items": [
+  {
+   "ref": "DL-01",
+   "team": "AutoAuctionsWeekly",
+   "issue": "AAW-177",
+   "summary": "Seller listing photo uploader v2",
+   "category": "Blocked by dependency",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-23T07:00",
+   "lead_days": 5.0,
+   "signals": [
+    "blocked",
+    "model_risk"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-23T07:00:00+11:00",
+    "action": "Check AAW-177 at stand-up: the risk model scores it 86% likely to slip (work left vs days left).",
+    "owner": "Priya Raman",
+    "due": "Mon 23 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-02",
+   "team": "AutoAuctionsWeekly",
+   "issue": "AAW-178",
+   "summary": "Auction results archive page: fix timeout under load",
+   "category": "Stalled - assignee pulled to incidents",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-24T07:00",
+   "lead_days": 4.0,
+   "signals": [
+    "due_risk",
+    "model_risk",
+    "stale"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-24T07:00:00+11:00",
+    "action": "Check AAW-178 at stand-up: the risk model scores it 88% likely to slip (work left vs days left).",
+    "owner": "Priya Raman",
+    "due": "Tue 24 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-03",
+   "team": "AutoAuctionsWeekly",
+   "issue": "AAW-179",
+   "summary": "Bid increment rules for reserve auctions",
+   "category": "Underestimated",
+   "due_date": "2026-11-26",
+   "flagged": true,
+   "first_flag": "2026-11-25T07:00",
+   "lead_days": 2.0,
+   "signals": [
+    "overrun"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-25T07:00:00+11:00",
+    "action": "Re-estimate AAW-179 (33.2h logged vs 23.5h estimated) and agree a cut line with Tom Whitfield.",
+    "owner": "Mateo Silva",
+    "due": "Thu 26 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-04",
+   "team": "AutoAuctionsWeekly",
+   "issue": "AAW-180",
+   "summary": "Reserve price reveal animation: fix timeout under load",
+   "category": "Waiting for code review",
+   "due_date": "2026-11-26",
+   "flagged": true,
+   "first_flag": "2026-11-26T07:00",
+   "lead_days": 1.0,
+   "signals": [
+    "review_wait"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-26T07:00:00+11:00",
+    "action": "Assign a second reviewer to AAW-180 (waiting 2.1 days) and hold the 24-hour review SLA.",
+    "owner": "Priya Raman",
+    "due": "Thu 26 Nov, 12:00"
+   }
+  },
+  {
+   "ref": "DL-05",
+   "team": "AutoAuctionsWeekly",
+   "issue": "AAW-181",
+   "summary": "Mobile bid sheet redesign",
+   "category": "Started too late",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-19T07:00",
+   "lead_days": 7.0,
+   "signals": [
+    "due_risk",
+    "model_risk"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-19T07:00:00+11:00",
+    "action": "Check AAW-181 at stand-up: the risk model scores it 71% likely to slip (work left vs days left).",
+    "owner": "Priya Raman",
+    "due": "Thu 19 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-06",
+   "team": "BusinessesForSaleWeekly",
+   "issue": "BFS-165",
+   "summary": "Price history chart",
+   "category": "Stalled - assignee pulled to incidents",
+   "due_date": "2026-11-20",
+   "flagged": true,
+   "first_flag": "2026-11-19T07:00",
+   "lead_days": 2.0,
+   "signals": [
+    "due_risk",
+    "model_risk",
+    "overdue",
+    "stale"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-19T07:00:00+11:00",
+    "action": "Check BFS-165 at stand-up: the risk model scores it 89% likely to slip (work left vs days left).",
+    "owner": "Grace O'Neill",
+    "due": "Thu 19 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-07",
+   "team": "BusinessesForSaleWeekly",
+   "issue": "BFS-166",
+   "summary": "Premium listing upgrade checkout (part 2)",
+   "category": "Underestimated",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-20T07:00",
+   "lead_days": 6.0,
+   "signals": [
+    "due_risk"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-20T07:00:00+11:00",
+    "action": "BFS-166 needs about 6.8 days but 6 remain before Fri 27 Nov: start it now with a pair, or move the due date.",
+    "owner": "Daniel Kovac",
+    "due": "Fri 20 Nov, 17:00"
+   }
+  },
+  {
+   "ref": "DL-08",
+   "team": "BusinessesForSaleWeekly",
+   "issue": "BFS-167",
+   "summary": "Listing expiry reminders: monitoring & alerts",
+   "category": "Started too late",
+   "due_date": "2026-11-26",
+   "flagged": true,
+   "first_flag": "2026-11-19T07:00",
+   "lead_days": 6.0,
+   "signals": [
+    "due_risk"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-19T07:00:00+11:00",
+    "action": "BFS-167 needs about 6.6 days but 6 remain before Thu 26 Nov: start it now with a pair, or move the due date.",
+    "owner": "Daniel Kovac",
+    "due": "Thu 19 Nov, 17:00"
+   }
+  },
+  {
+   "ref": "DL-09",
+   "team": "BusinessesForSaleWeekly",
+   "issue": "BFS-168",
+   "summary": "Search filters: industry & turnover",
+   "category": "Blocked by dependency",
+   "due_date": "2026-11-26",
+   "flagged": true,
+   "first_flag": "2026-11-20T07:00",
+   "lead_days": 5.0,
+   "signals": [
+    "blocked",
+    "due_risk"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-20T07:00:00+11:00",
+    "action": "Unblock BFS-168: chase OPS-88 with its owner and agree an unblock date; escalate if no date by Fri 20 Nov 15:00.",
+    "owner": "Grace O'Neill",
+    "due": "Fri 20 Nov, 15:00"
+   }
+  },
+  {
+   "ref": "DL-10",
+   "team": "BusinessesForSaleWeekly",
+   "issue": "BFS-169",
+   "summary": "Map view for listings",
+   "category": "Failed QA / reopened",
+   "due_date": "2026-11-26",
+   "flagged": true,
+   "first_flag": "2026-11-25T07:00",
+   "lead_days": 2.0,
+   "signals": [
+    "overrun",
+    "reopened"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-25T07:00:00+11:00",
+    "action": "Root-cause the QA failure on BFS-169 with QA and Ben Carter; add the missing test before re-review.",
+    "owner": "Ben Carter",
+    "due": "Thu 26 Nov, 12:00"
+   }
+  },
+  {
+   "ref": "DL-11",
+   "team": "BiteBuys",
+   "issue": "bitebuys/marketplace#182",
+   "summary": "Allergen filter: test coverage",
+   "category": "Underestimated",
+   "due_date": "2026-11-25",
+   "flagged": true,
+   "first_flag": "2026-11-24T07:00",
+   "lead_days": 2.0,
+   "signals": [
+    "model_risk",
+    "overrun"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-24T07:00:00+11:00",
+    "action": "Check BITE#182 at stand-up: the risk model scores it 91% likely to slip (work left vs days left).",
+    "owner": "Marco Rossi",
+    "due": "Tue 24 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-12",
+   "team": "BiteBuys",
+   "issue": "bitebuys/marketplace#183",
+   "summary": "Courier hand-off QR codes",
+   "category": "Blocked by dependency",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-26T07:00",
+   "lead_days": 2.0,
+   "signals": [
+    "blocked"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-26T07:00:00+11:00",
+    "action": "Unblock BITE#183: chase the blocking dependency with its owner and agree an unblock date; escalate if no date by Thu 26 Nov 15:00.",
+    "owner": "Marco Rossi",
+    "due": "Thu 26 Nov, 15:00"
+   }
+  },
+  {
+   "ref": "DL-13",
+   "team": "BiteBuys",
+   "issue": "bitebuys/marketplace#184",
+   "summary": "Menu import from CSV",
+   "category": "Failed QA / reopened",
+   "due_date": "2026-11-23",
+   "flagged": true,
+   "first_flag": "2026-11-23T07:00",
+   "lead_days": 1.0,
+   "signals": [
+    "overdue",
+    "overrun",
+    "reopened"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-23T07:00:00+11:00",
+    "action": "Root-cause the QA failure on BITE#184 with QA and Ravi Patel; add the missing test before re-review.",
+    "owner": "Ravi Patel",
+    "due": "Tue 24 Nov, 12:00"
+   }
+  },
+  {
+   "ref": "DL-14",
+   "team": "BiteBuys",
+   "issue": "bitebuys/marketplace#185",
+   "summary": "Seller storefront themes",
+   "category": "Waiting for code review",
+   "due_date": "2026-11-23",
+   "flagged": true,
+   "first_flag": "2026-11-23T07:00",
+   "lead_days": 1.0,
+   "signals": [
+    "overdue",
+    "review_wait"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-23T07:00:00+11:00",
+    "action": "Assign a second reviewer to BITE#185 (waiting 1.5 days) and hold the 24-hour review SLA.",
+    "owner": "Marco Rossi",
+    "due": "Mon 23 Nov, 12:00"
+   }
+  },
+  {
+   "ref": "DL-15",
+   "team": "BiteBuys",
+   "issue": "bitebuys/marketplace#186",
+   "summary": "Delivery slot picker: test coverage",
+   "category": "External outage on due date",
+   "due_date": "2026-11-20",
+   "flagged": true,
+   "first_flag": "2026-11-18T07:00",
+   "lead_days": 3.0,
+   "signals": [
+    "blocked",
+    "model_risk",
+    "overdue"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-18T07:00:00+11:00",
+    "action": "Check BITE#186 at stand-up: the risk model scores it 65% likely to slip (work left vs days left).",
+    "owner": "Marco Rossi",
+    "due": "Wed 18 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-16",
+   "team": "RugbyLeagueWeekly",
+   "issue": "rlw/web#152",
+   "summary": "Video highlights carousel: fix timeout under load",
+   "category": "Stalled - assignee pulled to incidents",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-26T07:00",
+   "lead_days": 2.0,
+   "signals": [
+    "due_risk",
+    "model_risk"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-26T07:00:00+11:00",
+    "action": "Check RLW#152 at stand-up: the risk model scores it 71% likely to slip (work left vs days left).",
+    "owner": "Sam Taylor",
+    "due": "Thu 26 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-17",
+   "team": "RugbyLeagueWeekly",
+   "issue": "rlw/web#153",
+   "summary": "Article paywall metering",
+   "category": "Started too late",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-16T07:00",
+   "lead_days": 10.0,
+   "signals": [
+    "due_risk",
+    "model_risk"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-16T07:00:00+11:00",
+    "action": "Check RLW#153 at stand-up: the risk model scores it 74% likely to slip (estimate).",
+    "owner": "Sam Taylor",
+    "due": "Mon 16 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-18",
+   "team": "RugbyLeagueWeekly",
+   "issue": "rlw/web#154",
+   "summary": "Match report template",
+   "category": "Waiting for code review",
+   "due_date": "2026-11-24",
+   "flagged": true,
+   "first_flag": "2026-11-24T07:00",
+   "lead_days": 1.0,
+   "signals": [
+    "overdue",
+    "review_wait"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-24T07:00:00+11:00",
+    "action": "Assign a second reviewer to RLW#154 (waiting 1.6 days) and hold the 24-hour review SLA.",
+    "owner": "Sam Taylor",
+    "due": "Tue 24 Nov, 12:00"
+   }
+  },
+  {
+   "ref": "DL-19",
+   "team": "RugbyLeagueWeekly",
+   "issue": "rlw/web#155",
+   "summary": "Tipping competition leaderboard: test coverage",
+   "category": "Underestimated",
+   "due_date": "2026-11-23",
+   "flagged": true,
+   "first_flag": "2026-11-20T07:00",
+   "lead_days": 2.0,
+   "signals": [
+    "model_risk",
+    "overdue",
+    "overrun"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-20T07:00:00+11:00",
+    "action": "Check RLW#155 at stand-up: the risk model scores it 96% likely to slip (work left vs days left).",
+    "owner": "Sam Taylor",
+    "due": "Fri 20 Nov, 10:00"
+   }
+  },
+  {
+   "ref": "DL-20",
+   "team": "RugbyLeagueWeekly",
+   "issue": "rlw/web#156",
+   "summary": "Push alerts for team news: test coverage",
+   "category": "Blocked by dependency",
+   "due_date": "2026-11-27",
+   "flagged": true,
+   "first_flag": "2026-11-24T07:00",
+   "lead_days": 4.0,
+   "signals": [
+    "blocked"
+   ],
+   "action_with_owner": true,
+   "first_action": {
+    "run": "2026-11-24T07:00:00+11:00",
+    "action": "Unblock RLW#156: chase the blocking dependency with its owner and agree an unblock date; escalate if no date by Tue 24 Nov 15:00.",
+    "owner": "Sam Taylor",
+    "due": "Tue 24 Nov, 15:00"
+   }
+  }
+ ],
+ "generated": "2026-12-06T09:27:29+05:30"
+}

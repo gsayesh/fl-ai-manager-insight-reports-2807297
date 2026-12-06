@@ -1,0 +1,618 @@
+date,person,project,issue,hours,note
+2026-08-24,Isaac Hughes,rlw/web,#102,1.50,Live match centre scores feed: analytics
+2026-08-24,Jack Murphy,rlw/web,#103,4.50,Podcast episode pages: fix Safari layout
+2026-08-24,Mia Johnson,bitebuys/marketplace,#113,6.00,Courier hand-off QR codes: analytics eve
+2026-08-24,Noah Williams,bitebuys/marketplace,#105,6.00,Order tracking push notifications
+2026-08-24,Ravi Patel,bitebuys/marketplace,#109,2.00,Seller onboarding KYC
+2026-08-24,Zara Ahmed,bitebuys/marketplace,#101,1.25,Kitchen display app sync: fix duplicate 
+2026-08-24,Zara Ahmed,bitebuys/marketplace,#106,2.25,Search: cuisine facets
+2026-08-24,Zara Ahmed,bitebuys/marketplace,#111,1.00,Seller payout schedule: fix wrong totals
+2026-08-25,Isaac Hughes,rlw/web,#102,1.75,Live match centre scores feed: analytics
+2026-08-25,Jack Murphy,rlw/web,#103,7.00,Podcast episode pages: fix Safari layout
+2026-08-25,Mia Johnson,bitebuys/marketplace,#108,4.00,Refund workflow: monitoring & alerts
+2026-08-25,Mia Johnson,bitebuys/marketplace,#113,5.50,Courier hand-off QR codes: analytics eve
+2026-08-25,Noah Williams,bitebuys/marketplace,#105,5.75,Order tracking push notifications
+2026-08-25,Ravi Patel,bitebuys/marketplace,#109,6.25,Seller onboarding KYC
+2026-08-25,Zara Ahmed,bitebuys/marketplace,#101,7.50,Kitchen display app sync: fix duplicate 
+2026-08-25,Zara Ahmed,bitebuys/marketplace,#106,5.75,Search: cuisine facets
+2026-08-25,Zara Ahmed,bitebuys/marketplace,#111,5.50,Seller payout schedule: fix wrong totals
+2026-09-02,Ravi Patel,bitebuys/marketplace,,1.50,Team offsite prep
+2026-08-26,Ella Wilson,rlw/web,#101,5.00,Comment moderation queue
+2026-08-26,Jack Murphy,rlw/web,#103,6.50,Podcast episode pages: fix Safari layout
+2026-08-26,Mia Johnson,bitebuys/marketplace,#103,2.50,Seller ratings & reviews
+2026-08-26,Mia Johnson,bitebuys/marketplace,#108,7.25,Refund workflow: monitoring & alerts
+2026-08-26,Noah Williams,bitebuys/marketplace,#105,5.75,Order tracking push notifications
+2026-08-26,Noah Williams,bitebuys/marketplace,#110,4.00,Basket recovery emails
+2026-08-26,Zara Ahmed,bitebuys/marketplace,#101,6.00,Kitchen display app sync: fix duplicate 
+2026-08-26,Zara Ahmed,bitebuys/marketplace,#106,4.75,Search: cuisine facets
+2026-08-26,Zara Ahmed,bitebuys/marketplace,#111,6.50,Seller payout schedule: fix wrong totals
+2026-08-27,Ella Wilson,rlw/web,#101,5.50,Comment moderation queue
+2026-08-27,Jack Murphy,rlw/web,#103,5.75,Podcast episode pages: fix Safari layout
+2026-08-27,Jack Murphy,rlw/web,#109,5.25,Fixture calendar export (ICS)
+2026-08-27,Lucas Martin,bitebuys/marketplace,#102,4.25,Group order links
+2026-08-27,Mia Johnson,bitebuys/marketplace,#103,4.75,Seller ratings & reviews
+2026-08-27,Noah Williams,bitebuys/marketplace,#105,4.25,Order tracking push notifications
+2026-08-27,Noah Williams,bitebuys/marketplace,#110,7.25,Basket recovery emails
+2026-08-27,Zara Ahmed,bitebuys/marketplace,#101,3.50,Kitchen display app sync: fix duplicate 
+2026-08-27,Zara Ahmed,bitebuys/marketplace,#111,7.25,Seller payout schedule: fix wrong totals
+2026-08-28,Ella Wilson,rlw/web,#101,6.00,Comment moderation queue
+2026-08-28,Ella Wilson,rlw/web,#104,5.25,Injury list widget: monitoring & alerts
+2026-08-28,Isaac Hughes,rlw/web,#102,0.50,Live match centre scores feed: analytics
+2026-08-28,Isaac Hughes,rlw/web,#108,1.75,Newsletter signup A/B test: fix Safari l
+2026-08-28,Jack Murphy,rlw/web,#103,2.25,Podcast episode pages: fix Safari layout
+2026-08-28,Jack Murphy,rlw/web,#109,2.25,Fixture calendar export (ICS)
+2026-08-28,Lucas Martin,bitebuys/marketplace,#102,7.00,Group order links
+2026-08-28,Lucas Martin,bitebuys/marketplace,#107,2.25,Promo codes engine
+2026-08-28,Lucas Martin,bitebuys/marketplace,#112,1.00,Allergen filter: analytics events
+2026-08-28,Mia Johnson,bitebuys/marketplace,#103,1.25,Seller ratings & reviews
+2026-08-28,Noah Williams,bitebuys/marketplace,#110,7.00,Basket recovery emails
+2026-08-28,Ravi Patel,bitebuys/marketplace,#104,3.50,Dietary badges on menu items
+2026-08-28,Zara Ahmed,bitebuys/marketplace,#101,5.50,Kitchen display app sync: fix duplicate 
+2026-08-28,Zara Ahmed,bitebuys/marketplace,#111,7.25,Seller payout schedule: fix wrong totals
+2026-08-31,Ella Wilson,rlw/web,#101,6.75,Comment moderation queue
+2026-08-31,Ella Wilson,rlw/web,#104,7.00,Injury list widget: monitoring & alerts
+2026-08-31,Ella Wilson,rlw/web,#107,5.75,Team pages SEO schema: monitoring & aler
+2026-08-31,Isaac Hughes,rlw/web,#102,3.25,Live match centre scores feed: analytics
+2026-08-31,Isaac Hughes,rlw/web,#105,2.25,Player stats comparison: fix timeout und
+2026-08-31,Isaac Hughes,rlw/web,#108,7.50,Newsletter signup A/B test: fix Safari l
+2026-08-31,Jack Murphy,rlw/web,#103,5.50,Podcast episode pages: fix Safari layout
+2026-08-31,Jack Murphy,rlw/web,#106,2.00,Club history timeline
+2026-08-31,Lucas Martin,bitebuys/marketplace,#102,7.50,Group order links
+2026-08-31,Lucas Martin,bitebuys/marketplace,#107,5.50,Promo codes engine
+2026-08-31,Lucas Martin,bitebuys/marketplace,#112,7.00,Allergen filter: analytics events
+2026-08-31,Noah Williams,bitebuys/marketplace,#110,1.00,Basket recovery emails
+2026-08-31,Ravi Patel,bitebuys/marketplace,#104,3.50,Dietary badges on menu items
+2026-08-31,Zara Ahmed,bitebuys/marketplace,#101,6.25,Kitchen display app sync: fix duplicate 
+2026-08-31,Zara Ahmed,bitebuys/marketplace,#111,5.25,Seller payout schedule: fix wrong totals
+2026-09-01,Ella Wilson,rlw/web,#101,7.00,Comment moderation queue
+2026-09-01,Ella Wilson,rlw/web,#104,5.50,Injury list widget: monitoring & alerts
+2026-09-01,Ella Wilson,rlw/web,#107,6.25,Team pages SEO schema: monitoring & aler
+2026-09-01,Isaac Hughes,rlw/web,#105,5.25,Player stats comparison: fix timeout und
+2026-09-01,Isaac Hughes,rlw/web,#108,6.00,Newsletter signup A/B test: fix Safari l
+2026-09-01,Jack Murphy,rlw/web,#103,6.25,Podcast episode pages: fix Safari layout
+2026-09-01,Jack Murphy,rlw/web,#106,6.50,Club history timeline
+2026-09-01,Lucas Martin,bitebuys/marketplace,#102,2.75,Group order links
+2026-09-01,Lucas Martin,bitebuys/marketplace,#112,6.25,Allergen filter: analytics events
+2026-09-01,Zara Ahmed,bitebuys/marketplace,#101,5.00,Kitchen display app sync: fix duplicate 
+2026-09-02,Ella Wilson,rlw/web,#101,7.00,Comment moderation queue
+2026-09-02,Ella Wilson,rlw/web,#104,1.50,Injury list widget: monitoring & alerts
+2026-09-02,Ella Wilson,rlw/web,#107,2.50,Team pages SEO schema: monitoring & aler
+2026-09-02,Isaac Hughes,rlw/web,#105,3.50,Player stats comparison: fix timeout und
+2026-09-02,Isaac Hughes,rlw/web,#108,4.50,Newsletter signup A/B test: fix Safari l
+2026-09-02,Jack Murphy,rlw/web,#103,2.75,Podcast episode pages: fix Safari layout
+2026-09-02,Jack Murphy,rlw/web,#106,3.25,Club history timeline
+2026-09-02,Ravi Patel,bitebuys/marketplace,#114,4.50,Menu import from CSV
+2026-09-03,Ella Wilson,rlw/web,#101,7.50,Comment moderation queue
+2026-09-04,Ella Wilson,rlw/web,#101,5.75,Comment moderation queue
+2026-09-07,Ella Wilson,rlw/web,#101,6.25,Comment moderation queue
+2026-09-07,Jack Murphy,rlw/web,#112,4.75,Video highlights carousel
+2026-09-07,Lucas Martin,bitebuys/marketplace,#122,5.00,Courier hand-off QR codes: test coverage
+2026-09-07,Ravi Patel,bitebuys/marketplace,#119,4.25,Basket recovery emails
+2026-09-08,Ella Wilson,rlw/web,#101,6.75,Comment moderation queue
+2026-09-08,Ella Wilson,rlw/web,#110,1.50,Newsletter signup A/B test: fix timeout 
+2026-09-08,Isaac Hughes,rlw/web,#111,5.75,Fixture calendar export (ICS)
+2026-09-08,Jack Murphy,rlw/web,#112,5.75,Video highlights carousel
+2026-09-08,Mia Johnson,bitebuys/marketplace,#118,1.50,Seller onboarding KYC
+2026-09-08,Mia Johnson,bitebuys/marketplace,#123,1.50,Menu import from CSV
+2026-09-08,Noah Williams,bitebuys/marketplace,#120,0.75,Seller payout schedule: fix timeout unde
+2026-09-08,Ravi Patel,bitebuys/marketplace,#119,6.50,Basket recovery emails
+2026-09-08,Ravi Patel,bitebuys/marketplace,#124,1.00,Seller storefront themes: fix wrong tota
+2026-09-09,Ella Wilson,rlw/web,#101,3.25,Comment moderation queue
+2026-09-09,Ella Wilson,rlw/web,#110,6.25,Newsletter signup A/B test: fix timeout 
+2026-09-09,Isaac Hughes,rlw/web,#114,2.75,Match report template
+2026-09-09,Isaac Hughes,rlw/web,#114,0.50,Match report template
+2026-09-09,Jack Murphy,rlw/web,#112,7.25,Video highlights carousel
+2026-09-09,Mia Johnson,bitebuys/marketplace,#118,6.25,Seller onboarding KYC
+2026-09-09,Mia Johnson,bitebuys/marketplace,#123,6.00,Menu import from CSV
+2026-09-09,Noah Williams,bitebuys/marketplace,#120,5.75,Seller payout schedule: fix timeout unde
+2026-09-09,Ravi Patel,bitebuys/marketplace,#119,6.50,Basket recovery emails
+2026-09-09,Ravi Patel,bitebuys/marketplace,#124,7.25,Seller storefront themes: fix wrong tota
+2026-09-09,Zara Ahmed,bitebuys/marketplace,#116,6.75,Promo codes engine: analytics events
+2026-09-10,Ella Wilson,rlw/web,#110,3.75,Newsletter signup A/B test: fix timeout 
+2026-09-10,Isaac Hughes,rlw/web,#114,7.25,Match report template
+2026-09-10,Jack Murphy,rlw/web,#112,5.25,Video highlights carousel
+2026-09-10,Lucas Martin,bitebuys/marketplace,#117,2.75,Refund workflow
+2026-09-10,Mia Johnson,bitebuys/marketplace,#118,2.25,Seller onboarding KYC
+2026-09-10,Mia Johnson,bitebuys/marketplace,#123,6.50,Menu import from CSV
+2026-09-10,Noah Williams,bitebuys/marketplace,#115,4.50,Search: cuisine facets: fix wrong totals
+2026-09-10,Noah Williams,bitebuys/marketplace,#120,6.50,Seller payout schedule: fix timeout unde
+2026-09-10,Ravi Patel,bitebuys/marketplace,#119,5.50,Basket recovery emails
+2026-09-10,Ravi Patel,bitebuys/marketplace,#124,3.25,Seller storefront themes: fix wrong tota
+2026-09-10,Zara Ahmed,bitebuys/marketplace,#116,6.50,Promo codes engine: analytics events
+2026-09-11,Ella Wilson,rlw/web,#110,5.00,Newsletter signup A/B test: fix timeout 
+2026-09-11,Isaac Hughes,rlw/web,#114,7.00,Match report template
+2026-09-11,Jack Murphy,rlw/web,#115,6.25,Tipping competition leaderboard: fix err
+2026-09-11,Lucas Martin,bitebuys/marketplace,#117,5.50,Refund workflow
+2026-09-11,Mia Johnson,bitebuys/marketplace,#123,6.25,Menu import from CSV
+2026-09-11,Noah Williams,bitebuys/marketplace,#115,0.50,Search: cuisine facets: fix wrong totals
+2026-09-11,Noah Williams,bitebuys/marketplace,#120,6.00,Seller payout schedule: fix timeout unde
+2026-09-11,Noah Williams,bitebuys/marketplace,#125,3.25,Delivery slot picker
+2026-09-11,Ravi Patel,bitebuys/marketplace,#119,7.25,Basket recovery emails
+2026-09-11,Zara Ahmed,bitebuys/marketplace,#116,6.25,Promo codes engine: analytics events
+2026-09-14,Ella Wilson,rlw/web,#110,6.50,Newsletter signup A/B test: fix timeout 
+2026-09-14,Isaac Hughes,rlw/web,#111,3.25,Fixture calendar export (ICS)
+2026-09-14,Isaac Hughes,rlw/web,#114,2.00,Match report template
+2026-09-14,Jack Murphy,rlw/web,#115,4.25,Tipping competition leaderboard: fix err
+2026-09-14,Lucas Martin,bitebuys/marketplace,#117,6.75,Refund workflow
+2026-09-14,Mia Johnson,bitebuys/marketplace,#123,7.25,Menu import from CSV
+2026-09-14,Noah Williams,bitebuys/marketplace,#120,7.50,Seller payout schedule: fix timeout unde
+2026-09-14,Noah Williams,bitebuys/marketplace,#125,1.00,Delivery slot picker
+2026-09-14,Ravi Patel,bitebuys/marketplace,#119,0.50,Basket recovery emails
+2026-09-14,Zara Ahmed,bitebuys/marketplace,#116,7.25,Promo codes engine: analytics events
+2026-09-14,Zara Ahmed,bitebuys/marketplace,#121,4.75,Allergen filter
+2026-09-15,Ella Wilson,rlw/web,#110,2.75,Newsletter signup A/B test: fix timeout 
+2026-09-15,Ella Wilson,rlw/web,#113,6.50,Article paywall metering
+2026-09-15,Lucas Martin,bitebuys/marketplace,#117,5.75,Refund workflow
+2026-09-15,Mia Johnson,bitebuys/marketplace,#123,6.75,Menu import from CSV
+2026-09-15,Noah Williams,bitebuys/marketplace,#120,7.00,Seller payout schedule: fix timeout unde
+2026-09-15,Zara Ahmed,bitebuys/marketplace,#116,6.50,Promo codes engine: analytics events
+2026-09-15,Zara Ahmed,bitebuys/marketplace,#121,5.75,Allergen filter
+2026-09-16,Ella Wilson,rlw/web,#113,5.75,Article paywall metering
+2026-09-16,Lucas Martin,bitebuys/marketplace,#117,6.25,Refund workflow
+2026-09-16,Mia Johnson,bitebuys/marketplace,#123,1.50,Menu import from CSV
+2026-09-16,Noah Williams,bitebuys/marketplace,#115,3.25,Search: cuisine facets: fix wrong totals
+2026-09-16,Noah Williams,bitebuys/marketplace,#120,2.75,Seller payout schedule: fix timeout unde
+2026-09-16,Zara Ahmed,bitebuys/marketplace,#116,6.50,Promo codes engine: analytics events
+2026-09-16,Zara Ahmed,bitebuys/marketplace,#121,2.50,Allergen filter
+2026-09-17,Ella Wilson,rlw/web,#113,2.00,Article paywall metering
+2026-09-17,Noah Williams,bitebuys/marketplace,#115,6.25,Search: cuisine facets: fix wrong totals
+2026-09-17,Zara Ahmed,bitebuys/marketplace,#116,4.50,Promo codes engine: analytics events
+2026-09-18,Noah Williams,bitebuys/marketplace,#115,5.25,Search: cuisine facets: fix wrong totals
+2026-09-21,Ella Wilson,rlw/web,#119,0.50,Ladder table auto-update
+2026-09-21,Isaac Hughes,rlw/web,#120,2.25,Comment moderation queue: analytics even
+2026-09-21,Isaac Hughes,rlw/web,#123,4.50,Injury list widget: fix duplicate notifi
+2026-09-21,Jack Murphy,rlw/web,#118,4.50,Push alerts for team news
+2026-09-21,Mia Johnson,bitebuys/marketplace,#133,2.75,Seller storefront themes
+2026-09-21,Zara Ahmed,bitebuys/marketplace,#126,1.75,Refund workflow: fix Safari layout break
+2026-09-22,Ella Wilson,rlw/web,#119,6.75,Ladder table auto-update
+2026-09-22,Isaac Hughes,rlw/web,#117,0.75,Tipping competition leaderboard: fix Saf
+2026-09-22,Isaac Hughes,rlw/web,#120,4.50,Comment moderation queue: analytics even
+2026-09-22,Isaac Hughes,rlw/web,#123,3.00,Injury list widget: fix duplicate notifi
+2026-09-22,Jack Murphy,rlw/web,#121,1.00,Live match centre scores feed: fix error
+2026-09-22,Jack Murphy,rlw/web,#124,5.00,Player stats comparison: fix Safari layo
+2026-09-22,Lucas Martin,bitebuys/marketplace,#127,4.25,Seller onboarding KYC: analytics events
+2026-09-22,Mia Johnson,bitebuys/marketplace,#133,6.25,Seller storefront themes
+2026-09-22,Noah Williams,bitebuys/marketplace,#130,6.00,Allergen filter: fix timeout under load
+2026-09-22,Ravi Patel,bitebuys/marketplace,#134,5.75,Delivery slot picker: analytics events
+2026-09-22,Zara Ahmed,bitebuys/marketplace,#126,7.00,Refund workflow: fix Safari layout break
+2026-09-23,Ella Wilson,rlw/web,#119,7.00,Ladder table auto-update
+2026-09-23,Ella Wilson,rlw/web,#122,5.50,Podcast episode pages: analytics events
+2026-09-23,Isaac Hughes,rlw/web,#117,3.00,Tipping competition leaderboard: fix Saf
+2026-09-23,Isaac Hughes,rlw/web,#120,1.50,Comment moderation queue: analytics even
+2026-09-23,Jack Murphy,rlw/web,#121,6.00,Live match centre scores feed: fix error
+2026-09-23,Jack Murphy,rlw/web,#124,6.25,Player stats comparison: fix Safari layo
+2026-09-23,Lucas Martin,bitebuys/marketplace,#127,5.25,Seller onboarding KYC: analytics events
+2026-09-23,Mia Johnson,bitebuys/marketplace,#133,5.75,Seller storefront themes
+2026-09-23,Noah Williams,bitebuys/marketplace,#130,5.50,Allergen filter: fix timeout under load
+2026-09-23,Ravi Patel,bitebuys/marketplace,#134,1.50,Delivery slot picker: analytics events
+2026-09-23,Zara Ahmed,bitebuys/marketplace,#126,6.75,Refund workflow: fix Safari layout break
+2026-09-24,Ella Wilson,rlw/web,#119,5.75,Ladder table auto-update
+2026-09-24,Ella Wilson,rlw/web,#122,1.50,Podcast episode pages: analytics events
+2026-09-24,Jack Murphy,rlw/web,#121,2.00,Live match centre scores feed: fix error
+2026-09-24,Jack Murphy,rlw/web,#124,7.50,Player stats comparison: fix Safari layo
+2026-09-24,Mia Johnson,bitebuys/marketplace,#133,5.50,Seller storefront themes
+2026-09-24,Noah Williams,bitebuys/marketplace,#130,6.75,Allergen filter: fix timeout under load
+2026-09-24,Noah Williams,bitebuys/marketplace,#135,1.00,Kitchen display app sync
+2026-09-24,Zara Ahmed,bitebuys/marketplace,#126,6.75,Refund workflow: fix Safari layout break
+2026-09-25,Ella Wilson,rlw/web,#119,7.50,Ladder table auto-update
+2026-09-25,Ella Wilson,rlw/web,#125,2.50,Club history timeline: fix wrong totals
+2026-09-25,Jack Murphy,rlw/web,#118,1.25,Push alerts for team news
+2026-09-25,Jack Murphy,rlw/web,#124,5.75,Player stats comparison: fix Safari layo
+2026-09-25,Mia Johnson,bitebuys/marketplace,#128,2.75,Basket recovery emails
+2026-09-25,Noah Williams,bitebuys/marketplace,#130,6.50,Allergen filter: fix timeout under load
+2026-09-25,Noah Williams,bitebuys/marketplace,#135,6.00,Kitchen display app sync
+2026-09-25,Zara Ahmed,bitebuys/marketplace,#126,1.00,Refund workflow: fix Safari layout break
+2026-09-28,Ella Wilson,rlw/web,#116,2.00,Match report template: test coverage
+2026-09-28,Ella Wilson,rlw/web,#119,6.25,Ladder table auto-update
+2026-09-28,Ella Wilson,rlw/web,#125,6.75,Club history timeline: fix wrong totals
+2026-09-28,Jack Murphy,rlw/web,#118,4.00,Push alerts for team news
+2026-09-28,Mia Johnson,bitebuys/marketplace,#128,5.75,Basket recovery emails
+2026-09-28,Noah Williams,bitebuys/marketplace,#130,6.75,Allergen filter: fix timeout under load
+2026-09-28,Noah Williams,bitebuys/marketplace,#135,1.50,Kitchen display app sync
+2026-09-28,Ravi Patel,bitebuys/marketplace,#129,3.25,Seller payout schedule
+2026-09-28,Zara Ahmed,bitebuys/marketplace,#126,5.50,Refund workflow: fix Safari layout break
+2026-09-29,Ella Wilson,rlw/web,#116,7.00,Match report template: test coverage
+2026-09-29,Ella Wilson,rlw/web,#119,6.50,Ladder table auto-update
+2026-09-29,Ella Wilson,rlw/web,#125,3.50,Club history timeline: fix wrong totals
+2026-09-29,Isaac Hughes,rlw/web,#117,6.50,Tipping competition leaderboard: fix Saf
+2026-09-29,Lucas Martin,bitebuys/marketplace,#132,3.25,Menu import from CSV
+2026-09-29,Mia Johnson,bitebuys/marketplace,#128,6.00,Basket recovery emails
+2026-09-29,Ravi Patel,bitebuys/marketplace,#129,3.75,Seller payout schedule
+2026-09-29,Zara Ahmed,bitebuys/marketplace,#126,6.75,Refund workflow: fix Safari layout break
+2026-09-29,Zara Ahmed,bitebuys/marketplace,#131,3.50,Courier hand-off QR codes: fix timeout u
+2026-09-30,Ella Wilson,rlw/web,#116,7.25,Match report template: test coverage
+2026-09-30,Ella Wilson,rlw/web,#119,6.75,Ladder table auto-update
+2026-09-30,Isaac Hughes,rlw/web,#117,6.00,Tipping competition leaderboard: fix Saf
+2026-09-30,Lucas Martin,bitebuys/marketplace,#132,0.50,Menu import from CSV
+2026-09-30,Mia Johnson,bitebuys/marketplace,#128,2.75,Basket recovery emails
+2026-09-30,Zara Ahmed,bitebuys/marketplace,#131,4.25,Courier hand-off QR codes: fix timeout u
+2026-10-01,Ella Wilson,rlw/web,#116,1.75,Match report template: test coverage
+2026-10-01,Ella Wilson,rlw/web,#119,5.75,Ladder table auto-update
+2026-10-01,Isaac Hughes,rlw/web,#117,4.00,Tipping competition leaderboard: fix Saf
+2026-10-02,Ella Wilson,rlw/web,#119,5.50,Ladder table auto-update
+2026-10-05,Ella Wilson,rlw/web,#119,7.00,Ladder table auto-update
+2026-10-05,Mia Johnson,bitebuys/marketplace,#143,2.75,Delivery slot picker
+2026-10-06,Ella Wilson,rlw/web,#119,5.75,Ladder table auto-update
+2026-10-06,Lucas Martin,bitebuys/marketplace,#147,3.00,Dietary badges on menu items
+2026-10-06,Mia Johnson,bitebuys/marketplace,#138,1.25,Seller payout schedule
+2026-10-06,Mia Johnson,bitebuys/marketplace,#143,6.75,Delivery slot picker
+2026-10-06,Ravi Patel,bitebuys/marketplace,#149,2.75,Search: cuisine facets
+2026-10-07,Ella Wilson,rlw/web,#119,2.75,Ladder table auto-update
+2026-10-07,Ella Wilson,rlw/web,#128,1.25,Team pages SEO schema
+2026-10-07,Jack Murphy,rlw/web,#127,4.25,Club history timeline
+2026-10-07,Lucas Martin,bitebuys/marketplace,#147,6.00,Dietary badges on menu items
+2026-10-07,Mia Johnson,bitebuys/marketplace,#138,5.50,Seller payout schedule
+2026-10-07,Mia Johnson,bitebuys/marketplace,#143,5.50,Delivery slot picker
+2026-10-07,Noah Williams,bitebuys/marketplace,#140,1.25,Courier hand-off QR codes: fix Safari la
+2026-10-07,Noah Williams,bitebuys/marketplace,#145,1.75,Group order links
+2026-10-07,Noah Williams,bitebuys/marketplace,#150,4.25,Promo codes engine
+2026-10-07,Ravi Patel,bitebuys/marketplace,#139,1.75,Allergen filter: test coverage
+2026-10-07,Ravi Patel,bitebuys/marketplace,#149,5.75,Search: cuisine facets
+2026-10-07,Zara Ahmed,bitebuys/marketplace,#141,4.25,Menu import from CSV
+2026-10-07,Zara Ahmed,bitebuys/marketplace,#146,2.50,Seller ratings & reviews: fix error on e
+2026-10-08,Ella Wilson,rlw/web,#128,6.00,Team pages SEO schema
+2026-10-08,Isaac Hughes,rlw/web,#126,3.50,Player stats comparison
+2026-10-08,Jack Murphy,rlw/web,#127,7.25,Club history timeline
+2026-10-08,Lucas Martin,bitebuys/marketplace,#142,3.75,Seller storefront themes: monitoring & a
+2026-10-08,Lucas Martin,bitebuys/marketplace,#147,2.25,Dietary badges on menu items
+2026-10-08,Mia Johnson,bitebuys/marketplace,#143,7.25,Delivery slot picker
+2026-10-08,Noah Williams,bitebuys/marketplace,#140,7.50,Courier hand-off QR codes: fix Safari la
+2026-10-08,Noah Williams,bitebuys/marketplace,#145,6.50,Group order links
+2026-10-08,Ravi Patel,bitebuys/marketplace,#139,7.50,Allergen filter: test coverage
+2026-10-08,Ravi Patel,bitebuys/marketplace,#149,4.75,Search: cuisine facets
+2026-10-08,Zara Ahmed,bitebuys/marketplace,#136,6.50,Seller onboarding KYC
+2026-10-08,Zara Ahmed,bitebuys/marketplace,#141,2.75,Menu import from CSV
+2026-10-08,Zara Ahmed,bitebuys/marketplace,#146,6.25,Seller ratings & reviews: fix error on e
+2026-10-08,Zara Ahmed,bitebuys/marketplace,#151,4.00,Refund workflow
+2026-10-09,Ella Wilson,rlw/web,#128,1.00,Team pages SEO schema
+2026-10-09,Ella Wilson,rlw/web,#128,1.00,Team pages SEO schema
+2026-10-09,Isaac Hughes,rlw/web,#126,6.00,Player stats comparison
+2026-10-09,Isaac Hughes,rlw/web,#132,1.25,Article paywall metering: fix Safari lay
+2026-10-09,Jack Murphy,rlw/web,#127,5.75,Club history timeline
+2026-10-09,Jack Murphy,rlw/web,#133,1.75,Match report template: analytics events
+2026-10-09,Lucas Martin,bitebuys/marketplace,#137,1.25,Basket recovery emails
+2026-10-09,Lucas Martin,bitebuys/marketplace,#142,6.75,Seller storefront themes: monitoring & a
+2026-10-09,Lucas Martin,bitebuys/marketplace,#152,4.75,Seller onboarding KYC: test coverage
+2026-10-09,Noah Williams,bitebuys/marketplace,#140,6.50,Courier hand-off QR codes: fix Safari la
+2026-10-09,Ravi Patel,bitebuys/marketplace,#139,7.00,Allergen filter: test coverage
+2026-10-09,Zara Ahmed,bitebuys/marketplace,#136,6.50,Seller onboarding KYC
+2026-10-09,Zara Ahmed,bitebuys/marketplace,#146,4.25,Seller ratings & reviews: fix error on e
+2026-10-09,Zara Ahmed,bitebuys/marketplace,#151,0.50,Refund workflow
+2026-10-12,Ella Wilson,rlw/web,#128,6.00,Team pages SEO schema
+2026-10-12,Isaac Hughes,rlw/web,#126,6.00,Player stats comparison
+2026-10-12,Isaac Hughes,rlw/web,#129,4.75,Newsletter signup A/B test: analytics ev
+2026-10-12,Isaac Hughes,rlw/web,#132,5.50,Article paywall metering: fix Safari lay
+2026-10-12,Jack Murphy,rlw/web,#127,6.00,Club history timeline
+2026-10-12,Jack Murphy,rlw/web,#133,6.00,Match report template: analytics events
+2026-10-12,Lucas Martin,bitebuys/marketplace,#137,2.75,Basket recovery emails
+2026-10-12,Lucas Martin,bitebuys/marketplace,#142,2.50,Seller storefront themes: monitoring & a
+2026-10-12,Lucas Martin,bitebuys/marketplace,#152,6.75,Seller onboarding KYC: test coverage
+2026-10-12,Ravi Patel,bitebuys/marketplace,#139,7.25,Allergen filter: test coverage
+2026-10-12,Zara Ahmed,bitebuys/marketplace,#136,7.25,Seller onboarding KYC
+2026-10-13,Ella Wilson,rlw/web,#128,6.75,Team pages SEO schema
+2026-10-13,Ella Wilson,rlw/web,#131,2.50,Video highlights carousel: fix error on 
+2026-10-13,Isaac Hughes,rlw/web,#126,0.25,Player stats comparison
+2026-10-13,Isaac Hughes,rlw/web,#129,5.75,Newsletter signup A/B test: analytics ev
+2026-10-13,Isaac Hughes,rlw/web,#132,6.50,Article paywall metering: fix Safari lay
+2026-10-13,Jack Murphy,rlw/web,#127,6.50,Club history timeline
+2026-10-13,Jack Murphy,rlw/web,#130,2.25,Fixture calendar export (ICS)
+2026-10-13,Jack Murphy,rlw/web,#133,3.25,Match report template: analytics events
+2026-10-13,Lucas Martin,bitebuys/marketplace,#152,2.00,Seller onboarding KYC: test coverage
+2026-10-13,Mia Johnson,bitebuys/marketplace,#138,1.25,Seller payout schedule
+2026-10-13,Mia Johnson,bitebuys/marketplace,#148,5.50,Order tracking push notifications
+2026-10-13,Ravi Patel,bitebuys/marketplace,#139,6.50,Allergen filter: test coverage
+2026-10-13,Ravi Patel,bitebuys/marketplace,#144,0.25,Kitchen display app sync
+2026-10-13,Zara Ahmed,bitebuys/marketplace,#136,5.75,Seller onboarding KYC
+2026-10-14,Ella Wilson,rlw/web,#128,1.75,Team pages SEO schema
+2026-10-14,Ella Wilson,rlw/web,#131,7.00,Video highlights carousel: fix error on 
+2026-10-14,Isaac Hughes,rlw/web,#129,1.50,Newsletter signup A/B test: analytics ev
+2026-10-14,Jack Murphy,rlw/web,#127,7.00,Club history timeline
+2026-10-14,Mia Johnson,bitebuys/marketplace,#138,2.75,Seller payout schedule
+2026-10-14,Mia Johnson,bitebuys/marketplace,#148,3.25,Order tracking push notifications
+2026-10-14,Ravi Patel,bitebuys/marketplace,#139,7.25,Allergen filter: test coverage
+2026-10-14,Ravi Patel,bitebuys/marketplace,#144,6.50,Kitchen display app sync
+2026-10-14,Zara Ahmed,bitebuys/marketplace,#136,2.50,Seller onboarding KYC
+2026-10-15,Jack Murphy,rlw/web,#127,4.50,Club history timeline
+2026-10-15,Jack Murphy,rlw/web,#130,3.25,Fixture calendar export (ICS)
+2026-10-15,Ravi Patel,bitebuys/marketplace,#139,6.50,Allergen filter: test coverage
+2026-10-15,Ravi Patel,bitebuys/marketplace,#144,1.25,Kitchen display app sync
+2026-10-16,Jack Murphy,rlw/web,#130,1.50,Fixture calendar export (ICS)
+2026-10-16,Lucas Martin,bitebuys/marketplace,#137,6.50,Basket recovery emails
+2026-10-19,Isaac Hughes,rlw/web,#138,3.25,Ladder table auto-update
+2026-10-19,Jack Murphy,rlw/web,#136,2.50,Tipping competition leaderboard
+2026-10-19,Lucas Martin,bitebuys/marketplace,#137,3.00,Basket recovery emails
+2026-10-19,Lucas Martin,bitebuys/marketplace,#157,0.50,Order tracking push notifications: fix w
+2026-10-19,Zara Ahmed,bitebuys/marketplace,#156,3.75,Dietary badges on menu items
+2026-10-20,Isaac Hughes,rlw/web,#135,6.50,Match report template: fix timeout under
+2026-10-20,Isaac Hughes,rlw/web,#138,5.75,Ladder table auto-update
+2026-10-20,Isaac Hughes,rlw/web,#141,2.50,Podcast episode pages: fix timeout under
+2026-10-20,Jack Murphy,rlw/web,#136,3.00,Tipping competition leaderboard
+2026-10-20,Lucas Martin,bitebuys/marketplace,#157,6.25,Order tracking push notifications: fix w
+2026-10-20,Mia Johnson,bitebuys/marketplace,#163,4.25,Seller payout schedule
+2026-10-20,Ravi Patel,bitebuys/marketplace,#159,1.25,Promo codes engine
+2026-10-20,Zara Ahmed,bitebuys/marketplace,#156,6.50,Dietary badges on menu items
+2026-10-21,Isaac Hughes,rlw/web,#135,7.50,Match report template: fix timeout under
+2026-10-21,Isaac Hughes,rlw/web,#138,7.25,Ladder table auto-update
+2026-10-21,Isaac Hughes,rlw/web,#141,6.25,Podcast episode pages: fix timeout under
+2026-10-21,Jack Murphy,rlw/web,#136,1.50,Tipping competition leaderboard
+2026-10-21,Lucas Martin,bitebuys/marketplace,#157,7.50,Order tracking push notifications: fix w
+2026-10-21,Mia Johnson,bitebuys/marketplace,#163,0.75,Seller payout schedule
+2026-10-21,Noah Williams,bitebuys/marketplace,#160,0.50,Refund workflow: analytics events
+2026-10-21,Ravi Patel,bitebuys/marketplace,#154,6.25,Group order links
+2026-10-21,Ravi Patel,bitebuys/marketplace,#159,6.75,Promo codes engine
+2026-10-21,Zara Ahmed,bitebuys/marketplace,#161,6.75,Seller onboarding KYC
+2026-10-22,Ella Wilson,rlw/web,#137,2.25,Push alerts for team news: test coverage
+2026-10-22,Isaac Hughes,rlw/web,#135,1.50,Match report template: fix timeout under
+2026-10-22,Isaac Hughes,rlw/web,#138,7.25,Ladder table auto-update
+2026-10-22,Isaac Hughes,rlw/web,#141,5.50,Podcast episode pages: fix timeout under
+2026-10-22,Jack Murphy,rlw/web,#139,4.75,Comment moderation queue
+2026-10-22,Lucas Martin,bitebuys/marketplace,#157,6.50,Order tracking push notifications: fix w
+2026-10-22,Mia Johnson,bitebuys/marketplace,#158,6.00,Search: cuisine facets
+2026-10-22,Noah Williams,bitebuys/marketplace,#155,4.00,Seller ratings & reviews
+2026-10-22,Noah Williams,bitebuys/marketplace,#160,6.25,Refund workflow: analytics events
+2026-10-22,Ravi Patel,bitebuys/marketplace,#154,4.75,Group order links
+2026-10-22,Ravi Patel,bitebuys/marketplace,#164,6.25,Allergen filter
+2026-10-22,Zara Ahmed,bitebuys/marketplace,#161,6.75,Seller onboarding KYC
+2026-10-23,Ella Wilson,rlw/web,#137,1.50,Push alerts for team news: test coverage
+2026-10-23,Isaac Hughes,rlw/web,#138,5.50,Ladder table auto-update
+2026-10-23,Isaac Hughes,rlw/web,#141,3.25,Podcast episode pages: fix timeout under
+2026-10-23,Jack Murphy,rlw/web,#139,3.00,Comment moderation queue
+2026-10-23,Lucas Martin,bitebuys/marketplace,#157,6.25,Order tracking push notifications: fix w
+2026-10-23,Lucas Martin,bitebuys/marketplace,#162,5.50,Basket recovery emails: fix duplicate no
+2026-10-23,Mia Johnson,bitebuys/marketplace,#158,1.75,Search: cuisine facets
+2026-10-23,Noah Williams,bitebuys/marketplace,#155,7.25,Seller ratings & reviews
+2026-10-23,Noah Williams,bitebuys/marketplace,#160,2.50,Refund workflow: analytics events
+2026-10-23,Ravi Patel,bitebuys/marketplace,#164,6.00,Allergen filter
+2026-10-23,Zara Ahmed,bitebuys/marketplace,#161,6.75,Seller onboarding KYC
+2026-10-26,Ella Wilson,rlw/web,#140,4.00,Live match centre scores feed
+2026-10-26,Isaac Hughes,rlw/web,#138,1.25,Ladder table auto-update
+2026-10-26,Jack Murphy,rlw/web,#142,0.25,Injury list widget
+2026-10-26,Lucas Martin,bitebuys/marketplace,#157,0.25,Order tracking push notifications: fix w
+2026-10-26,Lucas Martin,bitebuys/marketplace,#162,4.00,Basket recovery emails: fix duplicate no
+2026-10-26,Mia Johnson,bitebuys/marketplace,#153,2.25,Kitchen display app sync: fix Safari lay
+2026-10-26,Noah Williams,bitebuys/marketplace,#155,6.50,Seller ratings & reviews
+2026-10-26,Ravi Patel,bitebuys/marketplace,#164,0.25,Allergen filter
+2026-10-26,Zara Ahmed,bitebuys/marketplace,#161,6.00,Seller onboarding KYC
+2026-10-27,Ella Wilson,rlw/web,#134,4.50,Article paywall metering: analytics even
+2026-10-27,Ella Wilson,rlw/web,#140,6.00,Live match centre scores feed
+2026-10-27,Jack Murphy,rlw/web,#142,6.50,Injury list widget
+2026-10-27,Mia Johnson,bitebuys/marketplace,#153,2.25,Kitchen display app sync: fix Safari lay
+2026-10-27,Noah Williams,bitebuys/marketplace,#155,7.00,Seller ratings & reviews
+2026-10-27,Zara Ahmed,bitebuys/marketplace,#161,3.25,Seller onboarding KYC
+2026-10-28,Ella Wilson,rlw/web,#134,4.50,Article paywall metering: analytics even
+2026-10-28,Ella Wilson,rlw/web,#140,3.50,Live match centre scores feed
+2026-10-28,Jack Murphy,rlw/web,#142,2.75,Injury list widget
+2026-10-28,Noah Williams,bitebuys/marketplace,#155,0.50,Seller ratings & reviews
+2026-10-29,Ella Wilson,rlw/web,#134,2.75,Article paywall metering: analytics even
+2026-10-30,Ella Wilson,rlw/web,#134,6.00,Article paywall metering: analytics even
+2026-11-02,Ella Wilson,rlw/web,#134,5.00,Article paywall metering: analytics even
+2026-11-02,Mia Johnson,bitebuys/marketplace,#153,4.75,Kitchen display app sync: fix Safari lay
+2026-11-02,Ravi Patel,bitebuys/marketplace,#169,2.50,Refund workflow: analytics events
+2026-11-02,Zara Ahmed,bitebuys/marketplace,#176,5.50,Seller storefront themes
+2026-11-03,Isaac Hughes,rlw/web,#147,2.25,Team pages SEO schema
+2026-11-03,Mia Johnson,bitebuys/marketplace,#153,2.00,Kitchen display app sync: fix Safari lay
+2026-11-03,Mia Johnson,bitebuys/marketplace,#168,1.25,Promo codes engine
+2026-11-03,Noah Williams,bitebuys/marketplace,#165,3.25,Dietary badges on menu items
+2026-11-03,Zara Ahmed,bitebuys/marketplace,#176,6.00,Seller storefront themes
+2026-11-04,Ella Wilson,rlw/web,#143,0.50,Podcast episode pages: fix error on empt
+2026-11-04,Isaac Hughes,rlw/web,#147,3.25,Team pages SEO schema
+2026-11-04,Lucas Martin,bitebuys/marketplace,#172,6.00,Seller payout schedule
+2026-11-04,Mia Johnson,bitebuys/marketplace,#168,7.25,Promo codes engine
+2026-11-04,Mia Johnson,bitebuys/marketplace,#173,1.75,Allergen filter: monitoring & alerts
+2026-11-04,Noah Williams,bitebuys/marketplace,#165,3.00,Dietary badges on menu items
+2026-11-04,Noah Williams,bitebuys/marketplace,#175,2.25,Menu import from CSV
+2026-11-04,Noah Williams,bitebuys/marketplace,#180,4.00,Seller ratings & reviews
+2026-11-04,Ravi Patel,bitebuys/marketplace,#169,3.25,Refund workflow: analytics events
+2026-11-04,Ravi Patel,bitebuys/marketplace,#174,1.00,Courier hand-off QR codes: fix Safari la
+2026-11-04,Zara Ahmed,bitebuys/marketplace,#166,0.50,Order tracking push notifications
+2026-11-04,Zara Ahmed,bitebuys/marketplace,#176,1.25,Seller storefront themes
+2026-11-05,Ella Wilson,rlw/web,#143,5.50,Podcast episode pages: fix error on empt
+2026-11-05,Ella Wilson,rlw/web,#146,1.75,Club history timeline: fix wrong totals
+2026-11-05,Isaac Hughes,rlw/web,#144,0.50,Injury list widget
+2026-11-05,Isaac Hughes,rlw/web,#147,6.25,Team pages SEO schema
+2026-11-05,Isaac Hughes,rlw/web,#150,1.00,Video highlights carousel
+2026-11-05,Jack Murphy,rlw/web,#145,1.50,Player stats comparison: fix duplicate n
+2026-11-05,Jack Murphy,rlw/web,#148,1.50,Newsletter signup A/B test
+2026-11-05,Lucas Martin,bitebuys/marketplace,#172,6.25,Seller payout schedule
+2026-11-05,Lucas Martin,bitebuys/marketplace,#177,4.75,Delivery slot picker: fix Safari layout 
+2026-11-05,Mia Johnson,bitebuys/marketplace,#168,6.50,Promo codes engine
+2026-11-05,Mia Johnson,bitebuys/marketplace,#173,5.75,Allergen filter: monitoring & alerts
+2026-11-05,Noah Williams,bitebuys/marketplace,#175,6.00,Menu import from CSV
+2026-11-05,Noah Williams,bitebuys/marketplace,#180,6.00,Seller ratings & reviews
+2026-11-05,Ravi Patel,bitebuys/marketplace,#169,2.00,Refund workflow: analytics events
+2026-11-05,Ravi Patel,bitebuys/marketplace,#174,6.75,Courier hand-off QR codes: fix Safari la
+2026-11-05,Ravi Patel,bitebuys/marketplace,#179,5.00,Group order links
+2026-11-05,Zara Ahmed,bitebuys/marketplace,#166,6.75,Order tracking push notifications
+2026-11-05,Zara Ahmed,bitebuys/marketplace,#171,4.75,Basket recovery emails: monitoring & ale
+2026-11-06,Ella Wilson,rlw/web,#146,6.75,Club history timeline: fix wrong totals
+2026-11-06,Ella Wilson,rlw/web,#149,5.75,Fixture calendar export (ICS)
+2026-11-06,Isaac Hughes,rlw/web,#144,6.75,Injury list widget
+2026-11-06,Isaac Hughes,rlw/web,#150,5.75,Video highlights carousel
+2026-11-06,Jack Murphy,rlw/web,#145,6.50,Player stats comparison: fix duplicate n
+2026-11-06,Jack Murphy,rlw/web,#148,5.50,Newsletter signup A/B test
+2026-11-06,Jack Murphy,rlw/web,#151,1.50,Article paywall metering
+2026-11-06,Lucas Martin,bitebuys/marketplace,#172,7.25,Seller payout schedule
+2026-11-06,Lucas Martin,bitebuys/marketplace,#177,6.25,Delivery slot picker: fix Safari layout 
+2026-11-06,Mia Johnson,bitebuys/marketplace,#168,5.75,Promo codes engine
+2026-11-06,Mia Johnson,bitebuys/marketplace,#173,2.00,Allergen filter: monitoring & alerts
+2026-11-06,Noah Williams,bitebuys/marketplace,#175,6.50,Menu import from CSV
+2026-11-06,Noah Williams,bitebuys/marketplace,#180,5.50,Seller ratings & reviews
+2026-11-06,Ravi Patel,bitebuys/marketplace,#174,6.25,Courier hand-off QR codes: fix Safari la
+2026-11-06,Ravi Patel,bitebuys/marketplace,#179,6.50,Group order links
+2026-11-06,Zara Ahmed,bitebuys/marketplace,#166,0.50,Order tracking push notifications
+2026-11-06,Zara Ahmed,bitebuys/marketplace,#166,0.50,Order tracking push notifications
+2026-11-06,Zara Ahmed,bitebuys/marketplace,#181,3.25,Dietary badges on menu items: fix Safari
+2026-11-09,Ella Wilson,rlw/web,#146,5.50,Club history timeline: fix wrong totals
+2026-11-09,Ella Wilson,rlw/web,#149,6.25,Fixture calendar export (ICS)
+2026-11-09,Isaac Hughes,rlw/web,#144,7.00,Injury list widget
+2026-11-09,Isaac Hughes,rlw/web,#150,4.75,Video highlights carousel
+2026-11-09,Jack Murphy,rlw/web,#145,6.00,Player stats comparison: fix duplicate n
+2026-11-09,Jack Murphy,rlw/web,#148,2.50,Newsletter signup A/B test
+2026-11-09,Jack Murphy,rlw/web,#151,2.75,Article paywall metering
+2026-11-09,Lucas Martin,bitebuys/marketplace,#167,0.25,Search: cuisine facets
+2026-11-09,Lucas Martin,bitebuys/marketplace,#172,1.75,Seller payout schedule
+2026-11-09,Mia Johnson,bitebuys/marketplace,#168,6.25,Promo codes engine
+2026-11-09,Mia Johnson,bitebuys/marketplace,#178,4.00,Kitchen display app sync
+2026-11-09,Noah Williams,bitebuys/marketplace,#170,3.25,Seller onboarding KYC
+2026-11-09,Noah Williams,bitebuys/marketplace,#175,7.50,Menu import from CSV
+2026-11-09,Noah Williams,bitebuys/marketplace,#180,1.50,Seller ratings & reviews
+2026-11-09,Ravi Patel,bitebuys/marketplace,#179,6.25,Group order links
+2026-11-09,Zara Ahmed,bitebuys/marketplace,#166,6.00,Order tracking push notifications
+2026-11-09,Zara Ahmed,bitebuys/marketplace,#181,1.00,Dietary badges on menu items: fix Safari
+2026-11-10,Ella Wilson,rlw/web,#149,7.00,Fixture calendar export (ICS)
+2026-11-10,Isaac Hughes,rlw/web,#144,7.00,Injury list widget
+2026-11-10,Jack Murphy,rlw/web,#145,6.75,Player stats comparison: fix duplicate n
+2026-11-10,Lucas Martin,bitebuys/marketplace,#167,6.00,Search: cuisine facets
+2026-11-10,Mia Johnson,bitebuys/marketplace,#168,6.00,Promo codes engine
+2026-11-10,Mia Johnson,bitebuys/marketplace,#178,5.75,Kitchen display app sync
+2026-11-10,Noah Williams,bitebuys/marketplace,#165,5.25,Dietary badges on menu items
+2026-11-10,Noah Williams,bitebuys/marketplace,#170,6.00,Seller onboarding KYC
+2026-11-10,Noah Williams,bitebuys/marketplace,#175,7.00,Menu import from CSV
+2026-11-10,Ravi Patel,bitebuys/marketplace,#179,0.75,Group order links
+2026-11-10,Zara Ahmed,bitebuys/marketplace,#166,6.50,Order tracking push notifications
+2026-11-11,Ella Wilson,rlw/web,#143,2.00,Podcast episode pages: fix error on empt
+2026-11-11,Ella Wilson,rlw/web,#149,1.25,Fixture calendar export (ICS)
+2026-11-11,Isaac Hughes,rlw/web,#144,1.75,Injury list widget
+2026-11-11,Jack Murphy,rlw/web,#145,6.25,Player stats comparison: fix duplicate n
+2026-11-11,Mia Johnson,bitebuys/marketplace,#168,7.00,Promo codes engine
+2026-11-11,Mia Johnson,bitebuys/marketplace,#178,1.00,Kitchen display app sync
+2026-11-11,Noah Williams,bitebuys/marketplace,#165,6.75,Dietary badges on menu items
+2026-11-11,Noah Williams,bitebuys/marketplace,#170,0.50,Seller onboarding KYC
+2026-11-11,Noah Williams,bitebuys/marketplace,#175,4.75,Menu import from CSV
+2026-11-11,Zara Ahmed,bitebuys/marketplace,#166,0.75,Order tracking push notifications
+2026-11-12,Ella Wilson,rlw/web,#143,3.50,Podcast episode pages: fix error on empt
+2026-11-12,Isaac Hughes,rlw/web,#144,6.25,Injury list widget
+2026-11-12,Jack Murphy,rlw/web,#145,6.25,Player stats comparison: fix duplicate n
+2026-11-12,Mia Johnson,bitebuys/marketplace,#168,7.00,Promo codes engine
+2026-11-12,Noah Williams,bitebuys/marketplace,#165,5.50,Dietary badges on menu items
+2026-11-13,Isaac Hughes,rlw/web,#144,6.75,Injury list widget
+2026-11-13,Jack Murphy,rlw/web,#145,1.50,Player stats comparison: fix duplicate n
+2026-11-13,Mia Johnson,bitebuys/marketplace,#168,7.25,Promo codes engine
+2026-11-16,Ella Wilson,rlw/web,#155,4.00,Tipping competition leaderboard: test co
+2026-11-16,Isaac Hughes,rlw/web,#144,0.75,Injury list widget
+2026-11-16,Lucas Martin,bitebuys/marketplace,#167,4.00,Search: cuisine facets
+2026-11-16,Lucas Martin,bitebuys/marketplace,#187,2.50,Kitchen display app sync
+2026-11-16,Mia Johnson,bitebuys/marketplace,#168,6.00,Promo codes engine
+2026-11-16,Noah Williams,bitebuys/marketplace,#185,4.25,Seller storefront themes
+2026-11-17,Ella Wilson,rlw/web,#155,7.00,Tipping competition leaderboard: test co
+2026-11-17,Ella Wilson,rlw/web,#161,4.50,Injury list widget
+2026-11-17,Isaac Hughes,rlw/web,#162,3.00,Player stats comparison
+2026-11-17,Lucas Martin,bitebuys/marketplace,#167,0.50,Search: cuisine facets
+2026-11-17,Lucas Martin,bitebuys/marketplace,#187,6.75,Kitchen display app sync
+2026-11-17,Mia Johnson,bitebuys/marketplace,#168,7.00,Promo codes engine
+2026-11-17,Noah Williams,bitebuys/marketplace,#185,6.75,Seller storefront themes
+2026-11-17,Noah Williams,bitebuys/marketplace,#190,1.75,Dietary badges on menu items
+2026-11-18,Ella Wilson,rlw/web,#155,6.00,Tipping competition leaderboard: test co
+2026-11-18,Ella Wilson,rlw/web,#161,6.50,Injury list widget
+2026-11-18,Isaac Hughes,rlw/web,#162,6.75,Player stats comparison
+2026-11-18,Lucas Martin,bitebuys/marketplace,#182,4.50,Allergen filter: test coverage
+2026-11-18,Lucas Martin,bitebuys/marketplace,#187,3.50,Kitchen display app sync
+2026-11-18,Mia Johnson,bitebuys/marketplace,#168,6.25,Promo codes engine
+2026-11-18,Noah Williams,bitebuys/marketplace,#185,7.25,Seller storefront themes
+2026-11-18,Noah Williams,bitebuys/marketplace,#190,6.00,Dietary badges on menu items
+2026-11-18,Ravi Patel,bitebuys/marketplace,#184,4.75,Menu import from CSV
+2026-11-18,Zara Ahmed,bitebuys/marketplace,#186,4.00,Delivery slot picker: test coverage
+2026-11-19,Ella Wilson,rlw/web,#155,7.25,Tipping competition leaderboard: test co
+2026-11-19,Ella Wilson,rlw/web,#161,6.00,Injury list widget
+2026-11-19,Isaac Hughes,rlw/web,#162,2.25,Player stats comparison
+2026-11-19,Jack Murphy,rlw/web,#154,5.50,Match report template
+2026-11-19,Jack Murphy,rlw/web,#157,0.75,Ladder table auto-update
+2026-11-19,Lucas Martin,bitebuys/marketplace,#182,7.50,Allergen filter: test coverage
+2026-11-19,Mia Johnson,bitebuys/marketplace,#168,4.50,Promo codes engine
+2026-11-19,Noah Williams,bitebuys/marketplace,#185,3.50,Seller storefront themes
+2026-11-19,Noah Williams,bitebuys/marketplace,#190,1.75,Dietary badges on menu items
+2026-11-19,Ravi Patel,bitebuys/marketplace,#184,5.50,Menu import from CSV
+2026-11-19,Zara Ahmed,bitebuys/marketplace,#186,4.75,Delivery slot picker: test coverage
+2026-11-20,Ella Wilson,rlw/web,#155,6.50,Tipping competition leaderboard: test co
+2026-11-20,Ella Wilson,rlw/web,#158,2.00,Comment moderation queue
+2026-11-20,Ella Wilson,rlw/web,#161,5.25,Injury list widget
+2026-11-20,Isaac Hughes,rlw/web,#153,1.25,Article paywall metering
+2026-11-20,Isaac Hughes,rlw/web,#156,2.25,Push alerts for team news: test coverage
+2026-11-20,Jack Murphy,rlw/web,#154,3.00,Match report template
+2026-11-20,Jack Murphy,rlw/web,#157,7.00,Ladder table auto-update
+2026-11-20,Jack Murphy,rlw/web,#160,3.75,Podcast episode pages
+2026-11-20,Lucas Martin,bitebuys/marketplace,#182,6.75,Allergen filter: test coverage
+2026-11-20,Ravi Patel,bitebuys/marketplace,#184,3.25,Menu import from CSV
+2026-11-20,Ravi Patel,bitebuys/marketplace,#189,6.50,Seller ratings & reviews
+2026-11-23,Ella Wilson,rlw/web,#155,6.00,Tipping competition leaderboard: test co
+2026-11-23,Ella Wilson,rlw/web,#158,2.75,Comment moderation queue
+2026-11-23,Isaac Hughes,rlw/web,#153,7.50,Article paywall metering
+2026-11-23,Isaac Hughes,rlw/web,#156,3.00,Push alerts for team news: test coverage
+2026-11-23,Isaac Hughes,rlw/web,#159,3.25,Live match centre scores feed
+2026-11-23,Jack Murphy,rlw/web,#157,6.50,Ladder table auto-update
+2026-11-23,Jack Murphy,rlw/web,#160,6.50,Podcast episode pages
+2026-11-23,Lucas Martin,bitebuys/marketplace,#182,6.50,Allergen filter: test coverage
+2026-11-23,Mia Johnson,bitebuys/marketplace,#188,1.75,Group order links
+2026-11-23,Ravi Patel,bitebuys/marketplace,#184,6.25,Menu import from CSV
+2026-11-23,Ravi Patel,bitebuys/marketplace,#189,3.25,Seller ratings & reviews
+2026-11-23,Zara Ahmed,bitebuys/marketplace,#191,3.50,Order tracking push notifications
+2026-11-24,Ella Wilson,rlw/web,#152,2.50,Video highlights carousel: fix timeout u
+2026-11-24,Ella Wilson,rlw/web,#155,5.50,Tipping competition leaderboard: test co
+2026-11-24,Isaac Hughes,rlw/web,#153,6.50,Article paywall metering
+2026-11-24,Isaac Hughes,rlw/web,#159,1.00,Live match centre scores feed
+2026-11-24,Jack Murphy,rlw/web,#157,5.75,Ladder table auto-update
+2026-11-24,Jack Murphy,rlw/web,#160,7.25,Podcast episode pages
+2026-11-24,Lucas Martin,bitebuys/marketplace,#182,7.25,Allergen filter: test coverage
+2026-11-24,Mia Johnson,bitebuys/marketplace,#183,6.25,Courier hand-off QR codes
+2026-11-24,Mia Johnson,bitebuys/marketplace,#188,0.50,Group order links
+2026-11-24,Ravi Patel,bitebuys/marketplace,#184,6.00,Menu import from CSV
+2026-11-24,Zara Ahmed,bitebuys/marketplace,#191,2.75,Order tracking push notifications
+2026-11-25,Ella Wilson,rlw/web,#152,1.00,Video highlights carousel: fix timeout u
+2026-11-25,Isaac Hughes,rlw/web,#153,5.75,Article paywall metering
+2026-11-25,Jack Murphy,rlw/web,#160,4.25,Podcast episode pages
+2026-11-25,Lucas Martin,bitebuys/marketplace,#182,7.25,Allergen filter: test coverage
+2026-11-25,Mia Johnson,bitebuys/marketplace,#188,1.25,Group order links
+2026-11-25,Ravi Patel,bitebuys/marketplace,#184,0.25,Menu import from CSV
+2026-11-26,Isaac Hughes,rlw/web,#153,7.25,Article paywall metering
+2026-11-26,Lucas Martin,bitebuys/marketplace,#182,4.00,Allergen filter: test coverage
+2026-11-26,Mia Johnson,bitebuys/marketplace,#188,4.75,Group order links
+2026-11-27,Isaac Hughes,rlw/web,#153,7.25,Article paywall metering
+2026-11-27,Isaac Hughes,rlw/web,#156,6.50,Push alerts for team news: test coverage
+2026-11-30,Ella Wilson,rlw/web,#152,0.50,Video highlights carousel: fix timeout u
+2026-11-30,Ella Wilson,rlw/web,#165,4.75,Live match centre: score feed failover
+2026-11-30,Isaac Hughes,rlw/web,#153,0.50,Article paywall metering
+2026-11-30,Isaac Hughes,rlw/web,#156,2.25,Push alerts for team news: test coverage
+2026-11-30,Jack Murphy,rlw/web,#166,1.25,Team pages SEO schema: analytics events
+2026-11-30,Lucas Martin,bitebuys/marketplace,#197,1.25,Group order links
+2026-11-30,Mia Johnson,bitebuys/marketplace,#193,3.25,Delivery slot picker
+2026-11-30,Noah Williams,bitebuys/marketplace,#192,4.25,Split payments across sellers
+2026-12-01,Ella Wilson,rlw/web,#152,2.50,Video highlights carousel: fix timeout u
+2026-12-01,Ella Wilson,rlw/web,#165,6.00,Live match centre: score feed failover
+2026-12-01,Jack Murphy,rlw/web,#166,7.25,Team pages SEO schema: analytics events
+2026-12-01,Lucas Martin,bitebuys/marketplace,#197,6.75,Group order links
+2026-12-01,Mia Johnson,bitebuys/marketplace,#183,1.50,Courier hand-off QR codes
+2026-12-01,Mia Johnson,bitebuys/marketplace,#193,6.25,Delivery slot picker
+2026-12-01,Noah Williams,bitebuys/marketplace,#192,5.75,Split payments across sellers
+2026-12-01,Zara Ahmed,bitebuys/marketplace,#194,3.50,Seller onboarding KYC
+2026-12-01,Zara Ahmed,bitebuys/marketplace,#195,3.00,Promo codes engine
+2026-12-01,Zara Ahmed,bitebuys/marketplace,#196,3.25,Kitchen display app sync
+2026-12-02,Ella Wilson,rlw/web,#164,0.25,Player stats comparison: fix wrong total
+2026-12-02,Jack Murphy,rlw/web,#166,6.50,Team pages SEO schema: analytics events
+2026-12-02,Lucas Martin,bitebuys/marketplace,#197,1.00,Group order links
+2026-12-02,Lucas Martin,bitebuys/marketplace,#200,3.00,Payment webhooks: retry & idempotency ke
+2026-12-02,Mia Johnson,bitebuys/marketplace,#198,4.75,Seller ratings & reviews
+2026-12-02,Noah Williams,bitebuys/marketplace,#192,6.75,Split payments across sellers
+2026-12-02,Zara Ahmed,bitebuys/marketplace,#195,2.75,Promo codes engine
+2026-12-02,Zara Ahmed,bitebuys/marketplace,#196,7.00,Kitchen display app sync
+2026-12-02,Zara Ahmed,bitebuys/marketplace,#199,3.75,Migrate seller payouts to new payment pr
+2026-12-03,Ella Wilson,rlw/web,#164,7.00,Player stats comparison: fix wrong total
+2026-12-03,Jack Murphy,rlw/web,#163,1.00,Injury list widget
+2026-12-03,Jack Murphy,rlw/web,#166,6.00,Team pages SEO schema: analytics events
+2026-12-03,Lucas Martin,bitebuys/marketplace,#200,7.00,Payment webhooks: retry & idempotency ke
+2026-12-03,Mia Johnson,bitebuys/marketplace,#193,3.00,Delivery slot picker
+2026-12-03,Mia Johnson,bitebuys/marketplace,#198,3.25,Seller ratings & reviews
+2026-12-03,Noah Williams,bitebuys/marketplace,#192,6.75,Split payments across sellers
+2026-12-03,Zara Ahmed,bitebuys/marketplace,#194,0.50,Seller onboarding KYC
+2026-12-03,Zara Ahmed,bitebuys/marketplace,#196,7.25,Kitchen display app sync
+2026-12-03,Zara Ahmed,bitebuys/marketplace,#199,7.25,Migrate seller payouts to new payment pr
+2026-12-03,Zara Ahmed,bitebuys/marketplace,#201,4.50,Payout reconciliation report
+2026-12-04,Ella Wilson,rlw/web,#164,7.00,Player stats comparison: fix wrong total
+2026-12-04,Jack Murphy,rlw/web,#163,7.25,Injury list widget
+2026-12-04,Lucas Martin,bitebuys/marketplace,#200,6.25,Payment webhooks: retry & idempotency ke
+2026-12-04,Mia Johnson,bitebuys/marketplace,#193,7.25,Delivery slot picker
+2026-12-04,Noah Williams,bitebuys/marketplace,#192,7.50,Split payments across sellers
+2026-12-04,Zara Ahmed,bitebuys/marketplace,#194,1.75,Seller onboarding KYC
+2026-12-04,Zara Ahmed,bitebuys/marketplace,#195,1.75,Promo codes engine
+2026-12-04,Zara Ahmed,bitebuys/marketplace,#196,2.25,Kitchen display app sync
+2026-12-04,Zara Ahmed,bitebuys/marketplace,#199,5.75,Migrate seller payouts to new payment pr
+2026-12-04,Zara Ahmed,bitebuys/marketplace,#201,5.75,Payout reconciliation report

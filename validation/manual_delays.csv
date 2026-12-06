@@ -1,0 +1,21 @@
+ref,team,issue,summary,due_date,delivered,business_days_late,category,logged_by
+DL-01,AutoAuctionsWeekly,AAW-177,Seller listing photo uploader v2,2026-11-27,2026-12-01,2,Blocked by dependency,Delivery manager
+DL-02,AutoAuctionsWeekly,AAW-178,Auction results archive page: fix timeout under load,2026-11-27,2026-12-01,2,Stalled - assignee pulled to incidents,Delivery manager
+DL-03,AutoAuctionsWeekly,AAW-179,Bid increment rules for reserve auctions,2026-11-26,2026-11-30,2,Underestimated,Delivery manager
+DL-04,AutoAuctionsWeekly,AAW-180,Reserve price reveal animation: fix timeout under load,2026-11-26,2026-11-27,1,Waiting for code review,Delivery manager
+DL-05,AutoAuctionsWeekly,AAW-181,Mobile bid sheet redesign,2026-11-27,2026-11-30,1,Started too late,Delivery manager
+DL-06,BusinessesForSaleWeekly,BFS-165,Price history chart,2026-11-20,2026-11-24,2,Stalled - assignee pulled to incidents,Delivery manager
+DL-07,BusinessesForSaleWeekly,BFS-166,Premium listing upgrade checkout (part 2),2026-11-27,2026-12-04,5,Underestimated,Delivery manager
+DL-08,BusinessesForSaleWeekly,BFS-167,Listing expiry reminders: monitoring & alerts,2026-11-26,2026-11-27,1,Started too late,Delivery manager
+DL-09,BusinessesForSaleWeekly,BFS-168,Search filters: industry & turnover,2026-11-26,2026-11-30,2,Blocked by dependency,Delivery manager
+DL-10,BusinessesForSaleWeekly,BFS-169,Map view for listings,2026-11-26,2026-11-27,1,Failed QA / reopened,Delivery manager
+DL-11,BiteBuys,bitebuys/marketplace#182,Allergen filter: test coverage,2026-11-25,2026-11-26,1,Underestimated,Delivery manager
+DL-12,BiteBuys,bitebuys/marketplace#183,Courier hand-off QR codes,2026-11-27,2026-12-01,2,Blocked by dependency,Delivery manager
+DL-13,BiteBuys,bitebuys/marketplace#184,Menu import from CSV,2026-11-23,2026-11-25,2,Failed QA / reopened,Delivery manager
+DL-14,BiteBuys,bitebuys/marketplace#185,Seller storefront themes,2026-11-23,2026-11-25,2,Waiting for code review,Delivery manager
+DL-15,BiteBuys,bitebuys/marketplace#186,Delivery slot picker: test coverage,2026-11-20,2026-11-24,2,External outage on due date,Delivery manager
+DL-16,RugbyLeagueWeekly,rlw/web#152,Video highlights carousel: fix timeout under load,2026-11-27,2026-12-01,2,Stalled - assignee pulled to incidents,Delivery manager
+DL-17,RugbyLeagueWeekly,rlw/web#153,Article paywall metering,2026-11-27,2026-11-30,1,Started too late,Delivery manager
+DL-18,RugbyLeagueWeekly,rlw/web#154,Match report template,2026-11-24,2026-11-26,2,Waiting for code review,Delivery manager
+DL-19,RugbyLeagueWeekly,rlw/web#155,Tipping competition leaderboard: test coverage,2026-11-23,2026-11-25,2,Underestimated,Delivery manager
+DL-20,RugbyLeagueWeekly,rlw/web#156,Push alerts for team news: test coverage,2026-11-27,2026-11-30,1,Blocked by dependency,Delivery manager

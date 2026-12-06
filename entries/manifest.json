@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "html": "entry-1.html",
+      "width": 1600,
+      "height": 1200,
+      "scale": 2,
+      "detail": "entry-1-detail.html",
+      "detail_width": 1600,
+      "detail_height": 2000,
+      "more": [
+        "pages/report-p1.png",
+        "pages/report-p2.png",
+        "pages/audit-trail.png"
+      ],
+      "title": "Insight Engine: AI delay and risk reports",
+      "description": "Insight Engine is a working Python AI module: it reads Jira, GitLab and timesheet data, forecasts each sprint (Monte Carlo + gradient-boosting delay model), flags risks and delays with evidence and gives each an owner and deadline, as JSON/API, dashboard and 2-page A4 PDF on a daily/weekly schedule with a hash-chained audit log; ink navy, warm paper, signal red/green, Newsreader + Inter. In a two-week replay on demo data it caught 20 of 20 tracked delays before their due date (84% precision). Images: 1 dashboard, 2 how it works, 3-4 PDF report, 5 audit trail. On award: full source, HTML/CSS templates, Docker Compose, DEPLOYMENT.md, hand-off guide, 14 tests, sample outputs, PNGs; fonts Newsreader, Inter, JetBrains Mono. Unlimited revisions, any change (colour, font, layout, text) delivered within a few hours - rate or comment and I will revise. {{LIVE_URL}} {{REPO_URL}}",
+      "pdf": false,
+      "model": "opus"
+    }
+  ]
+}

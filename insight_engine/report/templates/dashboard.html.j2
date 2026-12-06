@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Insight Engine · {{ r.cadence|capitalize }} briefing · {{ r.as_of|day }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+{% include "_base.css.j2" %}
+html,body{min-width:1440px}
+.top{height:56px;background:var(--night);color:#E8EAF0;display:flex;align-items:center;padding:0 24px;gap:28px;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;font:600 15px var(--sans);letter-spacing:-.01em;color:#fff}
+.brand small{font:500 12px var(--sans);color:#8D94A8;letter-spacing:0;padding-left:12px;border-left:1px solid #2A3247;margin-left:2px}
+.tabs{display:flex;gap:4px;margin-left:12px}
+.tab{font:500 13px var(--sans);color:#A9B0C2;padding:8px 12px;border-radius:6px;cursor:pointer;user-select:none}
+.tab b{font-weight:600;color:#7E869B;margin-left:5px;font-size:11.5px}
+.tab.on{background:#222B40;color:#fff} .tab.on b{color:#C6CCDA}
+.top .sp{flex:1}
+.run{font:500 12px var(--sans);color:#A9B0C2;display:flex;align-items:center;gap:10px}
+.run .dot{width:7px;height:7px;border-radius:50%;background:#4CC38A;box-shadow:0 0 0 3px rgba(76,195,138,.18)}
+.demo{font:600 10px var(--sans);letter-spacing:.1em;color:#F2C46B;border:1px solid #6B5320;padding:3px 7px;border-radius:4px}
+.btn{font:600 12px var(--sans);color:#E8EAF0;border:1px solid #2F3850;background:#1A2133;padding:7px 11px;border-radius:6px;text-decoration:none}
+.wrap{padding:20px 24px 24px}
+.view{display:none} .view.on{display:block}
+.brief{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:end;margin-bottom:16px}
+.kicker{font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.kicker span{color:var(--ink3)}
+h1.head{font:500 30px/1.13 var(--serif);letter-spacing:-.012em;color:var(--ink);max-width:960px}
+.lede{font:400 15.5px/1.48 var(--serif);color:#2E3545;margin-top:8px;max-width:990px}
+.runcard{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.runcard .k{font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3)}
+.runcard .v{font:600 15px var(--sans);color:var(--ink);margin-top:1px}
+.runcard .v small{font:500 11.5px var(--sans);color:var(--ink2)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.tc{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 15px 11px;position:relative;cursor:pointer;overflow:hidden}
+.tc:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--st)}
+.tc.sel{border-color:#B9BDC8;box-shadow:0 1px 0 rgba(20,26,38,.04),0 6px 18px -10px rgba(20,26,38,.35)}
+.tc .row1{display:flex;justify-content:space-between;align-items:center}
+.tc .src{font:500 11px var(--sans);color:var(--ink3)}
+.tc h3{font:600 15px var(--sans);letter-spacing:-.01em;margin-top:8px}
+.tc .meta{font-size:11.5px;color:var(--ink2);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tc .row3{display:flex;align-items:flex-end;justify-content:space-between;margin-top:7px}
+.tc .big{font:600 31px/1 var(--sans);letter-spacing:-.03em}
+.tc .big small{font:500 11.5px var(--sans);letter-spacing:0;color:var(--ink2);margin-left:6px}
+.tc .fin{font-size:11.5px;color:var(--ink2);margin-top:5px}
+.tc .fin b{font-weight:600;color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 520px;gap:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 18px}
+.card h2{font:600 13.5px var(--sans);letter-spacing:-.005em;display:flex;align-items:baseline;gap:10px}
+.card h2 small{font:500 12px var(--sans);color:var(--ink3)}
+.card .hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.legend{display:flex;gap:14px;font-size:11.5px;color:var(--ink2);align-items:center}
+.legend i{display:inline-block;width:18px;height:0;border-top:2px solid var(--ink);margin-right:5px;vertical-align:middle}
+.legend i.dash{border-top:2px dashed var(--red)} .legend i.ideal{border-top:1.5px dashed var(--ink3)}
+.legend i.cone{height:9px;border:0;background:rgba(194,65,45,.16);width:16px}
+.kpis{display:flex;gap:22px;margin:2px 0 4px}
+.kpi .k{font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3)}
+.kpi .v{font:600 18px var(--sans);letter-spacing:-.02em}
+.kpi .v small{font:500 11.5px var(--sans);color:var(--ink2);letter-spacing:0}
+.panel{display:none} .panel.on{display:block}
+table.ft{width:100%;border-collapse:collapse;margin-top:4px}
+.ft th{font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--rule)}
+.ft td{padding:8px 8px 8px 0;border-bottom:1px solid var(--rule2);vertical-align:top;font-size:12.5px}
+.ft tr:last-child td{border-bottom:0}
+.ft tr.go{cursor:pointer} .ft tr.go:hover td{background:#FBFAF7}
+.fcard.hit{outline:2px solid var(--accent);outline-offset:2px}
+.ft .ref{font:500 11.5px var(--mono);color:var(--accent)}
+.ft .ttl{font-weight:600;color:var(--ink);display:block;margin-bottom:1px}
+.ft .sig{color:var(--ink2)}
+.ft .conf{font-weight:600;text-align:right;white-space:nowrap}
+.ft td.due{white-space:nowrap;color:var(--ink2)}
+.acts{list-style:none;margin-top:2px}
+.acts li{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule2)}
+.acts li:last-child{border-bottom:0}
+.when{font:600 11px var(--sans);color:var(--ink);background:var(--rule2);border-radius:5px;padding:5px 6px;text-align:center;align-self:start;line-height:1.25}
+.when.today{background:var(--ink);color:#fff}
+.when small{display:block;font-weight:500;opacity:.75;font-size:10.5px}
+.acts .tx{font-size:12.5px;line-height:1.42;color:var(--ink)}
+.acts .ow{font-size:11.5px;color:var(--ink2);margin-top:3px}
+.acts .ow b{font-weight:600;color:var(--ink)}
+.chip{font:500 10.5px var(--mono);color:var(--ink2);background:var(--rule2);padding:1px 5px;border-radius:3px;margin-left:4px}
+/* findings + audit views */
+.sec-title{font:500 24px var(--serif);margin:4px 0 14px}
+.fcard{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 18px;margin-bottom:10px;display:grid;grid-template-columns:90px 1fr 330px;gap:18px}
+.fcard h4{font:600 14px var(--sans)} .fcard .sig{font-size:12.5px;color:var(--ink2);margin-top:3px}
+.ev{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ev span{font:500 11px var(--mono);background:var(--paper);border:1px solid var(--rule);padding:2px 6px;border-radius:4px;color:var(--ink2)}
+.audit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+pre.code{font:11.5px/1.5 var(--mono);background:#101522;color:#C9D1E3;border-radius:8px;padding:14px 16px;overflow:auto;max-height:520px}
+pre.code .k{color:#8FB4FF} pre.code .s{color:#A9DC9A} pre.code .n{color:#F2C46B}
+table.kv{width:100%;border-collapse:collapse} .kv td{padding:6px 0;border-bottom:1px solid var(--rule2);font-size:12.5px;vertical-align:top}
+.kv td:first-child{color:var(--ink2);width:40%}
+.ok{color:var(--green);font-weight:600} .warn{color:var(--amber);font-weight:600}
+.foot{display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink3);margin-top:6px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M5 16.5 9.5 12l3.2 3 6.3-7" fill="none" stroke="#121826" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="8" r="2.2" fill="#C2412D"/></svg>
+    Insight Engine <small>Delivery portfolio</small>
+  </div>
+  <nav class="tabs">
+    <span class="tab on" data-v="overview">Briefing</span>
+    <span class="tab" data-v="findings">Findings<b>{{ r.portfolio.findings }}</b></span>
+    <span class="tab" data-v="actions">Actions<b>{{ r.portfolio.actions }}</b></span>
+    <span class="tab" data-v="audit">Audit trail</span>
+  </nav>
+  <div class="sp"></div>
+  {% if r.demo_data %}<span class="demo">DEMO DATA</span>{% endif %}
+  <div class="run"><span class="dot"></span>{{ r.cadence|capitalize }} run · {{ r.as_of|day }}, {{ r.as_of|hm }} AEDT</div>
+  {% if has_pdf %}<a class="btn" href="report.pdf">PDF</a>{% endif %}<a class="btn" href="report.json">JSON</a>
+</header>
+
+<main class="wrap">
+<!-- ======================= BRIEFING ======================= -->
+<section class="view on" id="v-overview">
+  <div class="brief">
+    <div>
+      <div class="kicker">{{ 'Weekly briefing' if r.cadence == 'weekly' else 'Daily digest' }} <span>· Week {{ week }} · {{ r.as_of|longdate }}</span></div>
+      <h1 class="head">{{ r.narrative.headline }}</h1>
+      <p class="lede">{{ r.narrative.lede }}</p>
+    </div>
+    <div class="runcard">
+      <div><div class="k">Portfolio</div><div class="v"><span class="c-at_risk">{{ r.portfolio.at_risk }} at risk</span> <small>· {{ r.portfolio.on_track }} on track</small></div></div>
+      <div><div class="k">Open findings</div><div class="v">{{ r.portfolio.findings }} <small>· {{ r.portfolio.critical + r.portfolio.high }} high or critical</small></div></div>
+      <div><div class="k">Sources</div><div class="v" style="font-size:12.5px;font-weight:500">Jira · GitLab · CSV</div></div>
+      <div><div class="k">Risk model</div><div class="v" style="font-size:12.5px;font-weight:500">GBM · holdout AUC {{ '%.2f'|format(r.model.holdout_latest_sprint.auc) if r.model.holdout_latest_sprint else '–' }}</div></div>
+    </div>
+  </div>
+
+  <div class="strip">
+  {% for t in teams %}
+    <div class="tc {{ 'sel' if t.team == focus.team }}" data-team="{{ loop.index0 }}" style="--st:var(--{{ {'at_risk':'red','watch':'amber','on_track':'green'}[t.status] }})">
+      <div class="row1"><span class="pill {{ t.status }}"><i></i>{{ {'at_risk':'At risk','watch':'Watch','on_track':'On track'}[t.status] }}</span>
+        <span class="src">{{ 'Jira' if t.sprint_id.startswith('jira') else 'GitLab' }} · {{ short[t.team] }}</span></div>
+      <h3>{{ t.team }}</h3>
+      <div class="meta">Sprint {{ t.sprint.split()[-1] }} · day {{ t.day }} of {{ t.days_total }} · {{ t.goal }}</div>
+      <div class="row3">
+        <div><div class="big c-{{ t.status }}">{{ t.forecast.p_on_time|pct }}<small>chance on time</small></div>
+          <div class="fin">{{ t.remaining|int }} pts left · P50 finish <b>{{ t.forecast.finish_p50_date|day }}</b></div></div>
+        <div>{{ burndown(t, 104, 46, True)|safe }}</div>
+      </div>
+    </div>
+  {% endfor %}
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      {% for t in teams %}
+      <div class="panel {{ 'on' if t.team == focus.team }}" data-panel="{{ loop.index0 }}">
+        <div class="hd"><h2>{{ t.sprint }} burndown <small>{{ t.team }} · {{ t.start|day }} – {{ t.end|day }}</small></h2>
+          <div class="legend"><span><i></i>Remaining</span><span><i class="ideal"></i>Ideal</span><span><i class="dash" style="border-color:var(--{{ {'at_risk':'red','watch':'amber','on_track':'green'}[t.status] }})"></i>Forecast P50</span><span><i class="cone"></i>P10–P90</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Remaining</div><div class="v">{{ t.remaining|int }} <small>of {{ t.scope|int }} pts</small></div></div>
+          <div class="kpi"><div class="k">Burn rate</div><div class="v">{{ t.burn_actual }} <small>pts/day · needs {{ t.burn_needed }}</small></div></div>
+          <div class="kpi"><div class="k">Scope added</div><div class="v">{{ '+%d'|format(t.added) if t.added else '0' }} <small>pts after day 1</small></div></div>
+          <div class="kpi"><div class="k">Linear trend</div><div class="v">{{ t.forecast.linear.slope }} <small>pts/day</small></div></div>
+          <div class="kpi"><div class="k">P85 finish</div><div class="v">{{ t.forecast.finish_p85_date|day }}</div></div>
+        </div>
+        {{ burndown(t, 816, 196)|safe }}
+      </div>
+      {% endfor %}
+    </div>
+    <div class="card">
+      {% for t in teams %}
+      <div class="panel {{ 'on' if t.team == focus.team }}" data-panel="{{ loop.index0 }}">
+        <div class="hd"><h2>Velocity <small>last {{ t.velocity.table|length }} sprints · {{ short[t.team] }}</small></h2>
+          <div class="legend"><span><i style="border-color:var(--accent)"></i>3-sprint mean</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Mean</div><div class="v">{{ t.velocity.mean }} <small>pts</small></div></div>
+          <div class="kpi"><div class="k">Trend</div><div class="v {{ 'c-at_risk' if t.velocity.slope_pct < -0.03 else '' }}">{{ '%+.1f'|format(t.velocity.slope_pct * 100) }}% <small>/ sprint</small></div></div>
+          <div class="kpi"><div class="k">Variation</div><div class="v">{{ '%.0f'|format(t.velocity.cv * 100) }}% <small>CV</small></div></div>
+          <div class="kpi"><div class="k">Delivered</div><div class="v">{{ '%.0f'|format(t.velocity.reliability3 * 100) }}% <small>of plan</small></div></div>
+        </div>
+        {{ velocity(t, 482, 196)|safe }}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="hd"><h2>Flagged delays <small>{{ issue_findings|length }} items · ranked by severity and confidence</small></h2><span class="faint" style="font-size:11.5px">Every row links to its evidence in the audit trail</span></div>
+      <table class="ft">
+        <tr><th style="width:84px">Severity</th><th style="width:300px">Item</th><th>Why it was flagged</th><th style="width:78px">Due</th><th style="width:60px;text-align:right">Conf.</th></tr>
+        {% for f in issue_findings[:5] %}
+        <tr class="go" data-f="{{ f.id }}"><td><span class="sev {{ f.severity }}">{{ f.severity }}</span></td>
+          <td><span class="ttl">{{ f.title }}</span><span class="ref">{{ f.ref }}</span> <span class="faint" style="font-size:11.5px">· {{ f.assignee }}</span></td>
+          <td class="sig">{{ f.headline }}{% if f.signals|length > 1 %}<span class="chip">+{{ f.signals|length - 1 }} signal{{ 's' if f.signals|length > 2 }}</span>{% endif %}</td>
+          <td class="due">{{ f.due|day }}</td><td class="conf">{{ f.confidence|pct }}</td></tr>
+        {% endfor %}
+      </table>
+    </div>
+    <div class="card">
+      <div class="hd"><h2>Actions <small>owner and deadline for every finding</small></h2><span class="faint" style="font-size:11.5px">{{ r.narrative.actions_due_first_day }} due today</span></div>
+      <ul class="acts">
+        {% for a in r.actions[:4] %}
+        <li><div class="when {{ 'today' if a.due[:10] == today }}">{{ 'Today' if a.due[:10] == today else a.due|day }}<small>{{ a.due|hm }}</small></div>
+          <div><div class="tx">{{ a.text }}</div><div class="ow"><b>{{ a.owner }}</b> · {{ a.owner_role }} · <span class="mono">{{ a.rule }}</span></div></div></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Run <span class="mono">{{ r.run_id }}</span> · schema {{ r.schema }} · playbook v{{ r.playbook.version }} · model {{ r.model.version }}</span><span>{{ r.portfolio.issues_in_history|num }} issues · {{ r.portfolio.events_in_history|num }} status events · {{ r.portfolio.worklogs_in_history|num }} worklogs analysed{% if r.demo_data %} · synthetic demo data{% endif %}</span></div>
+</section>
+
+<!-- ======================= FINDINGS ======================= -->
+<section class="view" id="v-findings">
+  <h2 class="sec-title">All findings · {{ r.as_of|day }}</h2>
+  {% for f in r.findings %}
+  <div class="fcard" id="{{ f.id }}">
+    <div><span class="sev {{ f.severity }}">{{ f.severity }}</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. {{ f.confidence|pct }}</div></div>
+    <div><h4>{% if f.ref %}<span class="ref mono" style="color:var(--accent)">{{ f.ref }}</span> · {% endif %}{{ f.title }} <span class="faint" style="font-weight:500">· {{ f.team }}</span></h4>
+      <div class="sig">{{ f.headline }}</div>
+      {% if f.signals|length > 1 %}<div class="sig">Also: {% for s in f.signals[1:] %}{{ s.text }}{{ '; ' if not loop.last }}{% endfor %}</div>{% endif %}
+      <div class="ev">{% for k, v in f.evidence.items() if v is not none and v is not mapping and (v is string or v is number) %}<span>{{ k }}={{ v }}</span>{% endfor %}<span>rules={{ f.rules|join(',') }}</span></div></div>
+    <div>{% if f.model and f.model.probability is defined and f.model.probability is not none %}<div class="k faint" style="font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase">Risk model · {{ f.model.probability|pct }}</div>{{ contrib(f.model.top_factors)|safe }}{% endif %}</div>
+  </div>
+  {% endfor %}
+</section>
+
+<!-- ======================= ACTIONS ======================= -->
+<section class="view" id="v-actions">
+  <h2 class="sec-title">Actions · owner and deadline for every finding</h2>
+  <div class="card"><ul class="acts">
+    {% for a in r.actions %}
+    <li><div class="when {{ 'today' if a.due[:10] == today }}">{{ 'Today' if a.due[:10] == today else a.due|day }}<small>{{ a.due|hm }}</small></div>
+      <div><div class="tx">{{ a.text }}</div><div class="ow"><b>{{ a.owner }}</b> · {{ a.owner_role }} · {{ a.team }} · <span class="mono">{{ a.rule }} → {{ a.finding_id }}</span></div></div></li>
+    {% endfor %}
+  </ul></div>
+</section>
+
+<!-- ======================= AUDIT ======================= -->
+<section class="view" id="v-audit">
+  <div class="hd" style="display:flex;justify-content:space-between;align-items:baseline"><h2 class="sec-title">Audit trail · run {{ r.run_id }}</h2>
+    <span class="faint" style="font-size:12px">append-only · SHA-256 hash chain · verify with <span class="mono">insight audit verify</span> or <span class="mono">GET /audit/verify</span></span></div>
+  <div class="audit-grid" style="grid-template-columns:1fr 1.12fr">
+    <div>
+    <div class="card"><h2>Inputs <small>raw API snapshots, archived by SHA-256</small></h2>
+      <table class="kv" style="margin-top:8px">{% for s in r.sources %}<tr><td>{{ s.source }} <span class="faint">· {{ s.mode }}, {{ s.requests }} request{{ 's' if s.requests != 1 }}</span></td><td><span class="mono">{{ s.sha256[:12] }}…</span> <span class="faint" style="font-size:11.5px">· {% if s.rows.issues %}{{ s.rows.issues }} issues, {{ s.rows.events }} events{% else %}{{ s.rows.worklogs }} time entries{% endif %}</span></td></tr>{% endfor %}</table>
+    </div>
+    <div class="card" style="margin-top:16px"><h2>Data quality <small>fixes are explicit and logged, never silent</small></h2>
+      <table class="kv" style="margin-top:6px">{% for q in r.data_quality %}<tr><td>{{ q.check|replace('_',' ') }}</td><td><span class="{{ 'ok' if q.status == 'pass' else 'warn' }}">{{ q.status }}</span>{% if q.count %} · {{ q.count }}{% endif %} <span class="faint">{{ q.detail or '' }}</span></td></tr>{% endfor %}</table>
+    </div>
+    <div class="card" style="margin-top:16px"><h2>Hash chain <small>{{ chain|length }} earlier record{{ 's' if chain|length != 1 }} · this run is appended after its outputs are hashed</small></h2>
+      <table class="kv" style="margin-top:6px">
+      {% for c in chain[-5:] %}<tr><td><b>#{{ c.seq }}</b> · {{ c.as_of|day }} {{ c.as_of|hm }} · {{ c.cadence }}</td><td class="mono">{{ c.sha256[:16] }}… <span class="faint">← {{ c.prev[:8] }}…</span></td></tr>{% endfor %}
+      <tr><td><b>#{{ (chain|length) + 1 }}</b> · {{ r.as_of|day }} {{ r.as_of|hm }} · {{ r.cadence }} <span class="pill on_track" style="margin-left:4px"><i></i>this run</span></td><td class="mono"><span class="faint">← {{ chain[-1].sha256[:8] if chain else '00000000' }}…</span></td></tr>
+      </table>
+    </div>
+    </div>
+    <div>
+    <div class="card"><h2>Reasoning record <small>{{ issue_reason.key if issue_reason else '' }} · as written to audit.jsonl</small></h2>
+      <pre class="code" style="margin-top:8px;max-height:none;font-size:12px;line-height:1.62">{{ issue_reason|tojson_compact }}</pre></div>
+    <div class="card" style="margin-top:16px"><h2>Model card <small>retrained every run on closed sprints only</small></h2>
+      <table class="kv" style="margin-top:6px"><tr><td>Model</td><td>{{ r.model.kind|replace('_',' ') }} · <span class="mono">{{ r.model.version }}</span></td></tr><tr><td>Training rows</td><td>{{ r.model.training_rows }} daily snapshots (late share {{ '%.0f'|format(r.model.positive_rate * 100) }}%)</td></tr>
+        {% if r.model.holdout_latest_sprint %}<tr><td>Holdout: latest closed sprint</td><td>AUC {{ r.model.holdout_latest_sprint.auc }} · precision {{ r.model.holdout_latest_sprint.precision }} · recall {{ r.model.holdout_latest_sprint.recall }}</td></tr>{% endif %}
+        <tr><td>Config · playbook</td><td class="mono">{{ r.config_sha256[:12] }}… · v{{ r.playbook.version }} {{ r.playbook.sha256[:10] }}…</td></tr></table>
+    </div>
+    </div>
+  </div>
+</section>
+</main>
+<script>
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t.dataset.v));});
+document.querySelectorAll('.tc').forEach(c=>c.onclick=()=>{const i=c.dataset.team;document.querySelectorAll('.tc').forEach(x=>x.classList.toggle('sel',x===c));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===i));});
+document.querySelectorAll('tr.go').forEach(r=>r.onclick=()=>{document.querySelector('.tab[data-v="findings"]').click();
+  const c=document.getElementById(r.dataset.f);if(c){document.querySelectorAll('.fcard').forEach(x=>x.classList.remove('hit'));c.classList.add('hit');c.scrollIntoView({block:'center'});}});
+const q=new URLSearchParams(location.search);if(q.get('view')){const t=document.querySelector('.tab[data-v="'+q.get('view')+'"]');t&&t.click();}
+if(q.get('team')){const c=document.querySelector('.tc[data-team="'+q.get('team')+'"]');c&&c.click();}
+</script>
+</body>
+</html>

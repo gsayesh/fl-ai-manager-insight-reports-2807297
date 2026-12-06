@@ -1,0 +1,115 @@
+# Insight Engine configuration. Secrets are never stored here: ${VAR} is read from the environment.
+engine:
+  timezone: Australia/Sydney
+  workday_start: "09:00"
+  workday_hours: 8.5          # 09:00-17:30
+  focus_hours_per_day: 6.5    # hours a developer realistically logs per day
+  output_dir: out
+  audit_log: out/audit/audit.jsonl
+  snapshot_dir: out/snapshots
+  public_holidays: [2026-12-25, 2026-12-28, 2027-01-01, 2027-01-26]
+
+sources:
+  - name: jira-cloud
+    type: jira
+    base_url: https://your-company.atlassian.net
+    auth: {email: "${JIRA_EMAIL}", token: "${JIRA_API_TOKEN}"}
+    fixture: data/demo/jira_cloud.cassette.json        # used only with --demo
+    boards:
+      - {board_id: 12, project: AAW, team: AutoAuctionsWeekly}
+      - {board_id: 14, project: BFS, team: BusinessesForSaleWeekly}
+    fields: {story_points: customfield_10016, sprint: customfield_10020}
+    status_map:
+      To Do: todo
+      Selected for Development: todo
+      In Progress: in_progress
+      In Review: review
+      Code Review: review
+      Blocked: blocked
+      Done: done
+      Closed: done
+
+  - name: gitlab-bitebuys
+    type: gitlab
+    base_url: https://gitlab.your-company.com
+    token: "${GITLAB_TOKEN}"
+    fixture: data/demo/gitlab_bitebuys.cassette.json
+    projects:
+      - {project_id: 311, path: bitebuys/marketplace, team: BiteBuys}
+    label_map: {"workflow::in dev": in_progress, "workflow::in review": review, "workflow::blocked": blocked}
+
+  - name: gitlab-rlw
+    type: gitlab
+    base_url: https://gitlab.your-company.com
+    token: "${GITLAB_TOKEN}"
+    fixture: data/demo/gitlab_rlw.cassette.json
+    projects:
+      - {project_id: 318, path: rlw/web, team: RugbyLeagueWeekly}
+    label_map: {"workflow::in dev": in_progress, "workflow::in review": review, "workflow::blocked": blocked}
+
+  - name: timesheets
+    type: csv_timesheet                  # any time tracker that can export CSV (Clockify, Harvest, Tempo...)
+    path: data/demo/timesheets_export.csv
+    columns: {date: date, person: person, project: project, issue: issue, hours: hours}
+    issue_key: "{project}{issue}"        # -> bitebuys/marketplace#186
+    timestamp: "17:00"                   # rows carry a date only; treat as logged at end of day
+
+teams:
+  AutoAuctionsWeekly:      {key: AAW,  delivery_lead: Priya Raman,  product_owner: Tom Whitfield, engineering_manager: Ruth Okafor}
+  BusinessesForSaleWeekly: {key: BFS,  delivery_lead: Grace O'Neill, product_owner: Daniel Kovac, engineering_manager: Ruth Okafor}
+  BiteBuys:                {key: BITE, delivery_lead: Marco Rossi,  product_owner: Emily Tran,    engineering_manager: Owen Price}
+  RugbyLeagueWeekly:       {key: RLW,  delivery_lead: Sam Taylor,   product_owner: Olivia Brown,  engineering_manager: Owen Price}
+
+thresholds:
+  stale_days:        {medium: 1.5, high: 3.0}    # in progress with no worklog or status change
+  blocked_days:      {medium: 0.25, high: 1.0}
+  review_days:       {medium: 1.5, high: 3.0}
+  overrun_ratio:     {medium: 1.25, high: 1.6}   # logged / original estimate, still open
+  overrun_z:         2.0                         # vs the team's own history of logged/estimate
+  feasibility_slack: 0.0                         # days of work needed minus days left before the due date
+  wip_limit:         3
+  scope_creep_pct:   {medium: 0.10, high: 0.20}
+  on_time_probability: {high: 0.50, medium: 0.70}
+  velocity_slope_pct: -0.04                      # per sprint, relative to the mean
+  overcommit_ratio:  1.12
+  model_flag_probability: 0.65
+
+model:
+  enabled: true
+  type: gradient_boosting          # falls back to the rule score if sklearn is missing or data is thin
+  min_training_rows: 250
+  params: {n_estimators: 180, max_depth: 3, learning_rate: 0.06, subsample: 0.9, random_state: 7}
+
+monte_carlo: {runs: 10000, seed: 42}
+
+narrative:
+  mode: rules                      # rules | llm   (llm only rewrites wording; facts and actions stay rule-made)
+  llm:
+    provider: anthropic            # anthropic | ollama
+    model: claude-opus-5-5
+    effort: low
+    max_tokens: 4000
+    ollama_url: http://localhost:11434
+    ollama_model: llama3.1:8b
+
+playbook: config/playbook.yaml
+
+schedule:
+  timezone: Australia/Sydney
+  jobs:
+    - {id: daily-digest,  cadence: daily,  cron: "0 7 * * mon-fri", outputs: [json, html],      deliver: [slack]}
+    - {id: weekly-report, cadence: weekly, cron: "0 7 * * mon",     outputs: [json, html, pdf], deliver: [email, slack]}
+
+delivery:
+  email:
+    smtp_host: "${SMTP_HOST}"
+    smtp_port: 587
+    username: "${SMTP_USER}"
+    password: "${SMTP_PASSWORD}"
+    sender: insight-engine@your-company.com
+    recipients: [leadership@your-company.com]
+  slack:
+    webhook_url: "${SLACK_WEBHOOK_URL}"
+
+api:
+  token: "${INSIGHT_API_TOKEN}"    # bearer token for /reports and /runs
