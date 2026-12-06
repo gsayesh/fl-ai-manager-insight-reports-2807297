@@ -1,0 +1,15 @@
+# docker compose up -d     -> API on :8080 + scheduler running the daily/weekly jobs from config/insight.yaml
+services:
+  api:
+    build: .
+    env_file: .env
+    ports: ["8080:8080"]
+    volumes: ["./out:/app/out", "./config:/app/config:ro"]
+    command: ["python", "-m", "insight_engine", "serve", "--port", "8080"]
+    restart: unless-stopped
+  scheduler:
+    build: .
+    env_file: .env
+    volumes: ["./out:/app/out", "./config:/app/config:ro"]
+    command: ["python", "-m", "insight_engine", "schedule"]
+    restart: unless-stopped

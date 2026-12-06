@@ -1,0 +1,1999 @@
+{
+ "schema": "insight-report/1.0",
+ "engine_version": "1.0.0",
+ "run_id": "r-20261204-0700-df36",
+ "cadence": "daily",
+ "generated_at": "2026-12-04T07:00:04+11:00",
+ "as_of": "2026-12-04T07:00:00+11:00",
+ "demo_data": true,
+ "headline": "2 of 4 sprints are off track: BusinessesForSaleWeekly has a 24% chance of finishing Sprint 8 on time.",
+ "narrative": {
+  "mode": "rules",
+  "headline": "2 of 4 sprints are off track: BusinessesForSaleWeekly has a 24% chance of finishing Sprint 8 on time.",
+  "lede": "BusinessesForSaleWeekly has lost 22% of its velocity in 3 sprints and is committed 45 pts against a recent average of 34. BiteBuys took on 16 pts of new work after day 1 and has one developer juggling 5 items. AutoAuctionsWeekly and RugbyLeagueWeekly are on track. 8 actions are due today.",
+  "team_summaries": [
+   {
+    "team": "AutoAuctionsWeekly",
+    "status": "On track",
+    "summary": "87% chance to finish AAW Sprint 8 on time; AAW-190 blocked 1.9 days."
+   },
+   {
+    "team": "BusinessesForSaleWeekly",
+    "status": "At risk",
+    "summary": "24% chance to finish BFS Sprint 8 on time; median finish Wed 16 Dec (+3 days); velocity down 22% over 3 sprints; committed 45 vs 34 average."
+   },
+   {
+    "team": "BiteBuys",
+    "status": "At risk",
+    "summary": "44% chance to finish BITE Sprint 8 on time; median finish Mon 14 Dec (+1 day); 16 pts added after day 1; Zara Ahmed has 5 items in progress."
+   },
+   {
+    "team": "RugbyLeagueWeekly",
+    "status": "On track",
+    "summary": "77% chance to finish RLW Sprint 8 on time."
+   }
+  ],
+  "changes": [
+   "6 new findings and 0 resolved since the daily report of Thu 3 Dec.",
+   "BiteBuys on-time chance fell from 84% to 44%."
+  ],
+  "actions_due_first_day": 8
+ },
+ "portfolio": {
+  "projects": 4,
+  "at_risk": 2,
+  "watch": 0,
+  "on_track": 2,
+  "findings": 15,
+  "issue_findings": 9,
+  "critical": 2,
+  "high": 5,
+  "actions": 15,
+  "issues_analysed": 27,
+  "issues_in_history": 343,
+  "events_in_history": 1803,
+  "worklogs_in_history": 1248
+ },
+ "teams": [
+  {
+   "team": "AutoAuctionsWeekly",
+   "sprint_id": "jira:1208",
+   "sprint": "AAW Sprint 8",
+   "goal": "Vehicle-history checks",
+   "start": "2026-11-30",
+   "end": "2026-12-11",
+   "day": 4,
+   "days_total": 10,
+   "days_left": 6,
+   "committed": 46.0,
+   "added": 0.0,
+   "scope": 46.0,
+   "done": 23.0,
+   "remaining": 23.0,
+   "burn_actual": 5.8,
+   "burn_needed": 3.8,
+   "burndown": [
+    {
+     "day": 0,
+     "scope": 46.0,
+     "done": 0.0,
+     "remaining": 46.0
+    },
+    {
+     "day": 1,
+     "scope": 46.0,
+     "done": 13.0,
+     "remaining": 33.0
+    },
+    {
+     "day": 2,
+     "scope": 46.0,
+     "done": 23.0,
+     "remaining": 23.0
+    },
+    {
+     "day": 3,
+     "scope": 46.0,
+     "done": 23.0,
+     "remaining": 23.0
+    },
+    {
+     "day": 4,
+     "scope": 46.0,
+     "done": 23.0,
+     "remaining": 23.0
+    }
+   ],
+   "forecast": {
+    "p_on_time": 0.874,
+    "capacity_p80": 26.0,
+    "finish_p50": 5,
+    "finish_p85": 6,
+    "days_in_sprint": 6,
+    "cone": {
+     "p10": [
+      23.0,
+      10.0,
+      5.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p50": [
+      23.0,
+      19.0,
+      14.0,
+      6.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p90": [
+      23.0,
+      23.0,
+      22.0,
+      17.0,
+      13.0,
+      5.0,
+      2.0,
+      0.0
+     ]
+    },
+    "runs": 10000,
+    "finish_p50_date": "2026-12-10",
+    "finish_p85_date": "2026-12-11",
+    "slip_days_p50": -1,
+    "linear": {
+     "slope": -5.6,
+     "intercept": 40.8,
+     "r2": 0.76,
+     "zero_day": 7.3,
+     "slip_days": -2.7
+    },
+    "history_sprints": 7
+   },
+   "velocity": {
+    "n": 7,
+    "series": [
+     40.0,
+     43.0,
+     41.0,
+     44.0,
+     42.0,
+     45.0,
+     43.0
+    ],
+    "rolling3": [
+     null,
+     null,
+     41.3,
+     42.7,
+     42.3,
+     43.7,
+     43.3
+    ],
+    "mean": 42.6,
+    "mean3": 43.3,
+    "cv": 0.033,
+    "slope": 0.29,
+    "slope_pct": 0.007,
+    "r2": 0.14,
+    "last": 43.0,
+    "drop_pct": 0.044,
+    "reliability3": 0.79,
+    "table": [
+     {
+      "name": "AAW Sprint 1",
+      "committed": 40.0,
+      "added": 0,
+      "completed": 40.0,
+      "closed": true
+     },
+     {
+      "name": "AAW Sprint 2",
+      "committed": 48.0,
+      "added": 0,
+      "completed": 43.0,
+      "closed": true
+     },
+     {
+      "name": "AAW Sprint 3",
+      "committed": 44.0,
+      "added": 0,
+      "completed": 41.0,
+      "closed": true
+     },
+     {
+      "name": "AAW Sprint 4",
+      "committed": 44.0,
+      "added": 0,
+      "completed": 44.0,
+      "closed": true
+     },
+     {
+      "name": "AAW Sprint 5",
+      "committed": 45.0,
+      "added": 0,
+      "completed": 42.0,
+      "closed": true
+     },
+     {
+      "name": "AAW Sprint 6",
+      "committed": 53.0,
+      "added": 0,
+      "completed": 45.0,
+      "closed": true
+     },
+     {
+      "name": "AAW Sprint 7",
+      "committed": 66.0,
+      "added": 0,
+      "completed": 43.0,
+      "closed": true
+     },
+     {
+      "name": "AAW Sprint 8",
+      "committed": 46.0,
+      "added": 0,
+      "completed": 23.0,
+      "closed": false
+     }
+    ]
+   },
+   "status": "on_track",
+   "open_items": 6,
+   "findings": 1,
+   "risk_scores": {
+    "AAW-189": 0.176,
+    "AAW-190": 0.968,
+    "AAW-191": 0.162,
+    "AAW-192": 0.411,
+    "AAW-193": 0.166,
+    "AAW-194": 0.323
+   }
+  },
+  {
+   "team": "BusinessesForSaleWeekly",
+   "sprint_id": "jira:1408",
+   "sprint": "BFS Sprint 8",
+   "goal": "Premium upgrades",
+   "start": "2026-11-30",
+   "end": "2026-12-11",
+   "day": 4,
+   "days_total": 10,
+   "days_left": 6,
+   "committed": 45.0,
+   "added": 0.0,
+   "scope": 45.0,
+   "done": 11.0,
+   "remaining": 34.0,
+   "burn_actual": 2.8,
+   "burn_needed": 5.7,
+   "burndown": [
+    {
+     "day": 0,
+     "scope": 45.0,
+     "done": 0.0,
+     "remaining": 45.0
+    },
+    {
+     "day": 1,
+     "scope": 45.0,
+     "done": 5.0,
+     "remaining": 40.0
+    },
+    {
+     "day": 2,
+     "scope": 45.0,
+     "done": 5.0,
+     "remaining": 40.0
+    },
+    {
+     "day": 3,
+     "scope": 45.0,
+     "done": 9.0,
+     "remaining": 36.0
+    },
+    {
+     "day": 4,
+     "scope": 45.0,
+     "done": 11.0,
+     "remaining": 34.0
+    }
+   ],
+   "forecast": {
+    "p_on_time": 0.243,
+    "capacity_p80": 17.0,
+    "finish_p50": 9,
+    "finish_p85": 12,
+    "days_in_sprint": 6,
+    "cone": {
+     "p10": [
+      34.0,
+      19.0,
+      16.0,
+      10.0,
+      4.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p50": [
+      34.0,
+      28.0,
+      26.0,
+      19.0,
+      15.0,
+      12.0,
+      8.0,
+      5.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p90": [
+      34.0,
+      34.0,
+      34.0,
+      27.0,
+      25.0,
+      24.0,
+      21.0,
+      18.0,
+      15.0,
+      12.0,
+      9.0,
+      7.0,
+      4.0,
+      1.0,
+      0.0
+     ]
+    },
+    "runs": 10000,
+    "finish_p50_date": "2026-12-16",
+    "finish_p85_date": "2026-12-21",
+    "slip_days_p50": 3,
+    "linear": {
+     "slope": -2.6,
+     "intercept": 44.2,
+     "r2": 0.94,
+     "zero_day": 17.0,
+     "slip_days": 7.0
+    },
+    "history_sprints": 7
+   },
+   "velocity": {
+    "n": 7,
+    "series": [
+     40.0,
+     41.0,
+     40.0,
+     40.0,
+     37.0,
+     34.0,
+     31.0
+    ],
+    "rolling3": [
+     null,
+     null,
+     40.3,
+     40.3,
+     39.0,
+     37.0,
+     34.0
+    ],
+    "mean": 37.6,
+    "mean3": 34.0,
+    "cv": 0.107,
+    "slope": -2.03,
+    "slope_pct": -0.055,
+    "r2": 0.91,
+    "last": 31.0,
+    "drop_pct": 0.225,
+    "reliability3": 0.78,
+    "table": [
+     {
+      "name": "BFS Sprint 1",
+      "committed": 45.0,
+      "added": 0,
+      "completed": 40.0,
+      "closed": true
+     },
+     {
+      "name": "BFS Sprint 2",
+      "committed": 54.0,
+      "added": 0,
+      "completed": 41.0,
+      "closed": true
+     },
+     {
+      "name": "BFS Sprint 3",
+      "committed": 40.0,
+      "added": 0,
+      "completed": 40.0,
+      "closed": true
+     },
+     {
+      "name": "BFS Sprint 4",
+      "committed": 60.0,
+      "added": 0,
+      "completed": 40.0,
+      "closed": true
+     },
+     {
+      "name": "BFS Sprint 5",
+      "committed": 42.0,
+      "added": 0,
+      "completed": 37.0,
+      "closed": true
+     },
+     {
+      "name": "BFS Sprint 6",
+      "committed": 44.0,
+      "added": 0,
+      "completed": 34.0,
+      "closed": true
+     },
+     {
+      "name": "BFS Sprint 7",
+      "committed": 44.0,
+      "added": 0,
+      "completed": 31.0,
+      "closed": true
+     },
+     {
+      "name": "BFS Sprint 8",
+      "committed": 45.0,
+      "added": 0,
+      "completed": 11.0,
+      "closed": false
+     }
+    ]
+   },
+   "status": "at_risk",
+   "open_items": 8,
+   "findings": 7,
+   "risk_scores": {
+    "BFS-166": 0.861,
+    "BFS-172": 0.877,
+    "BFS-173": 0.968,
+    "BFS-175": 0.021,
+    "BFS-177": 0.714,
+    "BFS-178": 0.078,
+    "BFS-179": 0.251,
+    "BFS-181": 0.214
+   }
+  },
+  {
+   "team": "BiteBuys",
+   "sprint_id": "gitlab:311008",
+   "sprint": "BITE Sprint 8",
+   "goal": "Split payments",
+   "start": "2026-11-30",
+   "end": "2026-12-11",
+   "day": 4,
+   "days_total": 10,
+   "days_left": 6,
+   "committed": 27.0,
+   "added": 16.0,
+   "scope": 43.0,
+   "done": 6.0,
+   "remaining": 37.0,
+   "burn_actual": 1.5,
+   "burn_needed": 6.2,
+   "burndown": [
+    {
+     "day": 0,
+     "scope": 27.0,
+     "done": 0.0,
+     "remaining": 27.0
+    },
+    {
+     "day": 1,
+     "scope": 27.0,
+     "done": 0.0,
+     "remaining": 27.0
+    },
+    {
+     "day": 2,
+     "scope": 27.0,
+     "done": 2.0,
+     "remaining": 25.0
+    },
+    {
+     "day": 3,
+     "scope": 38.0,
+     "done": 7.0,
+     "remaining": 31.0
+    },
+    {
+     "day": 4,
+     "scope": 43.0,
+     "done": 6.0,
+     "remaining": 37.0
+    }
+   ],
+   "forecast": {
+    "p_on_time": 0.438,
+    "capacity_p80": 28.0,
+    "finish_p50": 7,
+    "finish_p85": 9,
+    "days_in_sprint": 6,
+    "cone": {
+     "p10": [
+      37.0,
+      26.0,
+      16.0,
+      8.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p50": [
+      37.0,
+      33.0,
+      24.0,
+      18.0,
+      9.0,
+      4.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p90": [
+      37.0,
+      37.0,
+      31.0,
+      27.0,
+      18.0,
+      14.0,
+      12.0,
+      9.0,
+      5.0,
+      2.0,
+      0.0
+     ]
+    },
+    "runs": 10000,
+    "finish_p50_date": "2026-12-14",
+    "finish_p85_date": "2026-12-16",
+    "slip_days_p50": 1,
+    "linear": {
+     "slope": 2.4,
+     "intercept": 24.6,
+     "r2": 0.63,
+     "zero_day": null,
+     "slip_days": null
+    },
+    "history_sprints": 7
+   },
+   "velocity": {
+    "n": 7,
+    "series": [
+     44.0,
+     47.0,
+     38.0,
+     49.0,
+     41.0,
+     55.0,
+     39.0
+    ],
+    "rolling3": [
+     null,
+     null,
+     43.0,
+     44.7,
+     42.7,
+     48.3,
+     45.0
+    ],
+    "mean": 44.7,
+    "mean3": 45.0,
+    "cv": 0.148,
+    "slope": 0.09,
+    "slope_pct": 0.002,
+    "r2": 0.0,
+    "last": 39.0,
+    "drop_pct": 0.291,
+    "reliability3": 0.89,
+    "table": [
+     {
+      "name": "BITE Sprint 1",
+      "committed": 49.0,
+      "added": 0.0,
+      "completed": 44.0,
+      "closed": true
+     },
+     {
+      "name": "BITE Sprint 2",
+      "committed": 52.0,
+      "added": 0.0,
+      "completed": 47.0,
+      "closed": true
+     },
+     {
+      "name": "BITE Sprint 3",
+      "committed": 38.0,
+      "added": 0.0,
+      "completed": 38.0,
+      "closed": true
+     },
+     {
+      "name": "BITE Sprint 4",
+      "committed": 52.0,
+      "added": 0.0,
+      "completed": 49.0,
+      "closed": true
+     },
+     {
+      "name": "BITE Sprint 5",
+      "committed": 44.0,
+      "added": 0.0,
+      "completed": 41.0,
+      "closed": true
+     },
+     {
+      "name": "BITE Sprint 6",
+      "committed": 66.0,
+      "added": 0.0,
+      "completed": 55.0,
+      "closed": true
+     },
+     {
+      "name": "BITE Sprint 7",
+      "committed": 41.0,
+      "added": 0.0,
+      "completed": 39.0,
+      "closed": true
+     },
+     {
+      "name": "BITE Sprint 8",
+      "committed": 27.0,
+      "added": 16.0,
+      "completed": 6.0,
+      "closed": false
+     }
+    ]
+   },
+   "status": "at_risk",
+   "open_items": 9,
+   "findings": 6,
+   "risk_scores": {
+    "bitebuys/marketplace#192": 0.352,
+    "bitebuys/marketplace#193": 0.44,
+    "bitebuys/marketplace#194": 0.193,
+    "bitebuys/marketplace#195": 0.659,
+    "bitebuys/marketplace#196": 0.438,
+    "bitebuys/marketplace#199": 0.12,
+    "bitebuys/marketplace#200": 0.157,
+    "bitebuys/marketplace#201": 0.134,
+    "bitebuys/marketplace#202": 0.185
+   }
+  },
+  {
+   "team": "RugbyLeagueWeekly",
+   "sprint_id": "gitlab:318008",
+   "sprint": "RLW Sprint 8",
+   "goal": "Finals live coverage",
+   "start": "2026-11-30",
+   "end": "2026-12-11",
+   "day": 4,
+   "days_total": 10,
+   "days_left": 6,
+   "committed": 31.0,
+   "added": 0.0,
+   "scope": 31.0,
+   "done": 13.0,
+   "remaining": 18.0,
+   "burn_actual": 3.2,
+   "burn_needed": 3.0,
+   "burndown": [
+    {
+     "day": 0,
+     "scope": 31.0,
+     "done": 0.0,
+     "remaining": 31.0
+    },
+    {
+     "day": 1,
+     "scope": 31.0,
+     "done": 11.0,
+     "remaining": 20.0
+    },
+    {
+     "day": 2,
+     "scope": 31.0,
+     "done": 13.0,
+     "remaining": 18.0
+    },
+    {
+     "day": 3,
+     "scope": 31.0,
+     "done": 13.0,
+     "remaining": 18.0
+    },
+    {
+     "day": 4,
+     "scope": 31.0,
+     "done": 13.0,
+     "remaining": 18.0
+    }
+   ],
+   "forecast": {
+    "p_on_time": 0.768,
+    "capacity_p80": 17.0,
+    "finish_p50": 5,
+    "finish_p85": 7,
+    "days_in_sprint": 6,
+    "cone": {
+     "p10": [
+      18.0,
+      10.0,
+      7.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p50": [
+      18.0,
+      16.0,
+      12.0,
+      9.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "p90": [
+      18.0,
+      18.0,
+      16.0,
+      14.0,
+      9.0,
+      6.0,
+      4.0,
+      2.0,
+      0.0
+     ]
+    },
+    "runs": 10000,
+    "finish_p50_date": "2026-12-10",
+    "finish_p85_date": "2026-12-14",
+    "slip_days_p50": -1,
+    "linear": {
+     "slope": -2.8,
+     "intercept": 26.6,
+     "r2": 0.61,
+     "zero_day": 9.5,
+     "slip_days": -0.5
+    },
+    "history_sprints": 7
+   },
+   "velocity": {
+    "n": 7,
+    "series": [
+     27.0,
+     29.0,
+     28.0,
+     30.0,
+     29.0,
+     31.0,
+     30.0
+    ],
+    "rolling3": [
+     null,
+     null,
+     28.0,
+     29.0,
+     29.0,
+     30.0,
+     30.0
+    ],
+    "mean": 29.1,
+    "mean3": 30.0,
+    "cv": 0.036,
+    "slope": 0.37,
+    "slope_pct": 0.013,
+    "r2": 0.44,
+    "last": 30.0,
+    "drop_pct": 0.032,
+    "reliability3": 0.82,
+    "table": [
+     {
+      "name": "RLW Sprint 1",
+      "committed": 35.0,
+      "added": 0,
+      "completed": 27.0,
+      "closed": true
+     },
+     {
+      "name": "RLW Sprint 2",
+      "committed": 29.0,
+      "added": 0,
+      "completed": 29.0,
+      "closed": true
+     },
+     {
+      "name": "RLW Sprint 3",
+      "committed": 36.0,
+      "added": 0,
+      "completed": 28.0,
+      "closed": true
+     },
+     {
+      "name": "RLW Sprint 4",
+      "committed": 33.0,
+      "added": 0,
+      "completed": 30.0,
+      "closed": true
+     },
+     {
+      "name": "RLW Sprint 5",
+      "committed": 31.0,
+      "added": 0,
+      "completed": 29.0,
+      "closed": true
+     },
+     {
+      "name": "RLW Sprint 6",
+      "committed": 36.0,
+      "added": 0,
+      "completed": 31.0,
+      "closed": true
+     },
+     {
+      "name": "RLW Sprint 7",
+      "committed": 43.0,
+      "added": 0,
+      "completed": 30.0,
+      "closed": true
+     },
+     {
+      "name": "RLW Sprint 8",
+      "committed": 31.0,
+      "added": 0,
+      "completed": 13.0,
+      "closed": false
+     }
+    ]
+   },
+   "status": "on_track",
+   "open_items": 4,
+   "findings": 1,
+   "risk_scores": {
+    "rlw/web#163": 0.268,
+    "rlw/web#164": 0.253,
+    "rlw/web#165": 0.217,
+    "rlw/web#166": 0.375
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F-1c6dbdf9",
+   "level": "issue",
+   "kind": "overdue",
+   "severity": "critical",
+   "confidence": 0.97,
+   "team": "BusinessesForSaleWeekly",
+   "sprint": "BFS Sprint 8",
+   "key": "BFS-166",
+   "ref": "BFS-166",
+   "title": "Premium listing upgrade checkout (part 2)",
+   "assignee": "Chloe Nguyen",
+   "url": "https://your-company.atlassian.net/browse/BFS-166",
+   "due": "2026-11-27",
+   "points": 8.0,
+   "headline": "Overdue since Fri 27 Nov (4.0 days) and carried over from the last sprint; now in review",
+   "signals": [
+    {
+     "rule": "R-OVERDUE",
+     "kind": "overdue",
+     "severity": "high",
+     "text": "Overdue since Fri 27 Nov (4.0 days) and carried over from the last sprint; now in review"
+    }
+   ],
+   "rules": [
+    "R-OVERDUE"
+   ],
+   "evidence": {
+    "status": "In review",
+    "points": 8.0,
+    "due": "2026-11-27",
+    "days_left": 0.0,
+    "logged_h": 62.5,
+    "estimate_h": 41.0,
+    "overdue_days": 4.0,
+    "due_date": "Fri 27 Nov"
+   },
+   "model": {
+    "probability": 0.861,
+    "top_factors": [
+     {
+      "feature": "feasibility_gap",
+      "label": "work left vs days left",
+      "value": 0.3,
+      "contribution": 0.763
+     },
+     {
+      "feature": "logged_ratio",
+      "label": "time logged vs estimate",
+      "value": 1.52,
+      "contribution": 0.23
+     },
+     {
+      "feature": "estimate_h",
+      "label": "estimate",
+      "value": 41.0,
+      "contribution": -0.092
+     }
+    ]
+   },
+   "action_id": "A-1c6dbdf9"
+  },
+  {
+   "id": "F-99a0149b",
+   "level": "sprint",
+   "kind": "forecast",
+   "severity": "critical",
+   "confidence": 0.9,
+   "team": "BusinessesForSaleWeekly",
+   "sprint": "BFS Sprint 8",
+   "key": null,
+   "title": "BFS Sprint 8",
+   "headline": "24% chance to finish BFS Sprint 8 on time; median finish Wed 16 Dec (+3 days)",
+   "rules": [
+    "S-FORECAST"
+   ],
+   "signals": [],
+   "evidence": {
+    "p_on_time": 0.243,
+    "remaining": 34.0,
+    "days_left": 6,
+    "burn_actual": 2.8,
+    "burn_needed": 5.7,
+    "finish_p50": "2026-12-16",
+    "finish_p85": "2026-12-21",
+    "linear_slope": -2.6,
+    "linear_slip_days": 7.0,
+    "cut_points": 20,
+    "cut_keys": "BFS-173, BFS-179, BFS-181",
+    "target": 80,
+    "sprint": "BFS Sprint 8",
+    "mc_runs": 10000
+   },
+   "model": {},
+   "action_id": "A-99a0149b"
+  },
+  {
+   "id": "F-cced2f42",
+   "level": "sprint",
+   "kind": "forecast",
+   "severity": "high",
+   "confidence": 0.98,
+   "team": "BiteBuys",
+   "sprint": "BITE Sprint 8",
+   "key": null,
+   "title": "BITE Sprint 8",
+   "headline": "44% chance to finish BITE Sprint 8 on time; median finish Mon 14 Dec (+1 day)",
+   "rules": [
+    "S-FORECAST"
+   ],
+   "signals": [],
+   "evidence": {
+    "p_on_time": 0.438,
+    "remaining": 37.0,
+    "days_left": 6,
+    "burn_actual": 1.5,
+    "burn_needed": 6.2,
+    "finish_p50": "2026-12-14",
+    "finish_p85": "2026-12-16",
+    "linear_slope": 2.4,
+    "linear_slip_days": null,
+    "cut_points": 10,
+    "cut_keys": "BITE#202, BITE#195, BITE#193",
+    "target": 80,
+    "sprint": "BITE Sprint 8",
+    "mc_runs": 10000
+   },
+   "model": {},
+   "action_id": "A-cced2f42"
+  },
+  {
+   "id": "F-61d41ad1",
+   "level": "issue",
+   "kind": "blocked",
+   "severity": "high",
+   "confidence": 0.97,
+   "team": "AutoAuctionsWeekly",
+   "sprint": "AAW Sprint 8",
+   "key": "AAW-190",
+   "ref": "AAW-190",
+   "title": "PPSR vehicle-history check at checkout",
+   "assignee": "Josh Pearce",
+   "url": "https://your-company.atlassian.net/browse/AAW-190",
+   "due": "2026-12-08",
+   "points": 5.0,
+   "headline": "Blocked 1.9 days by VEND-27; due Tue 8 Dec",
+   "signals": [
+    {
+     "rule": "R-BLOCKED",
+     "kind": "blocked",
+     "severity": "high",
+     "text": "Blocked 1.9 days by VEND-27; due Tue 8 Dec"
+    }
+   ],
+   "rules": [
+    "R-BLOCKED"
+   ],
+   "evidence": {
+    "status": "Blocked",
+    "points": 5.0,
+    "due": "2026-12-08",
+    "days_left": 3.0,
+    "logged_h": 6.2,
+    "estimate_h": 22.5,
+    "blocked_days": 1.9,
+    "blocker": "VEND-27"
+   },
+   "model": {
+    "probability": 0.968,
+    "top_factors": [
+     {
+      "feature": "feasibility_gap",
+      "label": "work left vs days left",
+      "value": 0.0,
+      "contribution": 0.184
+     },
+     {
+      "feature": "st_blocked",
+      "label": "blocked",
+      "value": 1.0,
+      "contribution": 0.034
+     },
+     {
+      "feature": "logged_ratio",
+      "label": "time logged vs estimate",
+      "value": 0.28,
+      "contribution": 0.009
+     }
+    ]
+   },
+   "action_id": "A-61d41ad1"
+  },
+  {
+   "id": "F-4cb644a2",
+   "level": "sprint",
+   "kind": "scope_creep",
+   "severity": "high",
+   "confidence": 0.95,
+   "team": "BiteBuys",
+   "sprint": "BITE Sprint 8",
+   "key": null,
+   "title": "BITE Sprint 8",
+   "headline": "16 pts (+59%) added to BITE Sprint 8 after day 1",
+   "rules": [
+    "S-SCOPE"
+   ],
+   "signals": [],
+   "evidence": {
+    "committed": 27.0,
+    "added_points": 16,
+    "added_pct": 0.59,
+    "added_keys": "BITE#199, BITE#200, BITE#201, BITE#202",
+    "sprint": "BITE Sprint 8",
+    "added_items_at_risk": []
+   },
+   "model": {},
+   "action_id": "A-4cb644a2"
+  },
+  {
+   "id": "F-b7a5695f",
+   "level": "team",
+   "kind": "velocity_trend",
+   "severity": "high",
+   "confidence": 0.92,
+   "team": "BusinessesForSaleWeekly",
+   "sprint": "BFS Sprint 8",
+   "key": null,
+   "title": "BusinessesForSaleWeekly",
+   "headline": "Velocity down 3 sprints in a row: 40 → 31 pts (−22%)",
+   "rules": [
+    "S-VELOCITY"
+   ],
+   "signals": [],
+   "evidence": {
+    "series": [
+     41.0,
+     40.0,
+     40.0,
+     37.0,
+     34.0,
+     31.0
+    ],
+    "slope": -2.03,
+    "slope_pct": -0.055,
+    "r2": 0.91,
+    "cv": 0.107,
+    "drop_pct": 22,
+    "window": 3
+   },
+   "model": {},
+   "action_id": "A-b7a5695f"
+  },
+  {
+   "id": "F-f2b8f3e6",
+   "level": "issue",
+   "kind": "due_risk",
+   "severity": "high",
+   "confidence": 0.88,
+   "team": "BusinessesForSaleWeekly",
+   "sprint": "BFS Sprint 8",
+   "key": "BFS-173",
+   "ref": "BFS-173",
+   "title": "Listing valuation calculator v2",
+   "assignee": "Chloe Nguyen",
+   "url": "https://your-company.atlassian.net/browse/BFS-173",
+   "due": "2026-12-10",
+   "points": 8.0,
+   "headline": "Not started: needs ~6.0 days, 5.0 left before Thu 10 Dec",
+   "signals": [
+    {
+     "rule": "R-DUE",
+     "kind": "due_risk",
+     "severity": "high",
+     "text": "Not started: needs ~6.0 days, 5.0 left before Thu 10 Dec"
+    }
+   ],
+   "rules": [
+    "R-DUE"
+   ],
+   "evidence": {
+    "status": "To do",
+    "points": 8.0,
+    "due": "2026-12-10",
+    "days_left": 5.0,
+    "logged_h": 0.0,
+    "estimate_h": 36.0,
+    "needed_days": 6.0,
+    "due_date": "Thu 10 Dec"
+   },
+   "model": {
+    "probability": 0.968,
+    "top_factors": [
+     {
+      "feature": "feasibility_gap",
+      "label": "work left vs days left",
+      "value": 1.04,
+      "contribution": 0.706
+     },
+     {
+      "feature": "estimate_h",
+      "label": "estimate",
+      "value": 36.0,
+      "contribution": 0.045
+     },
+     {
+      "feature": "logged_ratio",
+      "label": "time logged vs estimate",
+      "value": 0.0,
+      "contribution": 0.01
+     }
+    ]
+   },
+   "action_id": "A-f2b8f3e6"
+  },
+  {
+   "id": "F-ea553797",
+   "level": "issue",
+   "kind": "stale",
+   "severity": "medium",
+   "confidence": 0.91,
+   "team": "BusinessesForSaleWeekly",
+   "sprint": "BFS Sprint 8",
+   "key": "BFS-172",
+   "ref": "BFS-172",
+   "title": "Premium listing upgrade checkout",
+   "assignee": "Ben Carter",
+   "url": "https://your-company.atlassian.net/browse/BFS-172",
+   "due": "2026-12-08",
+   "points": 5.0,
+   "headline": "In progress, no worklog or status change for 2.8 days",
+   "signals": [
+    {
+     "rule": "R-STALE",
+     "kind": "stale",
+     "severity": "medium",
+     "text": "In progress, no worklog or status change for 2.8 days"
+    },
+    {
+     "rule": "R-DUE",
+     "kind": "due_risk",
+     "severity": "medium",
+     "text": "In progress: needs ~3.3 days, 3.0 left before Tue 8 Dec"
+    }
+   ],
+   "rules": [
+    "R-STALE",
+    "R-DUE"
+   ],
+   "evidence": {
+    "status": "In progress",
+    "points": 5.0,
+    "due": "2026-12-08",
+    "days_left": 3.0,
+    "logged_h": 4.2,
+    "estimate_h": 22.5,
+    "stale_days": 2.8,
+    "needed_days": 3.3,
+    "due_date": "Tue 8 Dec"
+   },
+   "model": {
+    "probability": 0.877,
+    "top_factors": [
+     {
+      "feature": "feasibility_gap",
+      "label": "work left vs days left",
+      "value": 0.31,
+      "contribution": 0.466
+     },
+     {
+      "feature": "st_in_progress",
+      "label": "in progress",
+      "value": 1.0,
+      "contribution": -0.055
+     },
+     {
+      "feature": "estimate_h",
+      "label": "estimate",
+      "value": 22.5,
+      "contribution": 0.04
+     }
+    ]
+   },
+   "action_id": "A-ea553797"
+  },
+  {
+   "id": "F-37e0bd81",
+   "level": "person",
+   "kind": "wip",
+   "severity": "medium",
+   "confidence": 0.9,
+   "team": "BiteBuys",
+   "sprint": "BITE Sprint 8",
+   "key": null,
+   "title": "Zara Ahmed",
+   "assignee": "Zara Ahmed",
+   "headline": "Zara Ahmed has 5 items in progress (WIP limit 3)",
+   "rules": [
+    "R-WIP"
+   ],
+   "signals": [],
+   "evidence": {
+    "person": "Zara Ahmed",
+    "wip": 5,
+    "limit": 3,
+    "items": [
+     "BITE#194",
+     "BITE#195",
+     "BITE#196",
+     "BITE#199",
+     "BITE#201"
+    ],
+    "handover_key": "BITE#195"
+   },
+   "model": {},
+   "action_id": "A-37e0bd81"
+  },
+  {
+   "id": "F-b7586135",
+   "level": "sprint",
+   "kind": "overcommit",
+   "severity": "medium",
+   "confidence": 0.85,
+   "team": "BusinessesForSaleWeekly",
+   "sprint": "BFS Sprint 8",
+   "key": null,
+   "title": "BFS Sprint 8",
+   "headline": "Committed 45 pts vs a 3-sprint average of 34",
+   "rules": [
+    "S-OVERCOMMIT"
+   ],
+   "signals": [],
+   "evidence": {
+    "committed": 45,
+    "avg_velocity": 34,
+    "sprint": "BFS Sprint 8"
+   },
+   "model": {},
+   "action_id": "A-b7586135"
+  },
+  {
+   "id": "F-80079549",
+   "level": "issue",
+   "kind": "reopened",
+   "severity": "medium",
+   "confidence": 0.85,
+   "team": "BiteBuys",
+   "sprint": "BITE Sprint 8",
+   "key": "bitebuys/marketplace#193",
+   "ref": "BITE#193",
+   "title": "Delivery slot picker",
+   "assignee": "Mia Johnson",
+   "url": "https://gitlab.demo.internal/bitebuys/marketplace/-/issues/193",
+   "due": "2026-12-07",
+   "points": 3.0,
+   "headline": "Reopened after QA (1×); now in progress",
+   "signals": [
+    {
+     "rule": "R-REOPEN",
+     "kind": "reopened",
+     "severity": "medium",
+     "text": "Reopened after QA (1×); now in progress"
+    }
+   ],
+   "rules": [
+    "R-REOPEN"
+   ],
+   "evidence": {
+    "status": "In progress",
+    "points": 3.0,
+    "due": "2026-12-07",
+    "days_left": 2.0,
+    "logged_h": 12.5,
+    "estimate_h": 13.5,
+    "reopened": 1
+   },
+   "model": {
+    "probability": 0.44,
+    "top_factors": [
+     {
+      "feature": "feasibility_gap",
+      "label": "work left vs days left",
+      "value": -1.19,
+      "contribution": 0.213
+     },
+     {
+      "feature": "st_in_progress",
+      "label": "in progress",
+      "value": 1.0,
+      "contribution": -0.058
+     },
+     {
+      "feature": "estimate_h",
+      "label": "estimate",
+      "value": 13.5,
+      "contribution": 0.029
+     }
+    ]
+   },
+   "action_id": "A-80079549"
+  },
+  {
+   "id": "F-5b74ef8e",
+   "level": "issue",
+   "kind": "review_wait",
+   "severity": "medium",
+   "confidence": 0.83,
+   "team": "BusinessesForSaleWeekly",
+   "sprint": "BFS Sprint 8",
+   "key": "BFS-177",
+   "ref": "BFS-177",
+   "title": "NDA e-sign flow for buyer enquiries",
+   "assignee": "Aisha Rahman",
+   "url": "https://your-company.atlassian.net/browse/BFS-177",
+   "due": "2026-12-07",
+   "points": 3.0,
+   "headline": "Waiting 2.1 days for code review; due Mon 7 Dec",
+   "signals": [
+    {
+     "rule": "R-REVIEW",
+     "kind": "review_wait",
+     "severity": "medium",
+     "text": "Waiting 2.1 days for code review; due Mon 7 Dec"
+    }
+   ],
+   "rules": [
+    "R-REVIEW"
+   ],
+   "evidence": {
+    "status": "In review",
+    "points": 3.0,
+    "due": "2026-12-07",
+    "days_left": 2.0,
+    "logged_h": 8.8,
+    "estimate_h": 13.5,
+    "review_days": 2.1
+   },
+   "model": {
+    "probability": 0.714,
+    "top_factors": [
+     {
+      "feature": "days_since_activity",
+      "label": "days without activity",
+      "value": 2.1,
+      "contribution": 0.339
+     },
+     {
+      "feature": "assignee_wip",
+      "label": "assignee WIP",
+      "value": 0.0,
+      "contribution": 0.069
+     },
+     {
+      "feature": "logged_ratio",
+      "label": "time logged vs estimate",
+      "value": 0.65,
+      "contribution": 0.047
+     }
+    ]
+   },
+   "action_id": "A-5b74ef8e"
+  },
+  {
+   "id": "F-0e2c748a",
+   "level": "issue",
+   "kind": "review_wait",
+   "severity": "medium",
+   "confidence": 0.75,
+   "team": "RugbyLeagueWeekly",
+   "sprint": "RLW Sprint 8",
+   "key": "rlw/web#165",
+   "ref": "RLW#165",
+   "title": "Live match centre: score feed failover",
+   "assignee": "Ella Wilson",
+   "url": "https://gitlab.demo.internal/rlw/web/-/issues/165",
+   "due": "2026-12-08",
+   "points": 3.0,
+   "headline": "Waiting 2.1 days for code review; due Tue 8 Dec",
+   "signals": [
+    {
+     "rule": "R-REVIEW",
+     "kind": "review_wait",
+     "severity": "medium",
+     "text": "Waiting 2.1 days for code review; due Tue 8 Dec"
+    }
+   ],
+   "rules": [
+    "R-REVIEW"
+   ],
+   "evidence": {
+    "status": "In review",
+    "points": 3.0,
+    "due": "2026-12-08",
+    "days_left": 3.0,
+    "logged_h": 10.8,
+    "estimate_h": 13.5,
+    "review_days": 2.1
+   },
+   "model": {
+    "probability": 0.217,
+    "top_factors": [
+     {
+      "feature": "feasibility_gap",
+      "label": "work left vs days left",
+      "value": -2.7,
+      "contribution": -0.391
+     },
+     {
+      "feature": "logged_ratio",
+      "label": "time logged vs estimate",
+      "value": 0.8,
+      "contribution": 0.009
+     },
+     {
+      "feature": "estimate_h",
+      "label": "estimate",
+      "value": 13.5,
+      "contribution": 0.007
+     }
+    ]
+   },
+   "action_id": "A-0e2c748a"
+  },
+  {
+   "id": "F-ae814dac",
+   "level": "issue",
+   "kind": "overrun",
+   "severity": "medium",
+   "confidence": 0.67,
+   "team": "BiteBuys",
+   "sprint": "BITE Sprint 8",
+   "key": "bitebuys/marketplace#192",
+   "ref": "BITE#192",
+   "title": "Split payments across sellers",
+   "assignee": "Noah Williams",
+   "url": "https://gitlab.demo.internal/bitebuys/marketplace/-/issues/192",
+   "due": "2026-12-08",
+   "points": 5.0,
+   "headline": "23.5h logged vs 18.0h estimate (1.3×, z = 1.0)",
+   "signals": [
+    {
+     "rule": "R-OVERRUN",
+     "kind": "overrun",
+     "severity": "medium",
+     "text": "23.5h logged vs 18.0h estimate (1.3×, z = 1.0)"
+    }
+   ],
+   "rules": [
+    "R-OVERRUN"
+   ],
+   "evidence": {
+    "status": "In progress",
+    "points": 5.0,
+    "due": "2026-12-08",
+    "days_left": 3.0,
+    "logged_h": 23.5,
+    "estimate_h": 18.0,
+    "ratio": 1.31,
+    "z": 1.0,
+    "team_mean_ratio": 0.94
+   },
+   "model": {
+    "probability": 0.352,
+    "top_factors": [
+     {
+      "feature": "logged_ratio",
+      "label": "time logged vs estimate",
+      "value": 1.31,
+      "contribution": 0.111
+     },
+     {
+      "feature": "days_in_status",
+      "label": "days in current status",
+      "value": 3.7,
+      "contribution": -0.01
+     },
+     {
+      "feature": "st_in_progress",
+      "label": "in progress",
+      "value": 1.0,
+      "contribution": -0.007
+     }
+    ]
+   },
+   "action_id": "A-ae814dac"
+  },
+  {
+   "id": "F-97e38096",
+   "level": "issue",
+   "kind": "model_risk",
+   "severity": "medium",
+   "confidence": 0.66,
+   "team": "BiteBuys",
+   "sprint": "BITE Sprint 8",
+   "key": "bitebuys/marketplace#195",
+   "ref": "BITE#195",
+   "title": "Promo codes engine",
+   "assignee": "Zara Ahmed",
+   "url": "https://gitlab.demo.internal/bitebuys/marketplace/-/issues/195",
+   "due": "2026-12-10",
+   "points": 5.0,
+   "headline": "Risk model: 66% likely to miss Thu 10 Dec (driven by days without activity)",
+   "signals": [
+    {
+     "rule": "M-GBM",
+     "kind": "model_risk",
+     "severity": "medium",
+     "text": "Risk model: 66% likely to miss Thu 10 Dec (driven by days without activity)"
+    }
+   ],
+   "rules": [
+    "M-GBM"
+   ],
+   "evidence": {
+    "status": "In progress",
+    "points": 5.0,
+    "due": "2026-12-10",
+    "days_left": 5.0,
+    "logged_h": 5.8,
+    "estimate_h": 22.5,
+    "probability": "66%",
+    "top_factor": "days without activity"
+   },
+   "model": {
+    "probability": 0.659,
+    "top_factors": [
+     {
+      "feature": "days_since_activity",
+      "label": "days without activity",
+      "value": 1.06,
+      "contribution": 0.184
+     },
+     {
+      "feature": "assignee_wip",
+      "label": "assignee WIP",
+      "value": 5.0,
+      "contribution": -0.081
+     },
+     {
+      "feature": "feasibility_gap",
+      "label": "work left vs days left",
+      "value": -1.92,
+      "contribution": 0.073
+     }
+    ]
+   },
+   "action_id": "A-97e38096"
+  }
+ ],
+ "actions": [
+  {
+   "id": "A-97e38096",
+   "finding_id": "F-97e38096",
+   "rule": "PB-07",
+   "team": "BiteBuys",
+   "key": "bitebuys/marketplace#195",
+   "ref": "BITE#195",
+   "text": "Check BITE#195 at stand-up: the risk model scores it 66% likely to slip (days without activity).",
+   "owner": "Marco Rossi",
+   "owner_role": "delivery lead",
+   "due": "2026-12-04T10:00:00+11:00",
+   "due_label": "Fri 4 Dec, 10:00",
+   "priority": 4,
+   "severity": "medium"
+  },
+  {
+   "id": "A-1c6dbdf9",
+   "finding_id": "F-1c6dbdf9",
+   "rule": "PB-08",
+   "team": "BusinessesForSaleWeekly",
+   "key": "BFS-166",
+   "ref": "BFS-166",
+   "text": "Re-plan BFS-166: overdue since Fri 27 Nov. Chloe Nguyen to confirm a realistic finish date and tell stakeholders today.",
+   "owner": "Grace O'Neill",
+   "owner_role": "delivery lead",
+   "due": "2026-12-04T12:00:00+11:00",
+   "due_label": "Fri 4 Dec, 12:00",
+   "priority": 1,
+   "severity": "critical"
+  },
+  {
+   "id": "A-ea553797",
+   "finding_id": "F-ea553797",
+   "rule": "PB-02",
+   "team": "BusinessesForSaleWeekly",
+   "key": "BFS-172",
+   "ref": "BFS-172",
+   "text": "15-minute swarm on BFS-172 with Ben Carter: no activity for 2.8 days. Re-plan or hand over today.",
+   "owner": "Grace O'Neill",
+   "owner_role": "delivery lead",
+   "due": "2026-12-04T12:00:00+11:00",
+   "due_label": "Fri 4 Dec, 12:00",
+   "priority": 2,
+   "severity": "medium"
+  },
+  {
+   "id": "A-37e0bd81",
+   "finding_id": "F-37e0bd81",
+   "rule": "PB-14",
+   "team": "BiteBuys",
+   "key": null,
+   "ref": null,
+   "text": "Rebalance Zara Ahmed: 5 items in progress (limit 3). Hand BITE#195 to a teammate with capacity.",
+   "owner": "Marco Rossi",
+   "owner_role": "delivery lead",
+   "due": "2026-12-04T12:00:00+11:00",
+   "due_label": "Fri 4 Dec, 12:00",
+   "priority": 2,
+   "severity": "medium"
+  },
+  {
+   "id": "A-5b74ef8e",
+   "finding_id": "F-5b74ef8e",
+   "rule": "PB-05",
+   "team": "BusinessesForSaleWeekly",
+   "key": "BFS-177",
+   "ref": "BFS-177",
+   "text": "Assign a second reviewer to BFS-177 (waiting 2.1 days) and hold the 24-hour review SLA.",
+   "owner": "Grace O'Neill",
+   "owner_role": "delivery lead",
+   "due": "2026-12-04T12:00:00+11:00",
+   "due_label": "Fri 4 Dec, 12:00",
+   "priority": 3,
+   "severity": "medium"
+  },
+  {
+   "id": "A-0e2c748a",
+   "finding_id": "F-0e2c748a",
+   "rule": "PB-05",
+   "team": "RugbyLeagueWeekly",
+   "key": "rlw/web#165",
+   "ref": "RLW#165",
+   "text": "Assign a second reviewer to RLW#165 (waiting 2.1 days) and hold the 24-hour review SLA.",
+   "owner": "Sam Taylor",
+   "owner_role": "delivery lead",
+   "due": "2026-12-04T12:00:00+11:00",
+   "due_label": "Fri 4 Dec, 12:00",
+   "priority": 3,
+   "severity": "medium"
+  },
+  {
+   "id": "A-61d41ad1",
+   "finding_id": "F-61d41ad1",
+   "rule": "PB-01",
+   "team": "AutoAuctionsWeekly",
+   "key": "AAW-190",
+   "ref": "AAW-190",
+   "text": "Unblock AAW-190: chase VEND-27 with its owner and agree an unblock date; escalate if no date by Fri 4 Dec 15:00.",
+   "owner": "Priya Raman",
+   "owner_role": "delivery lead",
+   "due": "2026-12-04T15:00:00+11:00",
+   "due_label": "Fri 4 Dec, 15:00",
+   "priority": 1,
+   "severity": "high"
+  },
+  {
+   "id": "A-f2b8f3e6",
+   "finding_id": "F-f2b8f3e6",
+   "rule": "PB-04",
+   "team": "BusinessesForSaleWeekly",
+   "key": "BFS-173",
+   "ref": "BFS-173",
+   "text": "BFS-173 needs about 6 days but 5 remain before Thu 10 Dec: start it now with a pair, or move the due date.",
+   "owner": "Daniel Kovac",
+   "owner_role": "product owner",
+   "due": "2026-12-04T17:00:00+11:00",
+   "due_label": "Fri 4 Dec, 17:00",
+   "priority": 2,
+   "severity": "high"
+  },
+  {
+   "id": "A-ae814dac",
+   "finding_id": "F-ae814dac",
+   "rule": "PB-03",
+   "team": "BiteBuys",
+   "key": "bitebuys/marketplace#192",
+   "ref": "BITE#192",
+   "text": "Re-estimate BITE#192 (23.5h logged vs 18h estimated) and agree a cut line with Emily Tran.",
+   "owner": "Noah Williams",
+   "owner_role": "assignee",
+   "due": "2026-12-07T10:00:00+11:00",
+   "due_label": "Mon 7 Dec, 10:00",
+   "priority": 2,
+   "severity": "medium"
+  },
+  {
+   "id": "A-99a0149b",
+   "finding_id": "F-99a0149b",
+   "rule": "PB-10",
+   "team": "BusinessesForSaleWeekly",
+   "key": null,
+   "ref": null,
+   "text": "Hold a scope call for BFS Sprint 8: drop or defer about 20 pts (BFS-173, BFS-179, BFS-181) to restore an 80% on-time chance.",
+   "owner": "Daniel Kovac",
+   "owner_role": "product owner",
+   "due": "2026-12-07T12:00:00+11:00",
+   "due_label": "Mon 7 Dec, 12:00",
+   "priority": 1,
+   "severity": "critical"
+  },
+  {
+   "id": "A-cced2f42",
+   "finding_id": "F-cced2f42",
+   "rule": "PB-10",
+   "team": "BiteBuys",
+   "key": null,
+   "ref": null,
+   "text": "Hold a scope call for BITE Sprint 8: drop or defer about 10 pts (BITE#202, BITE#195, BITE#193) to restore an 80% on-time chance.",
+   "owner": "Emily Tran",
+   "owner_role": "product owner",
+   "due": "2026-12-07T12:00:00+11:00",
+   "due_label": "Mon 7 Dec, 12:00",
+   "priority": 1,
+   "severity": "high"
+  },
+  {
+   "id": "A-4cb644a2",
+   "finding_id": "F-4cb644a2",
+   "rule": "PB-11",
+   "team": "BiteBuys",
+   "key": null,
+   "ref": null,
+   "text": "Freeze BITE Sprint 8 scope: 16 pts were added after day 1. Swap out equal points or move BITE#199, BITE#200, BITE#201, BITE#202 to the next sprint.",
+   "owner": "Emily Tran",
+   "owner_role": "product owner",
+   "due": "2026-12-07T12:00:00+11:00",
+   "due_label": "Mon 7 Dec, 12:00",
+   "priority": 2,
+   "severity": "high"
+  },
+  {
+   "id": "A-80079549",
+   "finding_id": "F-80079549",
+   "rule": "PB-06",
+   "team": "BiteBuys",
+   "key": "bitebuys/marketplace#193",
+   "ref": "BITE#193",
+   "text": "Root-cause the QA failure on BITE#193 with QA and Mia Johnson; add the missing test before re-review.",
+   "owner": "Mia Johnson",
+   "owner_role": "assignee",
+   "due": "2026-12-07T12:00:00+11:00",
+   "due_label": "Mon 7 Dec, 12:00",
+   "priority": 3,
+   "severity": "medium"
+  },
+  {
+   "id": "A-b7586135",
+   "finding_id": "F-b7586135",
+   "rule": "PB-13",
+   "team": "BusinessesForSaleWeekly",
+   "key": null,
+   "ref": null,
+   "text": "BFS Sprint 8 is committed at 45 pts against a 3-sprint average of 34: plan the next sprint at or below 34 pts.",
+   "owner": "Daniel Kovac",
+   "owner_role": "product owner",
+   "due": "2026-12-10T12:00:00+11:00",
+   "due_label": "Thu 10 Dec, 12:00",
+   "priority": 3,
+   "severity": "medium"
+  },
+  {
+   "id": "A-b7a5695f",
+   "finding_id": "F-b7a5695f",
+   "rule": "PB-12",
+   "team": "BusinessesForSaleWeekly",
+   "key": null,
+   "ref": null,
+   "text": "Velocity has fallen 22% over 3 sprints. Review capacity, interruptions and on-call load at Friday's retro.",
+   "owner": "Ruth Okafor",
+   "owner_role": "engineering manager",
+   "due": "2026-12-10T16:00:00+11:00",
+   "due_label": "Thu 10 Dec, 16:00",
+   "priority": 3,
+   "severity": "high"
+  }
+ ],
+ "model": {
+  "training_rows": 1852,
+  "positive_rate": 0.388,
+  "holdout_latest_sprint": {
+   "auc": 0.733,
+   "rows": 268,
+   "positives": 160,
+   "precision": 0.926,
+   "recall": 0.394
+  },
+  "importances": {
+   "feasibility_gap": 0.548,
+   "estimate_h": 0.234,
+   "days_since_activity": 0.063,
+   "logged_ratio": 0.044,
+   "days_in_status": 0.034,
+   "assignee_wip": 0.015,
+   "blocked_days": 0.015,
+   "st_in_progress": 0.012
+  },
+  "kind": "gradient_boosting",
+  "version": "gbm-e31f5c4448"
+ },
+ "sources": [
+  {
+   "source": "jira-cloud",
+   "type": "jira",
+   "mode": "fixture",
+   "requests": 6,
+   "sha256": "971e4f9c27ff32ed923ce9f1e709803431e192dd89ce36a46f232c2b85d7d18e",
+   "rows": {
+    "sprints": 16,
+    "issues": 175,
+    "membership": 196,
+    "events": 726,
+    "worklogs": 632
+   },
+   "archive": "out/snapshots/971e4f9c27ff32ed923ce9f1e709803431e192dd89ce36a46f232c2b85d7d18e.json.gz"
+  },
+  {
+   "source": "gitlab-bitebuys",
+   "type": "gitlab",
+   "mode": "fixture",
+   "requests": 310,
+   "sha256": "e26829e13847517fa60d9517e7a10557e4cb45ea8a95dfd385faee38b592175c",
+   "rows": {
+    "sprints": 8,
+    "issues": 102,
+    "membership": 109,
+    "events": 634,
+    "worklogs": 0
+   },
+   "archive": "out/snapshots/e26829e13847517fa60d9517e7a10557e4cb45ea8a95dfd385faee38b592175c.json.gz"
+  },
+  {
+   "source": "gitlab-rlw",
+   "type": "gitlab",
+   "mode": "fixture",
+   "requests": 201,
+   "sha256": "a1d21b9dc05ad9d611cdc2f81adaa41c8c947e9c7ece3e8a44ac23bdab3f0221",
+   "rows": {
+    "sprints": 8,
+    "issues": 66,
+    "membership": 74,
+    "events": 443,
+    "worklogs": 0
+   },
+   "archive": "out/snapshots/a1d21b9dc05ad9d611cdc2f81adaa41c8c947e9c7ece3e8a44ac23bdab3f0221.json.gz"
+  },
+  {
+   "source": "timesheets",
+   "type": "csv_timesheet",
+   "mode": "file",
+   "requests": 1,
+   "sha256": "c353f9d58ebb2331987c587bab02bfdcb18434664cc9a4e098f1edf162658b24",
+   "rows": {
+    "sprints": 0,
+    "issues": 0,
+    "membership": 0,
+    "events": 0,
+    "worklogs": 617
+   },
+   "archive": "out/snapshots/c353f9d58ebb2331987c587bab02bfdcb18434664cc9a4e098f1edf162658b24.json.gz"
+  }
+ ],
+ "data_quality": [
+  {
+   "check": "story_points_present",
+   "status": "fixed",
+   "count": 1,
+   "detail": "missing story points / weight set to the team median",
+   "keys": [
+    "bitebuys/marketplace#117"
+   ]
+  },
+  {
+   "check": "estimate_present",
+   "status": "pass",
+   "count": 0
+  },
+  {
+   "check": "worklogs_matched",
+   "status": "warn",
+   "count": 1,
+   "detail": "time entries that match no issue were excluded"
+  },
+  {
+   "check": "worklog_hours_valid",
+   "status": "pass",
+   "count": 0
+  },
+  {
+   "check": "status_mapped",
+   "status": "pass",
+   "count": 0,
+   "detail": ""
+  },
+  {
+   "check": "issue_keys_unique",
+   "status": "pass",
+   "count": 0
+  }
+ ],
+ "playbook": {
+  "version": "1.4",
+  "sha256": "d40c97ce36654a74628d2bad7bada3ecdd7ffcaf318b0b36ca0e8cb560f0f7e1"
+ },
+ "config_sha256": "4ad018d066e30923be754e5b676e5fdb2c7c38e21b007e2a363f0a910d3551ca"
+}

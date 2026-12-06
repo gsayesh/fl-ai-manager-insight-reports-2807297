@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+jinja2>=3.1
+pyyaml>=6.0
+requests>=2.31
+apscheduler>=3.10,<4
+fastapi>=0.110
+uvicorn>=0.29
+# optional: LLM narrative (narrative.mode: llm)
+# anthropic>=1.0
+# tests
+pytest>=8

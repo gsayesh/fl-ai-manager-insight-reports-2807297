@@ -1,0 +1,31 @@
+:root{
+  --paper:#F4F2ED; --card:#FFFFFF; --ink:#141A26; --ink2:#4A5263; --ink3:#868C9B; --rule:#E4E0D7; --rule2:#EEEBE4;
+  --red:#C2412D; --red-s:#FBEAE5; --amber:#B7791F; --amber-s:#F8EFDD; --green:#2E7D5B; --green-s:#E3F1EA;
+  --accent:#2B4ACB; --accent-s:#E9EDFB; --night:#121826;
+  --serif:"Newsreader", "Source Serif 4", Georgia, serif;
+  --sans:"Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono:"JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:13px;line-height:1.45;
+  font-feature-settings:"tnum" 1,"cv11" 1;-webkit-font-smoothing:antialiased}
+.serif{font-family:var(--serif);font-variant-numeric:lining-nums}
+.mono{font-family:var(--mono);font-size:11.5px}
+.muted{color:var(--ink2)} .faint{color:var(--ink3)}
+.chart .ax{font:500 10.5px var(--sans);fill:#8A90A0}
+.chart .ax-strong{fill:#141A26;font-weight:600}
+.chart .ax-tag{font-size:10px;fill:#8A90A0;font-style:italic}
+.chart .ax-call{font:600 11px var(--sans)}
+.pill{display:inline-flex;align-items:center;gap:6px;font:600 10.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;
+  padding:3px 8px 3px 7px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.pill.at_risk{background:var(--red-s);color:var(--red)} .pill.at_risk i{background:var(--red)}
+.pill.watch{background:var(--amber-s);color:#8F5B0C} .pill.watch i{background:var(--amber)}
+.pill.on_track{background:var(--green-s);color:var(--green)} .pill.on_track i{background:var(--green)}
+.sev{display:inline-block;min-width:62px;text-align:center;font:600 10px var(--sans);letter-spacing:.07em;text-transform:uppercase;
+  padding:3px 6px;border-radius:4px}
+.sev.critical{background:var(--red);color:#fff} .sev.high{background:var(--red-s);color:var(--red)}
+.sev.medium{background:var(--amber-s);color:#8F5B0C} .sev.low{background:var(--rule2);color:var(--ink2)}
+.c-at_risk{color:var(--red)} .c-watch{color:var(--amber)} .c-on_track{color:var(--green)}
+.cb{display:flex;align-items:center;gap:8px;font-size:11.5px;margin:3px 0}
+.cb-l{width:150px;color:var(--ink2)} .cb-b{height:8px;border-radius:2px;display:inline-block} .cb-v{font-family:var(--mono);font-size:10.5px;color:var(--ink2)}

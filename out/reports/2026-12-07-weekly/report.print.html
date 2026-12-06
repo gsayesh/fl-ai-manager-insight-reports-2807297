@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Delivery Insight Report · Mon 7 Dec</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F2ED; --card:#FFFFFF; --ink:#141A26; --ink2:#4A5263; --ink3:#868C9B; --rule:#E4E0D7; --rule2:#EEEBE4;
+  --red:#C2412D; --red-s:#FBEAE5; --amber:#B7791F; --amber-s:#F8EFDD; --green:#2E7D5B; --green-s:#E3F1EA;
+  --accent:#2B4ACB; --accent-s:#E9EDFB; --night:#121826;
+  --serif:"Newsreader", "Source Serif 4", Georgia, serif;
+  --sans:"Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono:"JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:13px;line-height:1.45;
+  font-feature-settings:"tnum" 1,"cv11" 1;-webkit-font-smoothing:antialiased}
+.serif{font-family:var(--serif);font-variant-numeric:lining-nums}
+.mono{font-family:var(--mono);font-size:11.5px}
+.muted{color:var(--ink2)} .faint{color:var(--ink3)}
+.chart .ax{font:500 10.5px var(--sans);fill:#8A90A0}
+.chart .ax-strong{fill:#141A26;font-weight:600}
+.chart .ax-tag{font-size:10px;fill:#8A90A0;font-style:italic}
+.chart .ax-call{font:600 11px var(--sans)}
+.pill{display:inline-flex;align-items:center;gap:6px;font:600 10.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;
+  padding:3px 8px 3px 7px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.pill.at_risk{background:var(--red-s);color:var(--red)} .pill.at_risk i{background:var(--red)}
+.pill.watch{background:var(--amber-s);color:#8F5B0C} .pill.watch i{background:var(--amber)}
+.pill.on_track{background:var(--green-s);color:var(--green)} .pill.on_track i{background:var(--green)}
+.sev{display:inline-block;min-width:62px;text-align:center;font:600 10px var(--sans);letter-spacing:.07em;text-transform:uppercase;
+  padding:3px 6px;border-radius:4px}
+.sev.critical{background:var(--red);color:#fff} .sev.high{background:var(--red-s);color:var(--red)}
+.sev.medium{background:var(--amber-s);color:#8F5B0C} .sev.low{background:var(--rule2);color:var(--ink2)}
+.c-at_risk{color:var(--red)} .c-watch{color:var(--amber)} .c-on_track{color:var(--green)}
+.cb{display:flex;align-items:center;gap:8px;font-size:11.5px;margin:3px 0}
+.cb-l{width:150px;color:var(--ink2)} .cb-b{height:8px;border-radius:2px;display:inline-block} .cb-v{font-family:var(--mono);font-size:10.5px;color:var(--ink2)}@page{size:A4;margin:0}
+html,body{background:#fff;width:210mm}
+body{font-size:9.6pt}
+.page{width:210mm;height:297mm;padding:13mm 14mm 11mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+.mast{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:5px}
+.mast .t{font:600 25pt/1 var(--serif);letter-spacing:-.01em}
+.mast .t em{font-style:italic;font-weight:400;color:var(--ink2)}
+.mast .m{text-align:right;font:500 8pt var(--sans);color:var(--ink2);line-height:1.5}
+.rule2{border-top:2.2pt solid var(--ink);border-bottom:.6pt solid var(--ink);height:3.6pt;margin:2px 0 3px}
+.dateline{display:flex;justify-content:space-between;font:600 7.4pt var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);padding:3px 0 9px;border-bottom:.6pt solid var(--rule)}
+.dateline .demo{color:var(--amber)}
+h1{font:500 19.5pt/1.16 var(--serif);letter-spacing:-.01em;margin:12px 0 6px}
+.lede{font:400 10.6pt/1.48 var(--serif);color:#2E3545;columns:2;column-gap:7mm;margin-bottom:10px}
+h2{font:600 7.6pt var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--ink);border-top:1.2pt solid var(--ink);padding-top:5px;margin:12px 0 6px;display:flex;justify-content:space-between}
+h2 span{color:var(--ink3);font-weight:500;letter-spacing:.04em;text-transform:none}
+table{width:100%;border-collapse:collapse}
+th{font:600 6.8pt var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:3px 6px 4px 0;border-bottom:.6pt solid var(--rule)}
+td{padding:5px 6px 5px 0;border-bottom:.5pt solid var(--rule2);vertical-align:top;font-size:8.6pt}
+td.n{text-align:right;font-weight:600;white-space:nowrap}
+.pill{font-size:6.6pt;padding:2px 6px} .sev{font-size:6.4pt;min-width:44px;padding:2px 4px}
+.big{font:600 12.5pt var(--sans);letter-spacing:-.02em}
+.ref{font:500 7.8pt var(--mono);color:var(--accent)}
+.two{display:grid;grid-template-columns:1.32fr 1fr;gap:7mm}
+.figure{border:.6pt solid var(--rule);border-radius:4px;padding:6px 8px 2px}
+.figure .cap{font:500 7.6pt var(--sans);color:var(--ink2);display:flex;justify-content:space-between;margin-bottom:2px}
+.figure .cap b{color:var(--ink);font-weight:600}
+.chart .ax{font-size:8.6px}
+ol.dec{list-style:none;counter-reset:d}
+ol.dec li{counter-increment:d;display:grid;grid-template-columns:16px 1fr;gap:6px;padding:5px 0;border-bottom:.5pt solid var(--rule2);font-size:8.5pt;line-height:1.36}
+ol.dec li:before{content:counter(d);font:600 8pt var(--sans);color:#fff;background:var(--ink);width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px}
+ol.dec .ow{color:var(--ink2);font-size:7.8pt;margin-top:1px} ol.dec .ow b{color:var(--ink)}
+.minis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4mm}
+.mini svg{width:100%;height:auto;display:block}
+.mini{border:.6pt solid var(--rule);border-radius:4px;padding:5px 7px 3px}
+.mini .h{display:flex;justify-content:space-between;align-items:center;font:600 8pt var(--sans)}
+.mini .p{font:600 14pt var(--sans);letter-spacing:-.02em;margin-top:2px}
+.mini .s{font-size:7.4pt;color:var(--ink2)}
+.foot{position:absolute;left:14mm;right:14mm;bottom:7mm;display:flex;justify-content:space-between;font:500 7pt var(--sans);color:var(--ink3);border-top:.5pt solid var(--rule);padding-top:4px}
+.kv td{font-size:8pt;padding:3px 6px 3px 0} .kv td:first-child{color:var(--ink2);width:34%}
+.note{font:italic 400 8.4pt/1.45 var(--serif);color:var(--ink2)}
+.p2 td{padding:3.5px 6px 3.5px 0;font-size:8.2pt;line-height:1.32}
+.p2 .acts2 td{font-size:7.9pt;padding:3px 6px 3px 0}
+.p2 h2{margin:8px 0 3px}
+.prov td{font-size:7.8pt;padding:2.5px 6px 2.5px 0} .prov td:first-child{width:24mm;color:var(--ink2);white-space:nowrap}
+.p2 .mast .t{font-size:14pt}
+</style>
+</head>
+<body>
+<!-- ============================== PAGE 1 ============================== -->
+<section class="page">
+  <div class="mast">
+    <div class="t">Delivery Insight <em>Weekly</em></div>
+    <div class="m">4 products · 343 issues analysed<br>Run <span class="mono" style="font-size:7.4pt">r-20261207-0700-b7b1</span></div>
+  </div>
+  <div class="rule2"></div>
+  <div class="dateline"><span>Monday 7 December 2026 · Week 50 · 07:00 AEDT</span><span><span class="demo">Demo data · </span>Leadership edition</span></div>
+
+  <h1>2 of 4 sprints are off track: BusinessesForSaleWeekly has a 28% chance of finishing Sprint 8 on time.</h1>
+  <p class="lede">BusinessesForSaleWeekly has lost 22% of its velocity in 3 sprints and is committed 45 pts against a recent average of 34. BiteBuys took on 16 pts of new work after day 1 and has one developer juggling 4 items. AutoAuctionsWeekly and RugbyLeagueWeekly are on track. 6 actions are due today.</p>
+
+  <h2>Portfolio at a glance <span>Monte Carlo, 10,000 runs per sprint</span></h2>
+  <table>
+    <tr><th style="width:44mm">Product</th><th style="width:21mm">Status</th><th style="width:15mm">Sprint</th><th style="width:19mm;text-align:right">On time</th><th style="width:13mm;text-align:right">Left</th><th style="width:19mm">P50 finish</th><th style="width:16mm;text-align:right">Velocity</th><th>Biggest risk</th></tr>
+    <tr><td><b>AutoAuctionsWeekly</b><div class="faint" style="font-size:7.4pt">Jira · AAW</div></td>
+      <td style="white-space:nowrap"><span class="pill on_track"><i></i>On track</span></td>
+      <td style="white-space:nowrap">S8<div class="faint" style="font-size:7.4pt">day 5/10</div></td>
+      <td class="n"><span class="big c-on_track">78%</span></td>
+      <td class="n">23<span class="faint" style="font-weight:400">/46</span></td>
+      <td style="white-space:nowrap">Thu 10 Dec</td>
+      <td class="n ">+0.7%</td>
+      <td style="font-size:7.9pt;color:var(--ink2);line-height:1.35">Blocked 2.9 days by VEND-27; due Tue 8 Dec</td></tr>
+    <tr><td><b>BusinessesForSaleWeekly</b><div class="faint" style="font-size:7.4pt">Jira · BFS</div></td>
+      <td style="white-space:nowrap"><span class="pill at_risk"><i></i>At risk</span></td>
+      <td style="white-space:nowrap">S8<div class="faint" style="font-size:7.4pt">day 5/10</div></td>
+      <td class="n"><span class="big c-at_risk">28%</span></td>
+      <td class="n">26<span class="faint" style="font-weight:400">/45</span></td>
+      <td style="white-space:nowrap">Tue 15 Dec</td>
+      <td class="n c-at_risk">-5.5%</td>
+      <td style="font-size:7.9pt;color:var(--ink2);line-height:1.35">In progress, no worklog or status change for 3.8 days</td></tr>
+    <tr><td><b>BiteBuys</b><div class="faint" style="font-size:7.4pt">GitLab · BITE</div></td>
+      <td style="white-space:nowrap"><span class="pill at_risk"><i></i>At risk</span></td>
+      <td style="white-space:nowrap">S8<div class="faint" style="font-size:7.4pt">day 5/10</div></td>
+      <td class="n"><span class="big c-at_risk">45%</span></td>
+      <td class="n">32<span class="faint" style="font-weight:400">/43</span></td>
+      <td style="white-space:nowrap">Mon 14 Dec</td>
+      <td class="n ">+0.2%</td>
+      <td style="font-size:7.9pt;color:var(--ink2);line-height:1.35">16 pts (+59%) added to BITE Sprint 8 after day 1</td></tr>
+    <tr><td><b>RugbyLeagueWeekly</b><div class="faint" style="font-size:7.4pt">GitLab · RLW</div></td>
+      <td style="white-space:nowrap"><span class="pill on_track"><i></i>On track</span></td>
+      <td style="white-space:nowrap">S8<div class="faint" style="font-size:7.4pt">day 5/10</div></td>
+      <td class="n"><span class="big c-on_track">89%</span></td>
+      <td class="n">13<span class="faint" style="font-weight:400">/31</span></td>
+      <td style="white-space:nowrap">Wed 9 Dec</td>
+      <td class="n ">+1.3%</td>
+      <td style="font-size:7.9pt;color:var(--ink2);line-height:1.35">Waiting 3.1 days for code review; due Tue 8 Dec</td></tr>
+  </table>
+
+  <div class="two" style="margin-top:4px">
+    <div>
+      <h2>Focus · BusinessesForSaleWeekly <span>BFS Sprint 8</span></h2>
+      <div class="figure">
+        <div class="cap"><span><b>26 pts</b> left of 45 · burning <b>3.8</b>/day, needs <b>5.2</b></span><span>P85 finish <b>Mon 21 Dec</b></span></div>
+        <svg class="chart" viewBox="0 0 400 172" width="400" height="172" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for BFS Sprint 8"><line x1="34" x2="386" y1="144.0" y2="144.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="148.0" text-anchor="end" class="ax">0</text><line x1="34" x2="386" y1="118.0" y2="118.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="122.0" text-anchor="end" class="ax">10</text><line x1="34" x2="386" y1="92.0" y2="92.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="96.0" text-anchor="end" class="ax">20</text><line x1="34" x2="386" y1="66.0" y2="66.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="70.0" text-anchor="end" class="ax">30</text><line x1="34" x2="386" y1="40.0" y2="40.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="44.0" text-anchor="end" class="ax">40</text><line x1="34" x2="386" y1="14.0" y2="14.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="18.0" text-anchor="end" class="ax">50</text><text x="34.0" y="164" text-anchor="middle" class="ax ax-strong">start</text><text x="57.5" y="164" text-anchor="middle" class="ax">30</text><text x="80.9" y="164" text-anchor="middle" class="ax">1</text><text x="104.4" y="164" text-anchor="middle" class="ax">2</text><text x="127.9" y="164" text-anchor="middle" class="ax">3</text><text x="151.3" y="164" text-anchor="middle" class="ax">4</text><text x="174.8" y="164" text-anchor="middle" class="ax">7</text><text x="198.3" y="164" text-anchor="middle" class="ax">8</text><text x="221.7" y="164" text-anchor="middle" class="ax">9</text><text x="245.2" y="164" text-anchor="middle" class="ax">10</text><text x="268.7" y="164" text-anchor="middle" class="ax ax-strong">11 Dec</text><text x="292.1" y="164" text-anchor="middle" class="ax">14</text><text x="315.6" y="164" text-anchor="middle" class="ax">15</text><text x="339.1" y="164" text-anchor="middle" class="ax">16</text><text x="362.5" y="164" text-anchor="middle" class="ax">17</text><text x="386.0" y="164" text-anchor="middle" class="ax">18 Dec</text><rect x="268.7" y="14" width="117.3" height="130" fill="#F6F1EA"/><text x="274.7" y="26" class="ax ax-tag">after sprint end</text><line x1="268.7" x2="268.7" y1="14" y2="144" stroke="#4A5263" stroke-width="1" stroke-dasharray="2 3"/><line x1="34.0" y1="27.0" x2="268.7" y2="144.0" stroke="#8A90A0" stroke-width="1.2" stroke-dasharray="5 4"/><polygon points="151.3,76.4 174.8,76.4 198.3,81.6 221.7,86.8 245.2,94.6 268.7,97.2 292.1,105.0 315.6,112.8 339.1,120.6 362.5,125.8 386.0,133.6 386.0,144.0 362.5,144.0 339.1,144.0 315.6,144.0 292.1,144.0 268.7,144.0 245.2,144.0 221.7,136.2 198.3,123.2 174.8,102.4 151.3,76.4" fill="#C2412D" fill-opacity="0.13" stroke="none"/><polyline points="151.3,76.4 174.8,76.4 198.3,81.6 221.7,86.8 245.2,94.6 268.7,97.2 292.1,105.0 315.6,112.8 339.1,120.6 362.5,125.8 386.0,133.6" fill="none" stroke="#C2412D" stroke-opacity="0.35" stroke-width="1"/><polyline points="151.3,76.4 174.8,76.4 198.3,97.2 221.7,110.2 245.2,118.0 268.7,128.4 292.1,136.2 315.6,144.0" fill="none" stroke="#C2412D" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="34.0,27.0 57.5,40.0 80.9,40.0 104.4,50.4 127.9,55.6 151.3,76.4" fill="none" stroke="#141A26" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34.0" cy="27.0" r="2.6" fill="#141A26"/><circle cx="57.5" cy="40.0" r="2.6" fill="#141A26"/><circle cx="80.9" cy="40.0" r="2.6" fill="#141A26"/><circle cx="104.4" cy="50.4" r="2.6" fill="#141A26"/><circle cx="127.9" cy="55.6" r="2.6" fill="#141A26"/><circle cx="151.3" cy="76.4" r="2.6" fill="#141A26"/><circle cx="151.3" cy="76.4" r="5" fill="#fff" stroke="#141A26" stroke-width="2"/><line x1="151.3" x2="151.3" y1="14" y2="144" stroke="#141A26" stroke-width="1" stroke-opacity="0.18"/><text x="145.3" y="26" text-anchor="end" class="ax ax-strong">now</text><text x="262.7" y="26" text-anchor="end" class="ax">sprint end</text><circle cx="315.6" cy="144.0" r="4.5" fill="#C2412D"/><rect x="187.6" y="117.0" width="122" height="18" rx="4" fill="#fff" fill-opacity="0.92"/><text x="305.6" y="130.0" text-anchor="end" class="ax ax-call" fill="#C2412D">P50 finish Tue 15 Dec</text></svg>
+      </div>
+      <p class="note" style="margin-top:5px">Solid line: points remaining. Shaded cone: 80 % of 10,000 simulated finishes, resampling each remaining day's throughput from the same day of the last 7 sprints.</p>
+    </div>
+    <div>
+      <h2>Decisions this week <span>owner · deadline</span></h2>
+      <ol class="dec">
+        <li><div><div>15-minute swarm on BFS-172 with Ben Carter: no activity for 3.8 days. Re-plan or hand over today.</div><div class="ow"><b>Grace O&#39;Neill</b> · delivery lead · due Mon 7 Dec, 12:00</div></div></li>
+        <li><div><div>Assign a second reviewer to BFS-177 (waiting 3.1 days) and hold the 24-hour review SLA.</div><div class="ow"><b>Grace O&#39;Neill</b> · delivery lead · due Mon 7 Dec, 12:00</div></div></li>
+        <li><div><div>Assign a second reviewer to RLW#165 (waiting 3.1 days) and hold the 24-hour review SLA.</div><div class="ow"><b>Sam Taylor</b> · delivery lead · due Mon 7 Dec, 12:00</div></div></li>
+        <li><div><div>Rebalance Zara Ahmed: 4 items in progress (limit 3). Hand BITE#195 to a teammate with capacity.</div><div class="ow"><b>Marco Rossi</b> · delivery lead · due Mon 7 Dec, 12:00</div></div></li>
+      </ol>
+    </div>
+  </div>
+
+  <h2 style="margin-top:10px">All four sprints <span>remaining points · forecast cone</span></h2>
+  <div class="minis">
+    <div class="mini"><div class="h"><span>AAW · S8</span><span class="pill on_track" style="font-size:6pt;white-space:nowrap"><i></i>On track</span></div>
+      <div class="p c-on_track">78% <span class="s">on time · 23 pts left</span></div>
+      <svg class="chart" viewBox="0 0 150 50" width="150" height="50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for AAW Sprint 8"><line x1="2.0" y1="7.4" x2="123.7" y2="46.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="62.8,26.7 75.0,27.5 87.2,29.2 99.3,33.4 111.5,40.1 123.7,41.8 135.8,44.3 148.0,46.0 148.0,46.0 135.8,46.0 123.7,46.0 111.5,46.0 99.3,46.0 87.2,46.0 75.0,37.6 62.8,26.7" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="62.8,26.7 75.0,27.5 87.2,29.2 99.3,33.4 111.5,40.1 123.7,41.8 135.8,44.3 148.0,46.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="62.8,26.7 75.0,30.0 87.2,36.8 99.3,41.0 111.5,46.0" fill="none" stroke="#2E7D5B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,7.4 14.2,18.3 26.3,26.7 38.5,26.7 50.7,26.7 62.8,26.7" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+    <div class="mini"><div class="h"><span>BFS · S8</span><span class="pill at_risk" style="font-size:6pt;white-space:nowrap"><i></i>At risk</span></div>
+      <div class="p c-at_risk">28% <span class="s">on time · 26 pts left</span></div>
+      <svg class="chart" viewBox="0 0 150 50" width="150" height="50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for BFS Sprint 8"><line x1="2.0" y1="8.2" x2="99.3" y2="46.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="50.7,24.2 60.4,24.2 70.1,25.8 79.9,27.5 89.6,30.0 99.3,30.9 109.1,33.4 118.8,35.9 128.5,38.4 138.3,40.1 148.0,42.6 148.0,46.0 138.3,46.0 128.5,46.0 118.8,46.0 109.1,46.0 99.3,46.0 89.6,46.0 79.9,43.5 70.1,39.3 60.4,32.6 50.7,24.2" fill="#C2412D" fill-opacity="0.13" stroke="none"/><polyline points="50.7,24.2 60.4,24.2 70.1,25.8 79.9,27.5 89.6,30.0 99.3,30.9 109.1,33.4 118.8,35.9 128.5,38.4 138.3,40.1 148.0,42.6" fill="none" stroke="#C2412D" stroke-opacity="0.35" stroke-width="1"/><polyline points="50.7,24.2 60.4,24.2 70.1,30.9 79.9,35.1 89.6,37.6 99.3,41.0 109.1,43.5 118.8,46.0" fill="none" stroke="#C2412D" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,8.2 11.7,12.4 21.5,12.4 31.2,15.8 40.9,17.4 50.7,24.2" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+    <div class="mini"><div class="h"><span>BITE · S8</span><span class="pill at_risk" style="font-size:6pt;white-space:nowrap"><i></i>At risk</span></div>
+      <div class="p c-at_risk">45% <span class="s">on time · 32 pts left</span></div>
+      <svg class="chart" viewBox="0 0 150 50" width="150" height="50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for BITE Sprint 8"><line x1="2.0" y1="23.3" x2="106.3" y2="46.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="54.1,19.1 64.6,20.8 75.0,25.0 85.4,31.7 95.9,35.1 106.3,36.8 116.7,39.3 127.1,41.8 137.6,45.2 148.0,46.0 148.0,46.0 137.6,46.0 127.1,46.0 116.7,46.0 106.3,46.0 95.9,46.0 85.4,46.0 75.0,38.4 64.6,33.4 54.1,19.1" fill="#C2412D" fill-opacity="0.13" stroke="none"/><polyline points="54.1,19.1 64.6,20.8 75.0,25.0 85.4,31.7 95.9,35.1 106.3,36.8 116.7,39.3 127.1,41.8 137.6,45.2 148.0,46.0" fill="none" stroke="#C2412D" stroke-opacity="0.35" stroke-width="1"/><polyline points="54.1,19.1 64.6,25.0 75.0,30.0 85.4,38.4 95.9,42.6 106.3,44.3 116.7,46.0" fill="none" stroke="#C2412D" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,23.3 12.4,23.3 22.9,25.0 33.3,20.0 43.7,14.9 54.1,19.1" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+    <div class="mini"><div class="h"><span>RLW · S8</span><span class="pill on_track" style="font-size:6pt;white-space:nowrap"><i></i>On track</span></div>
+      <div class="p c-on_track">89% <span class="s">on time · 13 pts left</span></div>
+      <svg class="chart" viewBox="0 0 150 50" width="150" height="50" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for RLW Sprint 8"><line x1="2.0" y1="13.4" x2="134.7" y2="46.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="68.4,32.4 81.6,32.4 94.9,34.5 108.2,40.8 121.5,43.9 134.7,44.9 148.0,46.0 148.0,46.0 134.7,46.0 121.5,46.0 108.2,46.0 94.9,46.0 81.6,40.8 68.4,32.4" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="68.4,32.4 81.6,32.4 94.9,34.5 108.2,40.8 121.5,43.9 134.7,44.9 148.0,46.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="68.4,32.4 81.6,37.6 94.9,39.7 108.2,46.0" fill="none" stroke="#2E7D5B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,13.4 15.3,25.0 28.5,27.1 41.8,27.1 55.1,27.1 68.4,32.4" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+  </div>
+  <div class="foot"><span>Insight Engine 1.0.0 · report schema insight-report/1.0 · playbook v1.4</span><span>Page 1 of 2</span></div>
+</section>
+
+<!-- ============================== PAGE 2 ============================== -->
+<section class="page p2">
+  <div class="mast" style="padding-bottom:3px">
+    <div class="t" style="font-size:15pt">Delivery Insight <em>Weekly</em> · Evidence</div>
+    <div class="m">Monday 7 December 2026</div>
+  </div>
+  <div class="rule2"></div>
+
+  <h2>Flagged delays <span>8 items · each traced to rules, evidence and model contributions</span></h2>
+  <table>
+    <tr><th style="width:52px">Severity</th><th style="width:238px">Item</th><th>Why it was flagged</th><th style="width:58px">Due</th><th style="width:38px;text-align:right">Conf.</th><th style="width:42px;text-align:right">Model</th></tr>
+    <tr><td><span class="sev high">high</span></td>
+      <td><b style="font-size:8.4pt">PPSR vehicle-history check at checkout</b><div><span class="ref">AAW-190</span> <span class="faint" style="font-size:7.4pt">· Josh Pearce</span></div></td>
+      <td style="color:var(--ink2)">Blocked 2.9 days by VEND-27; due Tue 8 Dec</td>
+      <td style="white-space:nowrap">Tue 8 Dec</td><td class="n">97%</td>
+      <td class="n" style="font-weight:500">99%</td></tr>
+    <tr><td><span class="sev high">high</span></td>
+      <td><b style="font-size:8.4pt">Premium listing upgrade checkout</b><div><span class="ref">BFS-172</span> <span class="faint" style="font-size:7.4pt">· Ben Carter</span></div></td>
+      <td style="color:var(--ink2)">In progress, no worklog or status change for 3.8 days <span class="faint">(+1 signal)</span></td>
+      <td style="white-space:nowrap">Tue 8 Dec</td><td class="n">97%</td>
+      <td class="n" style="font-weight:500">98%</td></tr>
+    <tr><td><span class="sev high">high</span></td>
+      <td><b style="font-size:8.4pt">NDA e-sign flow for buyer enquiries</b><div><span class="ref">BFS-177</span> <span class="faint" style="font-size:7.4pt">· Aisha Rahman</span></div></td>
+      <td style="color:var(--ink2)">Waiting 3.1 days for code review; due Mon 7 Dec</td>
+      <td style="white-space:nowrap">Mon 7 Dec</td><td class="n">97%</td>
+      <td class="n" style="font-weight:500">90%</td></tr>
+    <tr><td><span class="sev high">high</span></td>
+      <td><b style="font-size:8.4pt">Live match centre: score feed failover</b><div><span class="ref">RLW#165</span> <span class="faint" style="font-size:7.4pt">· Ella Wilson</span></div></td>
+      <td style="color:var(--ink2)">Waiting 3.1 days for code review; due Tue 8 Dec</td>
+      <td style="white-space:nowrap">Tue 8 Dec</td><td class="n">97%</td>
+      <td class="n" style="font-weight:500">56%</td></tr>
+    <tr><td><span class="sev high">high</span></td>
+      <td><b style="font-size:8.4pt">Listing valuation calculator v2</b><div><span class="ref">BFS-173</span> <span class="faint" style="font-size:7.4pt">· Chloe Nguyen</span></div></td>
+      <td style="color:var(--ink2)">Not started: needs ~6.0 days, 4.0 left before Thu 10 Dec</td>
+      <td style="white-space:nowrap">Thu 10 Dec</td><td class="n">95%</td>
+      <td class="n" style="font-weight:500">97%</td></tr>
+    <tr><td><span class="sev high">high</span></td>
+      <td><b style="font-size:8.4pt">Split payments across sellers</b><div><span class="ref">BITE#192</span> <span class="faint" style="font-size:7.4pt">· Noah Williams</span></div></td>
+      <td style="color:var(--ink2)">31.0h logged vs 18.0h estimate (1.7×, z = 2.3)</td>
+      <td style="white-space:nowrap">Tue 8 Dec</td><td class="n">91%</td>
+      <td class="n" style="font-weight:500">88%</td></tr>
+    <tr><td><span class="sev medium">medium</span></td>
+      <td><b style="font-size:8.4pt">Delivery slot picker</b><div><span class="ref">BITE#193</span> <span class="faint" style="font-size:7.4pt">· Mia Johnson</span></div></td>
+      <td style="color:var(--ink2)">19.8h logged vs 13.5h estimate (1.5×, z = 1.5) <span class="faint">(+1 signal)</span></td>
+      <td style="white-space:nowrap">Mon 7 Dec</td><td class="n">91%</td>
+      <td class="n" style="font-weight:500">96%</td></tr>
+    <tr><td><span class="sev medium">medium</span></td>
+      <td><b style="font-size:8.4pt">Auction countdown websocket reconnect</b><div><span class="ref">AAW-191</span> <span class="faint" style="font-size:7.4pt">· Liam Chen</span></div></td>
+      <td style="color:var(--ink2)">18.5h logged vs 14.0h estimate (1.3×, z = 1.0)</td>
+      <td style="white-space:nowrap">Tue 8 Dec</td><td class="n">73%</td>
+      <td class="n" style="font-weight:500">58%</td></tr>
+  </table>
+
+  <h2>Sprint and team signals <span>statistics</span></h2>
+  <table>
+    <tr><td style="width:52px"><span class="sev critical">critical</span></td><td style="width:150px"><b>BusinessesForSaleWeekly</b></td><td style="color:var(--ink2)">28% chance to finish BFS Sprint 8 on time; median finish Tue 15 Dec (+2 days)</td><td class="n" style="width:40px">91%</td></tr>
+    <tr><td style="width:52px"><span class="sev high">high</span></td><td style="width:150px"><b>BiteBuys</b></td><td style="color:var(--ink2)">45% chance to finish BITE Sprint 8 on time; median finish Mon 14 Dec (+1 day)</td><td class="n" style="width:40px">98%</td></tr>
+    <tr><td style="width:52px"><span class="sev high">high</span></td><td style="width:150px"><b>BiteBuys</b></td><td style="color:var(--ink2)">16 pts (+59%) added to BITE Sprint 8 after day 1</td><td class="n" style="width:40px">95%</td></tr>
+    <tr><td style="width:52px"><span class="sev high">high</span></td><td style="width:150px"><b>BusinessesForSaleWeekly</b></td><td style="color:var(--ink2)">Velocity down 3 sprints in a row: 40 → 31 pts (−22%)</td><td class="n" style="width:40px">92%</td></tr>
+    <tr><td style="width:52px"><span class="sev medium">medium</span></td><td style="width:150px"><b>BiteBuys</b></td><td style="color:var(--ink2)">Zara Ahmed has 4 items in progress (WIP limit 3)</td><td class="n" style="width:40px">90%</td></tr>
+    <tr><td style="width:52px"><span class="sev medium">medium</span></td><td style="width:150px"><b>BusinessesForSaleWeekly</b></td><td style="color:var(--ink2)">Committed 45 pts vs a 3-sprint average of 34</td><td class="n" style="width:40px">85%</td></tr>
+  </table>
+
+  <h2>Further actions <span>10 more · playbook v1.4</span></h2>
+  <table class="acts2">
+    <tr><td style="width:25mm;white-space:nowrap"><b>Mon 7 Dec, 15:00</b></td><td>Unblock AAW-190: chase VEND-27 with its owner and agree an unblock date; escalate if no date by Mon 7 Dec 15:00. <span class="faint">— Priya Raman</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Mon 7 Dec, 17:00</b></td><td>BFS-173 needs about 6 days but 4 remain before Thu 10 Dec: start it now with a pair, or move the due date. <span class="faint">— Daniel Kovac</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Tue 8 Dec, 10:00</b></td><td>Re-estimate BITE#192 (31h logged vs 18h estimated) and agree a cut line with Emily Tran. <span class="faint">— Noah Williams</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Tue 8 Dec, 10:00</b></td><td>Re-estimate BITE#193 (19.8h logged vs 13.5h estimated) and agree a cut line with Emily Tran. <span class="faint">— Mia Johnson</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Tue 8 Dec, 10:00</b></td><td>Re-estimate AAW-191 (18.5h logged vs 14h estimated) and agree a cut line with Tom Whitfield. <span class="faint">— Liam Chen</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Tue 8 Dec, 12:00</b></td><td>Hold a scope call for BFS Sprint 8: drop or defer about 17 pts (BFS-173, BFS-181, BFS-175) to restore an 80% on-time chance. <span class="faint">— Daniel Kovac</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Tue 8 Dec, 12:00</b></td><td>Hold a scope call for BITE Sprint 8: drop or defer about 10 pts (BITE#202, BITE#193, BITE#192) to restore an 80% on-time chance. <span class="faint">— Emily Tran</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Tue 8 Dec, 12:00</b></td><td>Freeze BITE Sprint 8 scope: 16 pts were added after day 1. Swap out equal points or move BITE#199, BITE#200, BITE#201, BITE#202 to the next sprint. <span class="faint">— Emily Tran</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Fri 11 Dec, 12:00</b></td><td>BFS Sprint 8 is committed at 45 pts against a 3-sprint average of 34: plan the next sprint at or below 34 pts. <span class="faint">— Daniel Kovac</span></td></tr>
+    <tr><td style="width:25mm;white-space:nowrap"><b>Fri 11 Dec, 16:00</b></td><td>Velocity has fallen 22% over 3 sprints. Review capacity, interruptions and on-call load at Friday&#39;s retro. <span class="faint">— Ruth Okafor</span></td></tr>
+  </table>
+
+  <h2>How this report was made <span>inputs · model · data quality</span></h2>
+  <table class="prov">
+    <tr><td>Inputs</td><td>jira-cloud <span class="mono" style="font-size:6.6pt;color:var(--ink3)">971e4f9c27</span> (175 issues) · gitlab-bitebuys <span class="mono" style="font-size:6.6pt;color:var(--ink3)">e26829e138</span> (102 issues) · gitlab-rlw <span class="mono" style="font-size:6.6pt;color:var(--ink3)">a1d21b9dc0</span> (66 issues) · timesheets <span class="mono" style="font-size:6.6pt;color:var(--ink3)">c353f9d58e</span> (617 time entries)</td></tr>
+    <tr><td>Risk model</td><td>Gradient boosting · 1852 training rows from closed sprints · holdout AUC 0.733 · gbm-e31f5c4448</td></tr>
+    <tr><td>Data quality</td><td>4 checks passed · story points present: 1 fixed · worklogs matched: 1 warning · full trace in audit.jsonl</td></tr>
+  </table>
+  <div class="foot"><span>Generated automatically 2026-12-07 07:00 · narrative: rules · config 4ad018d066e3</span><span>Page 2 of 2</span></div>
+</section>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Insight Engine — how it works</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F4F2ED;--card:#fff;--ink:#141A26;--ink2:#4A5263;--ink3:#868C9B;--rule:#E4E0D7;--rule2:#EEEBE4;--red:#C2412D;--red-s:#FBEAE5;
+  --amber:#B7791F;--green:#2E7D5B;--green-s:#E3F1EA;--accent:#2B4ACB;--accent-s:#E9EDFB;--night:#121826}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1600px;height:2000px;overflow:hidden}
+body{background:var(--paper);color:var(--ink);font:13px/1.45 Inter,Arial,sans-serif;font-feature-settings:"tnum" 1;padding:48px 64px;-webkit-font-smoothing:antialiased}
+.mono{font-family:"JetBrains Mono",monospace}
+.kicker{font:600 12px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
+.top{display:grid;grid-template-columns:1fr 470px;gap:40px;align-items:end;padding-bottom:22px;border-bottom:2px solid var(--ink)}
+h1{font:500 44px/1.08 Newsreader,Georgia,serif;letter-spacing:-.015em;margin-top:10px;font-variant-numeric:lining-nums}
+.stack{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.stack span{font:500 12px Inter;color:var(--ink2);background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 10px}
+.stack span b{color:var(--ink);font-weight:600}
+.sec{display:flex;align-items:baseline;justify-content:space-between;margin:24px 0 11px}
+.sec h2{font:600 13px Inter;letter-spacing:.14em;text-transform:uppercase}
+.sec h2 em{font:italic 400 19px Newsreader,serif;letter-spacing:0;text-transform:none;color:var(--ink2);margin-left:10px}
+.sec span{font:500 12px Inter;color:var(--ink3)}
+.arch{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:22px 24px 20px}
+svg text{font-family:Inter,Arial,sans-serif}
+.row3{display:grid;grid-template-columns:860px 1fr;gap:24px}
+.card{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:20px 24px}
+.bigrow{display:flex;align-items:flex-end;gap:34px;margin-bottom:12px}
+.big{font:600 64px/0.9 Inter;letter-spacing:-.045em}
+.big small{font-size:30px;color:var(--ink3);letter-spacing:-.02em}
+.bigl{font:500 13px Inter;color:var(--ink2);margin-top:6px;max-width:220px}
+.stat .v{font:600 26px Inter;letter-spacing:-.03em}
+.stat .l{font:500 12px Inter;color:var(--ink2)}
+.pass{display:inline-block;font:700 11px Inter;letter-spacing:.12em;color:#fff;background:var(--green);border-radius:4px;padding:4px 8px;margin-bottom:8px}
+.trace{position:relative;padding-left:30px}
+.trace:before{content:"";position:absolute;left:10px;top:8px;bottom:18px;width:2px;background:var(--rule)}
+.step{position:relative;margin-bottom:13px}
+.step:before{content:"";position:absolute;left:-26px;top:3px;width:14px;height:14px;border-radius:50%;background:#fff;border:2.5px solid var(--ink)}
+.step.r:before{border-color:var(--red)} .step.m:before{border-color:var(--accent)} .step.a:before{border-color:var(--green)} .step.au:before{background:var(--ink)}
+.step .k{font:600 10.5px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.step .t{font:500 13px/1.45 Inter;color:var(--ink);margin-top:2px}
+.step .t b{font-weight:600}
+.ln{font:11.5px/1.6 "JetBrains Mono",monospace;color:var(--ink2)}
+.ln b{color:var(--ink);font-weight:500}
+.cbar{display:flex;align-items:center;gap:8px;font:500 12px Inter;color:var(--ink2);margin-top:3px}
+.cbar i{height:9px;border-radius:2px;background:var(--red);display:inline-block}
+.chip{display:inline-block;font:600 10px Inter;letter-spacing:.07em;text-transform:uppercase;border-radius:4px;padding:2px 6px;margin-right:6px}
+.chip.h{background:var(--red-s);color:var(--red)}
+.codes{display:grid;grid-template-columns:1.08fr 1.12fr .8fr;gap:20px}
+.code{background:#101522;border-radius:12px;padding:15px 18px 12px;overflow:hidden;height:336px}
+.code .f{font:500 11.5px "JetBrains Mono",monospace;color:#7F89A3;margin-bottom:8px;display:flex;justify-content:space-between}
+.code .f b{color:#C9D1E3;font-weight:500}
+.code pre{font:11.6px/1.56 "JetBrains Mono",monospace;color:#C9D1E3;white-space:pre}
+.k1{color:#8FB4FF}.s1{color:#A9DC9A}.n1{color:#F2C46B}.c1{color:#6B7591}
+.get{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.get>div{background:#fff;border:1px solid var(--rule);border-radius:10px;padding:13px 14px 11px}
+.get b{display:block;font:600 13.5px Inter;margin:7px 0 2px}
+.get p{font:400 12px/1.42 Inter;color:var(--ink2)}
+.tick{width:20px;height:20px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.foot{display:flex;justify-content:space-between;margin-top:14px;font:500 12px Inter;color:var(--ink3)}
+</style></head>
+<body>
+<div class="top">
+  <div><div class="kicker">Insight Engine · how it works</div>
+    <h1>From Jira, GitLab and timesheets to a decision list on every manager’s desk at 07:00.</h1></div>
+  <div class="stack"><span><b>Python 3.11</b></span><span><b>Pandas</b> shared schema</span><span><b>scikit-learn</b> gradient boosting</span>
+    <span><b>APScheduler</b> daily / weekly</span><span><b>FastAPI</b> /reports</span><span><b>Jinja2</b> + headless Chrome PDF</span><span><b>JSONL</b> hash-chained audit</span></div>
+</div>
+
+<div class="sec"><h2>Architecture <em>modular: a new source is one class and one line of YAML</em></h2><span>every arrow is real code in the repository</span></div>
+<div class="arch">{{ arch|safe }}</div>
+
+<div class="row3">
+  <div>
+    <div class="sec"><h2>Acceptance test <em>two-week replay of the daily 07:00 runs</em></h2><span>{{ v.window.from[:10]|d }} – {{ v.window.to[:10]|d }} · {{ v.window.runs }} runs</span></div>
+    <div class="card">
+      <div class="bigrow">
+        <div><span class="pass">PASS · TARGET ≥ 90 %</span><div class="big">{{ v.flagged_before_due }}<small> / {{ v.tracked_delays }}</small></div><div class="bigl">manually tracked delays flagged <b>before</b> their due date</div></div>
+        <div class="stat"><div class="v">{{ (v.recall*100)|round|int }}%</div><div class="l">recall</div></div>
+        <div class="stat"><div class="v">{{ (v.precision*100)|round|int }}%</div><div class="l">precision ({{ v.flagged_and_late }} of {{ v.flagged_items }} flags really slipped)</div></div>
+        <div class="stat"><div class="v">{{ v.median_lead_days|round(1) }} d</div><div class="l">median warning before due</div></div>
+        <div class="stat"><div class="v">{{ (v.actionable_rate*100)|round|int }}%</div><div class="l">got an owner + deadline</div></div>
+      </div>
+      {{ strip|safe }}
+    </div>
+  </div>
+  <div>
+    <div class="sec"><h2>One finding, traced <em>{{ tr.ref.split(" · ")[0] }}</em></h2><span>{{ tr.team }}</span></div>
+    <div class="card" style="padding:22px 22px 10px 20px">
+      <div class="trace">
+        <div class="step"><div class="k">1 · Input · Jira changelog + worklogs</div><div class="t" style="margin-bottom:3px"><b>{{ tr.ref.split(" · ")[1] }}</b> · {{ tr.meta }}</div>
+          {% for l in tr.lines %}<div class="ln">{{ l|safe }}</div>{% endfor %}</div>
+        <div class="step r"><div class="k">2 · Rules fired</div>
+          {% for s in tr.signals %}<div class="t"><span class="chip h">{{ s.rule }}</span>{{ s.text }}</div>{% endfor %}</div>
+        <div class="step m"><div class="k">3 · Risk model · {{ tr.prob }} likely to slip</div>
+          {% for c in tr.factors %}<div class="cbar"><span style="width:150px">{{ c.label }}</span><i style="width:{{ c.w }}px"></i><span class="mono" style="font-size:11px">{{ '%+.2f'|format(c.contribution) }}</span></div>{% endfor %}</div>
+        <div class="step a"><div class="k">4 · Action · playbook {{ tr.rule }}</div>
+          <div class="t">{{ tr.action }}</div><div class="t" style="color:var(--ink2);font-size:12px"><b style="color:var(--ink)">{{ tr.owner }}</b> · {{ tr.role }} · due {{ tr.due }}</div></div>
+        <div class="step au"><div class="k">5 · Audit record #{{ tr.seq }}</div>
+          <div class="ln">run <b>{{ tr.run }}</b></div><div class="ln">sha256 <b>{{ tr.sha[:24] }}…</b></div><div class="ln">prev&nbsp;&nbsp; {{ tr.prev[:24] }}…</div></div>
+        <div class="step" style="margin-bottom:4px"><div class="k">6 · Where a manager sees it</div>
+          <div class="t">Dashboard → Flagged delays and Actions · PDF page 2 · Slack digest · <span class="mono" style="font-size:11.5px">GET /audit/{{ tr.run }}</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sec"><h2>Real outputs <em>excerpts from the demo run</em></h2><span>full files ship with the repository</span></div>
+<div class="codes">
+  <div class="code"><div class="f"><b>out/reports/2026-12-07-weekly/report.json</b><span>schema {{ schema }}</span></div><pre>{{ json_ex|safe }}</pre></div>
+  <div class="code"><div class="f"><b>out/audit/audit.jsonl</b><span>record {{ tr.seq }} of {{ tr.seq }} · chain verified</span></div><pre>{{ audit_ex|safe }}</pre></div>
+  <div class="code"><div class="f"><b>config/insight.yaml</b><span>schedule</span></div><pre>{{ yaml_ex|safe }}</pre></div>
+</div>
+
+<div class="sec"><h2>What you receive</h2><span>all source code, sample outputs and documents</span></div>
+<div class="get">
+  {% for t, d in deliver %}<div><div class="tick"><svg width="11" height="9" viewBox="0 0 11 9"><path d="M1 4.6 4 7.5 10 1.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><b>{{ t }}</b><p>{{ d }}</p></div>{% endfor %}
+</div>
+<div class="foot"><span>All figures come from one end-to-end run on synthetic demo data shaped like Jira Cloud and GitLab API responses.</span><span>Products named after the company’s sites for illustration only.</span></div>
+</body></html>

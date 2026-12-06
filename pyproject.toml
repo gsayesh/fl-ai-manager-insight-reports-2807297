@@ -1,0 +1,20 @@
+[project]
+name = "insight-engine"
+version = "1.0.0"
+description = "Manager-level delivery insight from Jira, GitLab and time-tracking data: risks, delays and actions on a schedule."
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "scikit-learn>=1.4", "jinja2>=3.1", "pyyaml>=6.0", "requests>=2.31",
+                "apscheduler>=3.10,<4", "fastapi>=0.110", "uvicorn>=0.29"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=1.0"]
+test = ["pytest>=8"]
+
+[project.scripts]
+insight = "insight_engine.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["insight_engine*"]
+
+[tool.setuptools.package-data]
+insight_engine = ["report/templates/*.j2"]

@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1440">
+<title>Insight Engine · Daily briefing · Thu 3 Dec</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F2ED; --card:#FFFFFF; --ink:#141A26; --ink2:#4A5263; --ink3:#868C9B; --rule:#E4E0D7; --rule2:#EEEBE4;
+  --red:#C2412D; --red-s:#FBEAE5; --amber:#B7791F; --amber-s:#F8EFDD; --green:#2E7D5B; --green-s:#E3F1EA;
+  --accent:#2B4ACB; --accent-s:#E9EDFB; --night:#121826;
+  --serif:"Newsreader", "Source Serif 4", Georgia, serif;
+  --sans:"Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono:"JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);font-size:13px;line-height:1.45;
+  font-feature-settings:"tnum" 1,"cv11" 1;-webkit-font-smoothing:antialiased}
+.serif{font-family:var(--serif);font-variant-numeric:lining-nums}
+.mono{font-family:var(--mono);font-size:11.5px}
+.muted{color:var(--ink2)} .faint{color:var(--ink3)}
+.chart .ax{font:500 10.5px var(--sans);fill:#8A90A0}
+.chart .ax-strong{fill:#141A26;font-weight:600}
+.chart .ax-tag{font-size:10px;fill:#8A90A0;font-style:italic}
+.chart .ax-call{font:600 11px var(--sans)}
+.pill{display:inline-flex;align-items:center;gap:6px;font:600 10.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;
+  padding:3px 8px 3px 7px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;display:inline-block}
+.pill.at_risk{background:var(--red-s);color:var(--red)} .pill.at_risk i{background:var(--red)}
+.pill.watch{background:var(--amber-s);color:#8F5B0C} .pill.watch i{background:var(--amber)}
+.pill.on_track{background:var(--green-s);color:var(--green)} .pill.on_track i{background:var(--green)}
+.sev{display:inline-block;min-width:62px;text-align:center;font:600 10px var(--sans);letter-spacing:.07em;text-transform:uppercase;
+  padding:3px 6px;border-radius:4px}
+.sev.critical{background:var(--red);color:#fff} .sev.high{background:var(--red-s);color:var(--red)}
+.sev.medium{background:var(--amber-s);color:#8F5B0C} .sev.low{background:var(--rule2);color:var(--ink2)}
+.c-at_risk{color:var(--red)} .c-watch{color:var(--amber)} .c-on_track{color:var(--green)}
+.cb{display:flex;align-items:center;gap:8px;font-size:11.5px;margin:3px 0}
+.cb-l{width:150px;color:var(--ink2)} .cb-b{height:8px;border-radius:2px;display:inline-block} .cb-v{font-family:var(--mono);font-size:10.5px;color:var(--ink2)}html,body{min-width:1440px}
+.top{height:56px;background:var(--night);color:#E8EAF0;display:flex;align-items:center;padding:0 24px;gap:28px;position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;font:600 15px var(--sans);letter-spacing:-.01em;color:#fff}
+.brand small{font:500 12px var(--sans);color:#8D94A8;letter-spacing:0;padding-left:12px;border-left:1px solid #2A3247;margin-left:2px}
+.tabs{display:flex;gap:4px;margin-left:12px}
+.tab{font:500 13px var(--sans);color:#A9B0C2;padding:8px 12px;border-radius:6px;cursor:pointer;user-select:none}
+.tab b{font-weight:600;color:#7E869B;margin-left:5px;font-size:11.5px}
+.tab.on{background:#222B40;color:#fff} .tab.on b{color:#C6CCDA}
+.top .sp{flex:1}
+.run{font:500 12px var(--sans);color:#A9B0C2;display:flex;align-items:center;gap:10px}
+.run .dot{width:7px;height:7px;border-radius:50%;background:#4CC38A;box-shadow:0 0 0 3px rgba(76,195,138,.18)}
+.demo{font:600 10px var(--sans);letter-spacing:.1em;color:#F2C46B;border:1px solid #6B5320;padding:3px 7px;border-radius:4px}
+.btn{font:600 12px var(--sans);color:#E8EAF0;border:1px solid #2F3850;background:#1A2133;padding:7px 11px;border-radius:6px;text-decoration:none}
+.wrap{padding:20px 24px 24px}
+.view{display:none} .view.on{display:block}
+.brief{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:end;margin-bottom:16px}
+.kicker{font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:6px;display:flex;align-items:center;gap:10px}
+.kicker span{color:var(--ink3)}
+h1.head{font:500 30px/1.13 var(--serif);letter-spacing:-.012em;color:var(--ink);max-width:960px}
+.lede{font:400 15.5px/1.48 var(--serif);color:#2E3545;margin-top:8px;max-width:990px}
+.runcard{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.runcard .k{font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3)}
+.runcard .v{font:600 15px var(--sans);color:var(--ink);margin-top:1px}
+.runcard .v small{font:500 11.5px var(--sans);color:var(--ink2)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.tc{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:12px 15px 11px;position:relative;cursor:pointer;overflow:hidden}
+.tc:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--st)}
+.tc.sel{border-color:#B9BDC8;box-shadow:0 1px 0 rgba(20,26,38,.04),0 6px 18px -10px rgba(20,26,38,.35)}
+.tc .row1{display:flex;justify-content:space-between;align-items:center}
+.tc .src{font:500 11px var(--sans);color:var(--ink3)}
+.tc h3{font:600 15px var(--sans);letter-spacing:-.01em;margin-top:8px}
+.tc .meta{font-size:11.5px;color:var(--ink2);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tc .row3{display:flex;align-items:flex-end;justify-content:space-between;margin-top:7px}
+.tc .big{font:600 31px/1 var(--sans);letter-spacing:-.03em}
+.tc .big small{font:500 11.5px var(--sans);letter-spacing:0;color:var(--ink2);margin-left:6px}
+.tc .fin{font-size:11.5px;color:var(--ink2);margin-top:5px}
+.tc .fin b{font-weight:600;color:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 520px;gap:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 18px}
+.card h2{font:600 13.5px var(--sans);letter-spacing:-.005em;display:flex;align-items:baseline;gap:10px}
+.card h2 small{font:500 12px var(--sans);color:var(--ink3)}
+.card .hd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.legend{display:flex;gap:14px;font-size:11.5px;color:var(--ink2);align-items:center}
+.legend i{display:inline-block;width:18px;height:0;border-top:2px solid var(--ink);margin-right:5px;vertical-align:middle}
+.legend i.dash{border-top:2px dashed var(--red)} .legend i.ideal{border-top:1.5px dashed var(--ink3)}
+.legend i.cone{height:9px;border:0;background:rgba(194,65,45,.16);width:16px}
+.kpis{display:flex;gap:22px;margin:2px 0 4px}
+.kpi .k{font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3)}
+.kpi .v{font:600 18px var(--sans);letter-spacing:-.02em}
+.kpi .v small{font:500 11.5px var(--sans);color:var(--ink2);letter-spacing:0}
+.panel{display:none} .panel.on{display:block}
+table.ft{width:100%;border-collapse:collapse;margin-top:4px}
+.ft th{font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:6px 8px 6px 0;border-bottom:1px solid var(--rule)}
+.ft td{padding:8px 8px 8px 0;border-bottom:1px solid var(--rule2);vertical-align:top;font-size:12.5px}
+.ft tr:last-child td{border-bottom:0}
+.ft tr.go{cursor:pointer} .ft tr.go:hover td{background:#FBFAF7}
+.fcard.hit{outline:2px solid var(--accent);outline-offset:2px}
+.ft .ref{font:500 11.5px var(--mono);color:var(--accent)}
+.ft .ttl{font-weight:600;color:var(--ink);display:block;margin-bottom:1px}
+.ft .sig{color:var(--ink2)}
+.ft .conf{font-weight:600;text-align:right;white-space:nowrap}
+.ft td.due{white-space:nowrap;color:var(--ink2)}
+.acts{list-style:none;margin-top:2px}
+.acts li{display:grid;grid-template-columns:72px 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--rule2)}
+.acts li:last-child{border-bottom:0}
+.when{font:600 11px var(--sans);color:var(--ink);background:var(--rule2);border-radius:5px;padding:5px 6px;text-align:center;align-self:start;line-height:1.25}
+.when.today{background:var(--ink);color:#fff}
+.when small{display:block;font-weight:500;opacity:.75;font-size:10.5px}
+.acts .tx{font-size:12.5px;line-height:1.42;color:var(--ink)}
+.acts .ow{font-size:11.5px;color:var(--ink2);margin-top:3px}
+.acts .ow b{font-weight:600;color:var(--ink)}
+.chip{font:500 10.5px var(--mono);color:var(--ink2);background:var(--rule2);padding:1px 5px;border-radius:3px;margin-left:4px}
+/* findings + audit views */
+.sec-title{font:500 24px var(--serif);margin:4px 0 14px}
+.fcard{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 18px;margin-bottom:10px;display:grid;grid-template-columns:90px 1fr 330px;gap:18px}
+.fcard h4{font:600 14px var(--sans)} .fcard .sig{font-size:12.5px;color:var(--ink2);margin-top:3px}
+.ev{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ev span{font:500 11px var(--mono);background:var(--paper);border:1px solid var(--rule);padding:2px 6px;border-radius:4px;color:var(--ink2)}
+.audit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+pre.code{font:11.5px/1.5 var(--mono);background:#101522;color:#C9D1E3;border-radius:8px;padding:14px 16px;overflow:auto;max-height:520px}
+pre.code .k{color:#8FB4FF} pre.code .s{color:#A9DC9A} pre.code .n{color:#F2C46B}
+table.kv{width:100%;border-collapse:collapse} .kv td{padding:6px 0;border-bottom:1px solid var(--rule2);font-size:12.5px;vertical-align:top}
+.kv td:first-child{color:var(--ink2);width:40%}
+.ok{color:var(--green);font-weight:600} .warn{color:var(--amber);font-weight:600}
+.foot{display:flex;justify-content:space-between;font-size:11.5px;color:var(--ink3);margin-top:6px}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6" fill="#fff"/><path d="M5 16.5 9.5 12l3.2 3 6.3-7" fill="none" stroke="#121826" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="19" cy="8" r="2.2" fill="#C2412D"/></svg>
+    Insight Engine <small>Delivery portfolio</small>
+  </div>
+  <nav class="tabs">
+    <span class="tab on" data-v="overview">Briefing</span>
+    <span class="tab" data-v="findings">Findings<b>9</b></span>
+    <span class="tab" data-v="actions">Actions<b>9</b></span>
+    <span class="tab" data-v="audit">Audit trail</span>
+  </nav>
+  <div class="sp"></div>
+<span class="demo">DEMO DATA</span>  <div class="run"><span class="dot"></span>Daily run · Thu 3 Dec, 07:00 AEDT</div>
+<a class="btn" href="report.json">JSON</a>
+</header>
+
+<main class="wrap">
+<!-- ======================= BRIEFING ======================= -->
+<section class="view on" id="v-overview">
+  <div class="brief">
+    <div>
+      <div class="kicker">Daily digest <span>· Week 49 · Thursday 3 December 2026</span></div>
+      <h1 class="head">1 of 4 sprints is off track: BusinessesForSaleWeekly has a 28% chance of finishing Sprint 8 on time.</h1>
+      <p class="lede">BusinessesForSaleWeekly has lost 22% of its velocity in 3 sprints and is committed 45 pts against a recent average of 34. AutoAuctionsWeekly, BiteBuys and RugbyLeagueWeekly are on track. 5 actions are due today.</p>
+    </div>
+    <div class="runcard">
+      <div><div class="k">Portfolio</div><div class="v"><span class="c-at_risk">1 at risk</span> <small>· 3 on track</small></div></div>
+      <div><div class="k">Open findings</div><div class="v">9 <small>· 4 high or critical</small></div></div>
+      <div><div class="k">Sources</div><div class="v" style="font-size:12.5px;font-weight:500">Jira · GitLab · CSV</div></div>
+      <div><div class="k">Risk model</div><div class="v" style="font-size:12.5px;font-weight:500">GBM · holdout AUC 0.73</div></div>
+    </div>
+  </div>
+
+  <div class="strip">
+    <div class="tc " data-team="0" style="--st:var(--green)">
+      <div class="row1"><span class="pill on_track"><i></i>On track</span>
+        <span class="src">Jira · AAW</span></div>
+      <h3>AutoAuctionsWeekly</h3>
+      <div class="meta">Sprint 8 · day 3 of 10 · Vehicle-history checks</div>
+      <div class="row3">
+        <div><div class="big c-on_track">92%<small>chance on time</small></div>
+          <div class="fin">23 pts left · P50 finish <b>Wed 9 Dec</b></div></div>
+        <div><svg class="chart" viewBox="0 0 104 46" width="104" height="46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for AAW Sprint 8"><line x1="2.0" y1="7.0" x2="102.0" y2="42.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="32.0,24.5 42.0,24.5 52.0,24.5 62.0,27.6 72.0,30.6 82.0,34.4 92.0,40.5 102.0,42.0 102.0,42.0 92.0,42.0 82.0,42.0 72.0,42.0 62.0,41.2 52.0,35.9 42.0,32.1 32.0,24.5" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="32.0,24.5 42.0,24.5 52.0,24.5 62.0,27.6 72.0,30.6 82.0,34.4 92.0,40.5 102.0,42.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="32.0,24.5 42.0,26.0 52.0,29.1 62.0,33.6 72.0,39.0 82.0,42.0" fill="none" stroke="#2E7D5B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,7.0 12.0,16.9 22.0,24.5 32.0,24.5" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+      </div>
+    </div>
+    <div class="tc sel" data-team="1" style="--st:var(--red)">
+      <div class="row1"><span class="pill at_risk"><i></i>At risk</span>
+        <span class="src">Jira · BFS</span></div>
+      <h3>BusinessesForSaleWeekly</h3>
+      <div class="meta">Sprint 8 · day 3 of 10 · Premium upgrades</div>
+      <div class="row3">
+        <div><div class="big c-at_risk">28%<small>chance on time</small></div>
+          <div class="fin">36 pts left · P50 finish <b>Tue 15 Dec</b></div></div>
+        <div><svg class="chart" viewBox="0 0 104 46" width="104" height="46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for BFS Sprint 8"><line x1="2.0" y1="7.8" x2="68.7" y2="42.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="22.0,14.6 28.7,14.6 35.3,15.4 42.0,16.9 48.7,21.5 55.3,23.0 62.0,24.5 68.7,26.8 75.3,28.3 82.0,30.6 88.7,32.9 95.3,35.2 102.0,37.4 102.0,42.0 95.3,42.0 88.7,42.0 82.0,42.0 75.3,42.0 68.7,42.0 62.0,42.0 55.3,40.5 48.7,35.9 42.0,30.6 35.3,26.8 28.7,20.7 22.0,14.6" fill="#C2412D" fill-opacity="0.13" stroke="none"/><polyline points="22.0,14.6 28.7,14.6 35.3,15.4 42.0,16.9 48.7,21.5 55.3,23.0 62.0,24.5 68.7,26.8 75.3,28.3 82.0,30.6 88.7,32.9 95.3,35.2 102.0,37.4" fill="none" stroke="#C2412D" stroke-opacity="0.35" stroke-width="1"/><polyline points="22.0,14.6 28.7,16.2 35.3,20.7 42.0,23.0 48.7,28.3 55.3,31.4 62.0,33.6 68.7,36.7 75.3,39.0 82.0,42.0" fill="none" stroke="#C2412D" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,7.8 8.7,11.6 15.3,11.6 22.0,14.6" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+      </div>
+    </div>
+    <div class="tc " data-team="2" style="--st:var(--green)">
+      <div class="row1"><span class="pill on_track"><i></i>On track</span>
+        <span class="src">GitLab · BITE</span></div>
+      <h3>BiteBuys</h3>
+      <div class="meta">Sprint 8 · day 3 of 10 · Split payments</div>
+      <div class="row3">
+        <div><div class="big c-on_track">84%<small>chance on time</small></div>
+          <div class="fin">31 pts left · P50 finish <b>Wed 9 Dec</b></div></div>
+        <div><svg class="chart" viewBox="0 0 104 46" width="104" height="46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for BITE Sprint 8"><line x1="2.0" y1="16.3" x2="92.9" y2="42.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="29.3,12.5 38.4,12.5 47.5,15.4 56.5,20.2 65.6,24.9 74.7,33.5 83.8,37.2 92.9,39.1 102.0,42.0 102.0,42.0 92.9,42.0 83.8,42.0 74.7,42.0 65.6,42.0 56.5,38.2 47.5,27.8 38.4,23.0 29.3,12.5" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="29.3,12.5 38.4,12.5 47.5,15.4 56.5,20.2 65.6,24.9 74.7,33.5 83.8,37.2 92.9,39.1 102.0,42.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="29.3,12.5 38.4,15.4 47.5,20.2 56.5,28.7 65.6,34.4 74.7,42.0" fill="none" stroke="#2E7D5B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,16.3 11.1,16.3 20.2,18.2 29.3,12.5" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+      </div>
+    </div>
+    <div class="tc " data-team="3" style="--st:var(--green)">
+      <div class="row1"><span class="pill on_track"><i></i>On track</span>
+        <span class="src">GitLab · RLW</span></div>
+      <h3>RugbyLeagueWeekly</h3>
+      <div class="meta">Sprint 8 · day 3 of 10 · Finals live coverage</div>
+      <div class="row3">
+        <div><div class="big c-on_track">83%<small>chance on time</small></div>
+          <div class="fin">18 pts left · P50 finish <b>Wed 9 Dec</b></div></div>
+        <div><svg class="chart" viewBox="0 0 104 46" width="104" height="46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for RLW Sprint 8"><line x1="2.0" y1="12.5" x2="85.3" y2="42.0" stroke="#8A90A0" stroke-width="1" stroke-dasharray="5 4"/><polygon points="27.0,24.9 35.3,24.9 43.7,24.9 52.0,27.8 60.3,29.7 68.7,34.4 77.0,37.2 85.3,39.1 93.7,41.0 102.0,42.0 102.0,42.0 93.7,42.0 85.3,42.0 77.0,42.0 68.7,42.0 60.3,42.0 52.0,40.1 43.7,35.3 35.3,32.5 27.0,24.9" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="27.0,24.9 35.3,24.9 43.7,24.9 52.0,27.8 60.3,29.7 68.7,34.4 77.0,37.2 85.3,39.1 93.7,41.0 102.0,42.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="27.0,24.9 35.3,24.9 43.7,27.8 52.0,32.5 60.3,35.3 68.7,42.0" fill="none" stroke="#2E7D5B" stroke-width="1.6" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="2.0,12.5 10.3,23.0 18.7,24.9 27.0,24.9" fill="none" stroke="#141A26" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="panel " data-panel="0">
+        <div class="hd"><h2>AAW Sprint 8 burndown <small>AutoAuctionsWeekly · Mon 30 Nov – Fri 11 Dec</small></h2>
+          <div class="legend"><span><i></i>Remaining</span><span><i class="ideal"></i>Ideal</span><span><i class="dash" style="border-color:var(--green)"></i>Forecast P50</span><span><i class="cone"></i>P10–P90</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Remaining</div><div class="v">23 <small>of 46 pts</small></div></div>
+          <div class="kpi"><div class="k">Burn rate</div><div class="v">7.7 <small>pts/day · needs 3.3</small></div></div>
+          <div class="kpi"><div class="k">Scope added</div><div class="v">0 <small>pts after day 1</small></div></div>
+          <div class="kpi"><div class="k">Linear trend</div><div class="v">-7.9 <small>pts/day</small></div></div>
+          <div class="kpi"><div class="k">P85 finish</div><div class="v">Thu 10 Dec</div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 816 196" width="816" height="196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for AAW Sprint 8"><line x1="34" x2="802" y1="168.0" y2="168.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="172.0" text-anchor="end" class="ax">0</text><line x1="34" x2="802" y1="137.2" y2="137.2" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="141.2" text-anchor="end" class="ax">10</text><line x1="34" x2="802" y1="106.4" y2="106.4" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="110.4" text-anchor="end" class="ax">20</text><line x1="34" x2="802" y1="75.6" y2="75.6" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="79.6" text-anchor="end" class="ax">30</text><line x1="34" x2="802" y1="44.8" y2="44.8" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="48.8" text-anchor="end" class="ax">40</text><line x1="34" x2="802" y1="14.0" y2="14.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="18.0" text-anchor="end" class="ax">50</text><text x="34.0" y="188" text-anchor="middle" class="ax ax-strong">start</text><text x="110.8" y="188" text-anchor="middle" class="ax">30</text><text x="187.6" y="188" text-anchor="middle" class="ax">1</text><text x="264.4" y="188" text-anchor="middle" class="ax">2</text><text x="341.2" y="188" text-anchor="middle" class="ax">3</text><text x="418.0" y="188" text-anchor="middle" class="ax">4</text><text x="494.8" y="188" text-anchor="middle" class="ax">7</text><text x="571.6" y="188" text-anchor="middle" class="ax">8</text><text x="648.4" y="188" text-anchor="middle" class="ax">9</text><text x="725.2" y="188" text-anchor="middle" class="ax">10</text><text x="802.0" y="188" text-anchor="middle" class="ax ax-strong">11 Dec</text><line x1="802.0" x2="802.0" y1="14" y2="168" stroke="#4A5263" stroke-width="1" stroke-dasharray="2 3"/><line x1="34.0" y1="26.3" x2="802.0" y2="168.0" stroke="#8A90A0" stroke-width="1.2" stroke-dasharray="5 4"/><polygon points="264.4,97.2 341.2,97.2 418.0,97.2 494.8,109.5 571.6,121.8 648.4,137.2 725.2,161.8 802.0,168.0 802.0,168.0 725.2,168.0 648.4,168.0 571.6,168.0 494.8,164.9 418.0,143.4 341.2,128.0 264.4,97.2" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="264.4,97.2 341.2,97.2 418.0,97.2 494.8,109.5 571.6,121.8 648.4,137.2 725.2,161.8 802.0,168.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="264.4,97.2 341.2,103.3 418.0,115.6 494.8,134.1 571.6,155.7 648.4,168.0" fill="none" stroke="#2E7D5B" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="34.0,26.3 110.8,66.4 187.6,97.2 264.4,97.2" fill="none" stroke="#141A26" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34.0" cy="26.3" r="2.6" fill="#141A26"/><circle cx="110.8" cy="66.4" r="2.6" fill="#141A26"/><circle cx="187.6" cy="97.2" r="2.6" fill="#141A26"/><circle cx="264.4" cy="97.2" r="2.6" fill="#141A26"/><circle cx="264.4" cy="97.2" r="5" fill="#fff" stroke="#141A26" stroke-width="2"/><line x1="264.4" x2="264.4" y1="14" y2="168" stroke="#141A26" stroke-width="1" stroke-opacity="0.18"/><text x="258.4" y="26" text-anchor="end" class="ax ax-strong">now</text><text x="796.0" y="26" text-anchor="end" class="ax">sprint end</text><circle cx="648.4" cy="168.0" r="4.5" fill="#2E7D5B"/><rect x="520.4" y="141.0" width="122" height="18" rx="4" fill="#fff" fill-opacity="0.92"/><text x="638.4" y="154.0" text-anchor="end" class="ax ax-call" fill="#2E7D5B">P50 finish Wed 9 Dec</text></svg>
+      </div>
+      <div class="panel on" data-panel="1">
+        <div class="hd"><h2>BFS Sprint 8 burndown <small>BusinessesForSaleWeekly · Mon 30 Nov – Fri 11 Dec</small></h2>
+          <div class="legend"><span><i></i>Remaining</span><span><i class="ideal"></i>Ideal</span><span><i class="dash" style="border-color:var(--red)"></i>Forecast P50</span><span><i class="cone"></i>P10–P90</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Remaining</div><div class="v">36 <small>of 45 pts</small></div></div>
+          <div class="kpi"><div class="k">Burn rate</div><div class="v">3.0 <small>pts/day · needs 5.1</small></div></div>
+          <div class="kpi"><div class="k">Scope added</div><div class="v">0 <small>pts after day 1</small></div></div>
+          <div class="kpi"><div class="k">Linear trend</div><div class="v">-2.7 <small>pts/day</small></div></div>
+          <div class="kpi"><div class="k">P85 finish</div><div class="v">Mon 21 Dec</div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 816 196" width="816" height="196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for BFS Sprint 8"><line x1="34" x2="802" y1="168.0" y2="168.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="172.0" text-anchor="end" class="ax">0</text><line x1="34" x2="802" y1="137.2" y2="137.2" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="141.2" text-anchor="end" class="ax">10</text><line x1="34" x2="802" y1="106.4" y2="106.4" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="110.4" text-anchor="end" class="ax">20</text><line x1="34" x2="802" y1="75.6" y2="75.6" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="79.6" text-anchor="end" class="ax">30</text><line x1="34" x2="802" y1="44.8" y2="44.8" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="48.8" text-anchor="end" class="ax">40</text><line x1="34" x2="802" y1="14.0" y2="14.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="18.0" text-anchor="end" class="ax">50</text><text x="34.0" y="188" text-anchor="middle" class="ax ax-strong">start</text><text x="85.2" y="188" text-anchor="middle" class="ax">30</text><text x="136.4" y="188" text-anchor="middle" class="ax">1</text><text x="187.6" y="188" text-anchor="middle" class="ax">2</text><text x="238.8" y="188" text-anchor="middle" class="ax">3</text><text x="290.0" y="188" text-anchor="middle" class="ax">4</text><text x="341.2" y="188" text-anchor="middle" class="ax">7</text><text x="392.4" y="188" text-anchor="middle" class="ax">8</text><text x="443.6" y="188" text-anchor="middle" class="ax">9</text><text x="494.8" y="188" text-anchor="middle" class="ax">10</text><text x="546.0" y="188" text-anchor="middle" class="ax ax-strong">11 Dec</text><text x="597.2" y="188" text-anchor="middle" class="ax">14</text><text x="648.4" y="188" text-anchor="middle" class="ax">15</text><text x="699.6" y="188" text-anchor="middle" class="ax">16</text><text x="750.8" y="188" text-anchor="middle" class="ax">17</text><text x="802.0" y="188" text-anchor="middle" class="ax">18 Dec</text><rect x="546.0" y="14" width="256.0" height="154" fill="#F6F1EA"/><text x="552.0" y="26" class="ax ax-tag">after sprint end</text><line x1="546.0" x2="546.0" y1="14" y2="168" stroke="#4A5263" stroke-width="1" stroke-dasharray="2 3"/><line x1="34.0" y1="29.4" x2="546.0" y2="168.0" stroke="#8A90A0" stroke-width="1.2" stroke-dasharray="5 4"/><polygon points="187.6,57.1 238.8,57.1 290.0,60.2 341.2,66.4 392.4,84.8 443.6,91.0 494.8,97.2 546.0,106.4 597.2,112.6 648.4,121.8 699.6,131.0 750.8,140.3 802.0,149.5 802.0,168.0 750.8,168.0 699.6,168.0 648.4,168.0 597.2,168.0 546.0,168.0 494.8,168.0 443.6,161.8 392.4,143.4 341.2,121.8 290.0,106.4 238.8,81.8 187.6,57.1" fill="#C2412D" fill-opacity="0.13" stroke="none"/><polyline points="187.6,57.1 238.8,57.1 290.0,60.2 341.2,66.4 392.4,84.8 443.6,91.0 494.8,97.2 546.0,106.4 597.2,112.6 648.4,121.8 699.6,131.0 750.8,140.3 802.0,149.5" fill="none" stroke="#C2412D" stroke-opacity="0.35" stroke-width="1"/><polyline points="187.6,57.1 238.8,63.3 290.0,81.8 341.2,91.0 392.4,112.6 443.6,124.9 494.8,134.1 546.0,146.4 597.2,155.7 648.4,168.0" fill="none" stroke="#C2412D" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="34.0,29.4 85.2,44.8 136.4,44.8 187.6,57.1" fill="none" stroke="#141A26" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34.0" cy="29.4" r="2.6" fill="#141A26"/><circle cx="85.2" cy="44.8" r="2.6" fill="#141A26"/><circle cx="136.4" cy="44.8" r="2.6" fill="#141A26"/><circle cx="187.6" cy="57.1" r="2.6" fill="#141A26"/><circle cx="187.6" cy="57.1" r="5" fill="#fff" stroke="#141A26" stroke-width="2"/><line x1="187.6" x2="187.6" y1="14" y2="168" stroke="#141A26" stroke-width="1" stroke-opacity="0.18"/><text x="181.6" y="26" text-anchor="end" class="ax ax-strong">now</text><text x="540.0" y="26" text-anchor="end" class="ax">sprint end</text><circle cx="648.4" cy="168.0" r="4.5" fill="#C2412D"/><rect x="520.4" y="141.0" width="122" height="18" rx="4" fill="#fff" fill-opacity="0.92"/><text x="638.4" y="154.0" text-anchor="end" class="ax ax-call" fill="#C2412D">P50 finish Tue 15 Dec</text></svg>
+      </div>
+      <div class="panel " data-panel="2">
+        <div class="hd"><h2>BITE Sprint 8 burndown <small>BiteBuys · Mon 30 Nov – Fri 11 Dec</small></h2>
+          <div class="legend"><span><i></i>Remaining</span><span><i class="ideal"></i>Ideal</span><span><i class="dash" style="border-color:var(--green)"></i>Forecast P50</span><span><i class="cone"></i>P10–P90</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Remaining</div><div class="v">31 <small>of 38 pts</small></div></div>
+          <div class="kpi"><div class="k">Burn rate</div><div class="v">2.3 <small>pts/day · needs 4.4</small></div></div>
+          <div class="kpi"><div class="k">Scope added</div><div class="v">+11 <small>pts after day 1</small></div></div>
+          <div class="kpi"><div class="k">Linear trend</div><div class="v">1.0 <small>pts/day</small></div></div>
+          <div class="kpi"><div class="k">P85 finish</div><div class="v">Mon 14 Dec</div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 816 196" width="816" height="196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for BITE Sprint 8"><line x1="34" x2="802" y1="168.0" y2="168.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="172.0" text-anchor="end" class="ax">0</text><line x1="34" x2="802" y1="129.5" y2="129.5" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="133.5" text-anchor="end" class="ax">10</text><line x1="34" x2="802" y1="91.0" y2="91.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="95.0" text-anchor="end" class="ax">20</text><line x1="34" x2="802" y1="52.5" y2="52.5" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="56.5" text-anchor="end" class="ax">30</text><line x1="34" x2="802" y1="14.0" y2="14.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="18.0" text-anchor="end" class="ax">40</text><text x="34.0" y="188" text-anchor="middle" class="ax ax-strong">start</text><text x="103.8" y="188" text-anchor="middle" class="ax">30</text><text x="173.6" y="188" text-anchor="middle" class="ax">1</text><text x="243.5" y="188" text-anchor="middle" class="ax">2</text><text x="313.3" y="188" text-anchor="middle" class="ax">3</text><text x="383.1" y="188" text-anchor="middle" class="ax">4</text><text x="452.9" y="188" text-anchor="middle" class="ax">7</text><text x="522.7" y="188" text-anchor="middle" class="ax">8</text><text x="592.5" y="188" text-anchor="middle" class="ax">9</text><text x="662.4" y="188" text-anchor="middle" class="ax">10</text><text x="732.2" y="188" text-anchor="middle" class="ax ax-strong">11 Dec</text><text x="802.0" y="188" text-anchor="middle" class="ax">14 Dec</text><rect x="732.2" y="14" width="69.8" height="154" fill="#F6F1EA"/><text x="738.2" y="26" class="ax ax-tag">after sprint end</text><line x1="732.2" x2="732.2" y1="14" y2="168" stroke="#4A5263" stroke-width="1" stroke-dasharray="2 3"/><line x1="34.0" y1="64.0" x2="732.2" y2="168.0" stroke="#8A90A0" stroke-width="1.2" stroke-dasharray="5 4"/><polyline points="34.0,64.0 103.8,64.0 103.8,64.0 173.6,64.0 173.6,64.0 243.5,64.0 243.5,21.7" fill="none" stroke="#8A90A0" stroke-width="1" /><text x="249.5" y="15.7" class="ax ax-tag">scope 38 pts</text><polygon points="243.5,48.6 313.3,48.6 383.1,60.2 452.9,79.5 522.7,98.7 592.5,133.4 662.4,148.8 732.2,156.5 802.0,168.0 802.0,168.0 732.2,168.0 662.4,168.0 592.5,168.0 522.7,168.0 452.9,152.6 383.1,110.2 313.3,91.0 243.5,48.6" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="243.5,48.6 313.3,48.6 383.1,60.2 452.9,79.5 522.7,98.7 592.5,133.4 662.4,148.8 732.2,156.5 802.0,168.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="243.5,48.6 313.3,60.2 383.1,79.5 452.9,114.1 522.7,137.2 592.5,168.0" fill="none" stroke="#2E7D5B" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="34.0,64.0 103.8,64.0 173.6,71.8 243.5,48.6" fill="none" stroke="#141A26" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34.0" cy="64.0" r="2.6" fill="#141A26"/><circle cx="103.8" cy="64.0" r="2.6" fill="#141A26"/><circle cx="173.6" cy="71.8" r="2.6" fill="#141A26"/><circle cx="243.5" cy="48.6" r="2.6" fill="#141A26"/><circle cx="243.5" cy="48.6" r="5" fill="#fff" stroke="#141A26" stroke-width="2"/><line x1="243.5" x2="243.5" y1="14" y2="168" stroke="#141A26" stroke-width="1" stroke-opacity="0.18"/><text x="237.5" y="26" text-anchor="end" class="ax ax-strong">now</text><text x="726.2" y="26" text-anchor="end" class="ax">sprint end</text><circle cx="592.5" cy="168.0" r="4.5" fill="#2E7D5B"/><rect x="598.5" y="141.0" width="122" height="18" rx="4" fill="#fff" fill-opacity="0.92"/><text x="602.5" y="154.0" text-anchor="start" class="ax ax-call" fill="#2E7D5B">P50 finish Wed 9 Dec</text></svg>
+      </div>
+      <div class="panel " data-panel="3">
+        <div class="hd"><h2>RLW Sprint 8 burndown <small>RugbyLeagueWeekly · Mon 30 Nov – Fri 11 Dec</small></h2>
+          <div class="legend"><span><i></i>Remaining</span><span><i class="ideal"></i>Ideal</span><span><i class="dash" style="border-color:var(--green)"></i>Forecast P50</span><span><i class="cone"></i>P10–P90</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Remaining</div><div class="v">18 <small>of 31 pts</small></div></div>
+          <div class="kpi"><div class="k">Burn rate</div><div class="v">4.3 <small>pts/day · needs 2.6</small></div></div>
+          <div class="kpi"><div class="k">Scope added</div><div class="v">0 <small>pts after day 1</small></div></div>
+          <div class="kpi"><div class="k">Linear trend</div><div class="v">-4.1 <small>pts/day</small></div></div>
+          <div class="kpi"><div class="k">P85 finish</div><div class="v">Mon 14 Dec</div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 816 196" width="816" height="196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Burndown for RLW Sprint 8"><line x1="34" x2="802" y1="168.0" y2="168.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="172.0" text-anchor="end" class="ax">0</text><line x1="34" x2="802" y1="129.5" y2="129.5" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="133.5" text-anchor="end" class="ax">10</text><line x1="34" x2="802" y1="91.0" y2="91.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="95.0" text-anchor="end" class="ax">20</text><line x1="34" x2="802" y1="52.5" y2="52.5" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="56.5" text-anchor="end" class="ax">30</text><line x1="34" x2="802" y1="14.0" y2="14.0" stroke="#EEEBE4" stroke-width="1"/><text x="26" y="18.0" text-anchor="end" class="ax">40</text><text x="34.0" y="188" text-anchor="middle" class="ax ax-strong">start</text><text x="98.0" y="188" text-anchor="middle" class="ax">30</text><text x="162.0" y="188" text-anchor="middle" class="ax">1</text><text x="226.0" y="188" text-anchor="middle" class="ax">2</text><text x="290.0" y="188" text-anchor="middle" class="ax">3</text><text x="354.0" y="188" text-anchor="middle" class="ax">4</text><text x="418.0" y="188" text-anchor="middle" class="ax">7</text><text x="482.0" y="188" text-anchor="middle" class="ax">8</text><text x="546.0" y="188" text-anchor="middle" class="ax">9</text><text x="610.0" y="188" text-anchor="middle" class="ax">10</text><text x="674.0" y="188" text-anchor="middle" class="ax ax-strong">11 Dec</text><text x="738.0" y="188" text-anchor="middle" class="ax">14</text><text x="802.0" y="188" text-anchor="middle" class="ax">15 Dec</text><rect x="674.0" y="14" width="128.0" height="154" fill="#F6F1EA"/><text x="680.0" y="26" class="ax ax-tag">after sprint end</text><line x1="674.0" x2="674.0" y1="14" y2="168" stroke="#4A5263" stroke-width="1" stroke-dasharray="2 3"/><line x1="34.0" y1="48.6" x2="674.0" y2="168.0" stroke="#8A90A0" stroke-width="1.2" stroke-dasharray="5 4"/><polygon points="226.0,98.7 290.0,98.7 354.0,98.7 418.0,110.2 482.0,118.0 546.0,137.2 610.0,148.8 674.0,156.5 738.0,164.2 802.0,168.0 802.0,168.0 738.0,168.0 674.0,168.0 610.0,168.0 546.0,168.0 482.0,168.0 418.0,160.3 354.0,141.1 290.0,129.5 226.0,98.7" fill="#2E7D5B" fill-opacity="0.13" stroke="none"/><polyline points="226.0,98.7 290.0,98.7 354.0,98.7 418.0,110.2 482.0,118.0 546.0,137.2 610.0,148.8 674.0,156.5 738.0,164.2 802.0,168.0" fill="none" stroke="#2E7D5B" stroke-opacity="0.35" stroke-width="1"/><polyline points="226.0,98.7 290.0,98.7 354.0,110.2 418.0,129.5 482.0,141.1 546.0,168.0" fill="none" stroke="#2E7D5B" stroke-width="2" stroke-dasharray="6 4" stroke-linecap="round"/><polyline points="34.0,48.6 98.0,91.0 162.0,98.7 226.0,98.7" fill="none" stroke="#141A26" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><circle cx="34.0" cy="48.6" r="2.6" fill="#141A26"/><circle cx="98.0" cy="91.0" r="2.6" fill="#141A26"/><circle cx="162.0" cy="98.7" r="2.6" fill="#141A26"/><circle cx="226.0" cy="98.7" r="2.6" fill="#141A26"/><circle cx="226.0" cy="98.7" r="5" fill="#fff" stroke="#141A26" stroke-width="2"/><line x1="226.0" x2="226.0" y1="14" y2="168" stroke="#141A26" stroke-width="1" stroke-opacity="0.18"/><text x="220.0" y="26" text-anchor="end" class="ax ax-strong">now</text><text x="668.0" y="26" text-anchor="end" class="ax">sprint end</text><circle cx="546.0" cy="168.0" r="4.5" fill="#2E7D5B"/><rect x="552.0" y="141.0" width="122" height="18" rx="4" fill="#fff" fill-opacity="0.92"/><text x="556.0" y="154.0" text-anchor="start" class="ax ax-call" fill="#2E7D5B">P50 finish Wed 9 Dec</text></svg>
+      </div>
+    </div>
+    <div class="card">
+      <div class="panel " data-panel="0">
+        <div class="hd"><h2>Velocity <small>last 8 sprints · AAW</small></h2>
+          <div class="legend"><span><i style="border-color:var(--accent)"></i>3-sprint mean</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Mean</div><div class="v">42.6 <small>pts</small></div></div>
+          <div class="kpi"><div class="k">Trend</div><div class="v ">+0.7% <small>/ sprint</small></div></div>
+          <div class="kpi"><div class="k">Variation</div><div class="v">3% <small>CV</small></div></div>
+          <div class="kpi"><div class="k">Delivered</div><div class="v">79% <small>of plan</small></div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 482 196" width="482" height="196" xmlns="http://www.w3.org/2000/svg"><line x1="30" x2="474" y1="170.0" y2="170.0" stroke="#EEEBE4"/><text x="24" y="174.0" text-anchor="end" class="ax">0</text><line x1="30" x2="474" y1="131.5" y2="131.5" stroke="#EEEBE4"/><text x="24" y="135.5" text-anchor="end" class="ax">20</text><line x1="30" x2="474" y1="93.0" y2="93.0" stroke="#EEEBE4"/><text x="24" y="97.0" text-anchor="end" class="ax">40</text><line x1="30" x2="474" y1="54.5" y2="54.5" stroke="#EEEBE4"/><text x="24" y="58.5" text-anchor="end" class="ax">60</text><line x1="30" x2="474" y1="16.0" y2="16.0" stroke="#EEEBE4"/><text x="24" y="20.0" text-anchor="end" class="ax">80</text><rect x="42.2" y="93.0" width="31.1" height="77.0" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="45.2" y="93.0" width="25.1" height="77.0" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="57.8" y="188" text-anchor="middle" class="ax">S1</text><rect x="97.7" y="77.6" width="31.1" height="92.4" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="100.7" y="87.2" width="25.1" height="82.8" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="113.2" y="188" text-anchor="middle" class="ax">S2</text><rect x="153.2" y="85.3" width="31.1" height="84.7" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="156.2" y="91.1" width="25.1" height="78.9" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="168.8" y="188" text-anchor="middle" class="ax">S3</text><rect x="208.7" y="85.3" width="31.1" height="84.7" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="211.7" y="85.3" width="25.1" height="84.7" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="224.2" y="188" text-anchor="middle" class="ax">S4</text><rect x="264.2" y="83.4" width="31.1" height="86.6" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="267.2" y="89.1" width="25.1" height="80.9" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="279.8" y="188" text-anchor="middle" class="ax">S5</text><rect x="319.7" y="68.0" width="31.1" height="102.0" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="322.7" y="83.4" width="25.1" height="86.6" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="335.2" y="188" text-anchor="middle" class="ax">S6</text><rect x="375.2" y="43.0" width="31.1" height="127.0" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="378.2" y="87.2" width="25.1" height="82.8" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="390.8" y="188" text-anchor="middle" class="ax">S7</text><rect x="430.7" y="81.5" width="31.1" height="88.5" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="3 2" rx="2"/><rect x="433.7" y="125.7" width="25.1" height="44.3" fill="#2E7D5B" fill-opacity="0.9" rx="1.5"/><text x="446.2" y="188" text-anchor="middle" class="ax ax-strong">S8</text><polyline points="168.8,90.5 224.2,87.8 279.8,88.6 335.2,85.9 390.8,86.6" fill="none" stroke="#2B4ACB" stroke-width="1.8"/><circle cx="168.8" cy="90.5" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="224.2" cy="87.8" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="279.8" cy="88.6" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="335.2" cy="85.9" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="390.8" cy="86.6" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/></svg>
+      </div>
+      <div class="panel on" data-panel="1">
+        <div class="hd"><h2>Velocity <small>last 8 sprints · BFS</small></h2>
+          <div class="legend"><span><i style="border-color:var(--accent)"></i>3-sprint mean</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Mean</div><div class="v">37.6 <small>pts</small></div></div>
+          <div class="kpi"><div class="k">Trend</div><div class="v c-at_risk">-5.5% <small>/ sprint</small></div></div>
+          <div class="kpi"><div class="k">Variation</div><div class="v">11% <small>CV</small></div></div>
+          <div class="kpi"><div class="k">Delivered</div><div class="v">78% <small>of plan</small></div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 482 196" width="482" height="196" xmlns="http://www.w3.org/2000/svg"><line x1="30" x2="474" y1="170.0" y2="170.0" stroke="#EEEBE4"/><text x="24" y="174.0" text-anchor="end" class="ax">0</text><line x1="30" x2="474" y1="131.5" y2="131.5" stroke="#EEEBE4"/><text x="24" y="135.5" text-anchor="end" class="ax">20</text><line x1="30" x2="474" y1="93.0" y2="93.0" stroke="#EEEBE4"/><text x="24" y="97.0" text-anchor="end" class="ax">40</text><line x1="30" x2="474" y1="54.5" y2="54.5" stroke="#EEEBE4"/><text x="24" y="58.5" text-anchor="end" class="ax">60</text><line x1="30" x2="474" y1="16.0" y2="16.0" stroke="#EEEBE4"/><text x="24" y="20.0" text-anchor="end" class="ax">80</text><rect x="42.2" y="83.4" width="31.1" height="86.6" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="45.2" y="93.0" width="25.1" height="77.0" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="57.8" y="188" text-anchor="middle" class="ax">S1</text><rect x="97.7" y="66.0" width="31.1" height="104.0" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="100.7" y="91.1" width="25.1" height="78.9" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="113.2" y="188" text-anchor="middle" class="ax">S2</text><rect x="153.2" y="93.0" width="31.1" height="77.0" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="156.2" y="93.0" width="25.1" height="77.0" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="168.8" y="188" text-anchor="middle" class="ax">S3</text><rect x="208.7" y="54.5" width="31.1" height="115.5" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="211.7" y="93.0" width="25.1" height="77.0" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="224.2" y="188" text-anchor="middle" class="ax">S4</text><rect x="264.2" y="89.1" width="31.1" height="80.9" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="267.2" y="98.8" width="25.1" height="71.2" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="279.8" y="188" text-anchor="middle" class="ax">S5</text><rect x="319.7" y="85.3" width="31.1" height="84.7" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="322.7" y="104.5" width="25.1" height="65.5" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="335.2" y="188" text-anchor="middle" class="ax">S6</text><rect x="375.2" y="85.3" width="31.1" height="84.7" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="378.2" y="110.3" width="25.1" height="59.7" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="390.8" y="188" text-anchor="middle" class="ax">S7</text><rect x="430.7" y="83.4" width="31.1" height="86.6" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="3 2" rx="2"/><rect x="433.7" y="152.7" width="25.1" height="17.3" fill="#C2412D" fill-opacity="0.9" rx="1.5"/><text x="446.2" y="188" text-anchor="middle" class="ax ax-strong">S8</text><polyline points="168.8,92.4 224.2,92.4 279.8,94.9 335.2,98.8 390.8,104.5" fill="none" stroke="#2B4ACB" stroke-width="1.8"/><circle cx="168.8" cy="92.4" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="224.2" cy="92.4" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="279.8" cy="94.9" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="335.2" cy="98.8" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="390.8" cy="104.5" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/></svg>
+      </div>
+      <div class="panel " data-panel="2">
+        <div class="hd"><h2>Velocity <small>last 8 sprints · BITE</small></h2>
+          <div class="legend"><span><i style="border-color:var(--accent)"></i>3-sprint mean</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Mean</div><div class="v">44.7 <small>pts</small></div></div>
+          <div class="kpi"><div class="k">Trend</div><div class="v ">+0.2% <small>/ sprint</small></div></div>
+          <div class="kpi"><div class="k">Variation</div><div class="v">15% <small>CV</small></div></div>
+          <div class="kpi"><div class="k">Delivered</div><div class="v">89% <small>of plan</small></div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 482 196" width="482" height="196" xmlns="http://www.w3.org/2000/svg"><line x1="30" x2="474" y1="170.0" y2="170.0" stroke="#EEEBE4"/><text x="24" y="174.0" text-anchor="end" class="ax">0</text><line x1="30" x2="474" y1="131.5" y2="131.5" stroke="#EEEBE4"/><text x="24" y="135.5" text-anchor="end" class="ax">20</text><line x1="30" x2="474" y1="93.0" y2="93.0" stroke="#EEEBE4"/><text x="24" y="97.0" text-anchor="end" class="ax">40</text><line x1="30" x2="474" y1="54.5" y2="54.5" stroke="#EEEBE4"/><text x="24" y="58.5" text-anchor="end" class="ax">60</text><line x1="30" x2="474" y1="16.0" y2="16.0" stroke="#EEEBE4"/><text x="24" y="20.0" text-anchor="end" class="ax">80</text><rect x="42.2" y="75.7" width="31.1" height="94.3" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="45.2" y="85.3" width="25.1" height="84.7" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="57.8" y="188" text-anchor="middle" class="ax">S1</text><rect x="97.7" y="69.9" width="31.1" height="100.1" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="100.7" y="79.5" width="25.1" height="90.5" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="113.2" y="188" text-anchor="middle" class="ax">S2</text><rect x="153.2" y="96.9" width="31.1" height="73.1" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="156.2" y="96.9" width="25.1" height="73.1" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="168.8" y="188" text-anchor="middle" class="ax">S3</text><rect x="208.7" y="69.9" width="31.1" height="100.1" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="211.7" y="75.7" width="25.1" height="94.3" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="224.2" y="188" text-anchor="middle" class="ax">S4</text><rect x="264.2" y="85.3" width="31.1" height="84.7" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="267.2" y="91.1" width="25.1" height="78.9" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="279.8" y="188" text-anchor="middle" class="ax">S5</text><rect x="319.7" y="43.0" width="31.1" height="127.0" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="322.7" y="64.1" width="25.1" height="105.9" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="335.2" y="188" text-anchor="middle" class="ax">S6</text><rect x="375.2" y="91.1" width="31.1" height="78.9" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="378.2" y="94.9" width="25.1" height="75.1" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="390.8" y="188" text-anchor="middle" class="ax">S7</text><rect x="430.7" y="96.9" width="31.1" height="73.1" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="3 2" rx="2"/><rect x="433.7" y="156.5" width="25.1" height="13.5" fill="#2E7D5B" fill-opacity="0.9" rx="1.5"/><text x="446.2" y="188" text-anchor="middle" class="ax ax-strong">S8</text><polyline points="168.8,87.2 224.2,84.0 279.8,87.8 335.2,77.0 390.8,83.4" fill="none" stroke="#2B4ACB" stroke-width="1.8"/><circle cx="168.8" cy="87.2" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="224.2" cy="84.0" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="279.8" cy="87.8" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="335.2" cy="77.0" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="390.8" cy="83.4" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/></svg>
+      </div>
+      <div class="panel " data-panel="3">
+        <div class="hd"><h2>Velocity <small>last 8 sprints · RLW</small></h2>
+          <div class="legend"><span><i style="border-color:var(--accent)"></i>3-sprint mean</span></div></div>
+        <div class="kpis">
+          <div class="kpi"><div class="k">Mean</div><div class="v">29.1 <small>pts</small></div></div>
+          <div class="kpi"><div class="k">Trend</div><div class="v ">+1.3% <small>/ sprint</small></div></div>
+          <div class="kpi"><div class="k">Variation</div><div class="v">4% <small>CV</small></div></div>
+          <div class="kpi"><div class="k">Delivered</div><div class="v">82% <small>of plan</small></div></div>
+        </div>
+        <svg class="chart" viewBox="0 0 482 196" width="482" height="196" xmlns="http://www.w3.org/2000/svg"><line x1="30" x2="474" y1="170.0" y2="170.0" stroke="#EEEBE4"/><text x="24" y="174.0" text-anchor="end" class="ax">0</text><line x1="30" x2="474" y1="118.7" y2="118.7" stroke="#EEEBE4"/><text x="24" y="122.7" text-anchor="end" class="ax">20</text><line x1="30" x2="474" y1="67.3" y2="67.3" stroke="#EEEBE4"/><text x="24" y="71.3" text-anchor="end" class="ax">40</text><line x1="30" x2="474" y1="16.0" y2="16.0" stroke="#EEEBE4"/><text x="24" y="20.0" text-anchor="end" class="ax">60</text><rect x="42.2" y="80.2" width="31.1" height="89.8" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="45.2" y="100.7" width="25.1" height="69.3" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="57.8" y="188" text-anchor="middle" class="ax">S1</text><rect x="97.7" y="95.6" width="31.1" height="74.4" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="100.7" y="95.6" width="25.1" height="74.4" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="113.2" y="188" text-anchor="middle" class="ax">S2</text><rect x="153.2" y="77.6" width="31.1" height="92.4" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="156.2" y="98.1" width="25.1" height="71.9" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="168.8" y="188" text-anchor="middle" class="ax">S3</text><rect x="208.7" y="85.3" width="31.1" height="84.7" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="211.7" y="93.0" width="25.1" height="77.0" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="224.2" y="188" text-anchor="middle" class="ax">S4</text><rect x="264.2" y="90.4" width="31.1" height="79.6" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="267.2" y="95.6" width="25.1" height="74.4" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="279.8" y="188" text-anchor="middle" class="ax">S5</text><rect x="319.7" y="77.6" width="31.1" height="92.4" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="322.7" y="90.4" width="25.1" height="79.6" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="335.2" y="188" text-anchor="middle" class="ax">S6</text><rect x="375.2" y="59.6" width="31.1" height="110.4" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="0" rx="2"/><rect x="378.2" y="93.0" width="25.1" height="77.0" fill="#141A26" fill-opacity="0.86" rx="1.5"/><text x="390.8" y="188" text-anchor="middle" class="ax">S7</text><rect x="430.7" y="90.4" width="31.1" height="79.6" fill="none" stroke="#8A90A0" stroke-width="1" stroke-dasharray="3 2" rx="2"/><rect x="433.7" y="136.6" width="25.1" height="33.4" fill="#2E7D5B" fill-opacity="0.9" rx="1.5"/><text x="446.2" y="188" text-anchor="middle" class="ax ax-strong">S8</text><polyline points="168.8,98.1 224.2,95.6 279.8,95.6 335.2,93.0 390.8,93.0" fill="none" stroke="#2B4ACB" stroke-width="1.8"/><circle cx="168.8" cy="98.1" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="224.2" cy="95.6" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="279.8" cy="95.6" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="335.2" cy="93.0" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/><circle cx="390.8" cy="93.0" r="2.4" fill="#fff" stroke="#2B4ACB" stroke-width="1.5"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="hd"><h2>Flagged delays <small>4 items · ranked by severity and confidence</small></h2><span class="faint" style="font-size:11.5px">Every row links to its evidence in the audit trail</span></div>
+      <table class="ft">
+        <tr><th style="width:84px">Severity</th><th style="width:300px">Item</th><th>Why it was flagged</th><th style="width:78px">Due</th><th style="width:60px;text-align:right">Conf.</th></tr>
+        <tr class="go" data-f="F-1c6dbdf9"><td><span class="sev critical">critical</span></td>
+          <td><span class="ttl">Premium listing upgrade checkout (part 2)</span><span class="ref">BFS-166</span> <span class="faint" style="font-size:11.5px">· Chloe Nguyen</span></td>
+          <td class="sig">Overdue since Fri 27 Nov (3.0 days) and carried over from the last sprint; now in progress</td>
+          <td class="due">Fri 27 Nov</td><td class="conf">97%</td></tr>
+        <tr class="go" data-f="F-61d41ad1"><td><span class="sev medium">medium</span></td>
+          <td><span class="ttl">PPSR vehicle-history check at checkout</span><span class="ref">AAW-190</span> <span class="faint" style="font-size:11.5px">· Josh Pearce</span></td>
+          <td class="sig">Blocked 0.9 days by VEND-27; due Tue 8 Dec</td>
+          <td class="due">Tue 8 Dec</td><td class="conf">87%</td></tr>
+        <tr class="go" data-f="F-ea553797"><td><span class="sev medium">medium</span></td>
+          <td><span class="ttl">Premium listing upgrade checkout</span><span class="ref">BFS-172</span> <span class="faint" style="font-size:11.5px">· Ben Carter</span></td>
+          <td class="sig">In progress, no worklog or status change for 1.8 days</td>
+          <td class="due">Tue 8 Dec</td><td class="conf">81%</td></tr>
+        <tr class="go" data-f="F-f2b8f3e6"><td><span class="sev medium">medium</span></td>
+          <td><span class="ttl">Listing valuation calculator v2</span><span class="ref">BFS-173</span> <span class="faint" style="font-size:11.5px">· Chloe Nguyen</span></td>
+          <td class="sig">Not started: needs ~6.0 days, 6.0 left before Thu 10 Dec</td>
+          <td class="due">Thu 10 Dec</td><td class="conf">74%</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <div class="hd"><h2>Actions <small>owner and deadline for every finding</small></h2><span class="faint" style="font-size:11.5px">5 due today</span></div>
+      <ul class="acts">
+        <li><div class="when today">Today<small>12:00</small></div>
+          <div><div class="tx">Re-plan BFS-166: overdue since Fri 27 Nov. Chloe Nguyen to confirm a realistic finish date and tell stakeholders today.</div><div class="ow"><b>Grace O&#39;Neill</b> · delivery lead · <span class="mono">PB-08</span></div></div></li>
+        <li><div class="when today">Today<small>12:00</small></div>
+          <div><div class="tx">Rebalance Zara Ahmed: 4 items in progress (limit 3). Hand BITE#199 to a teammate with capacity.</div><div class="ow"><b>Marco Rossi</b> · delivery lead · <span class="mono">PB-14</span></div></div></li>
+        <li><div class="when today">Today<small>12:00</small></div>
+          <div><div class="tx">15-minute swarm on BFS-172 with Ben Carter: no activity for 1.8 days. Re-plan or hand over today.</div><div class="ow"><b>Grace O&#39;Neill</b> · delivery lead · <span class="mono">PB-02</span></div></div></li>
+        <li><div class="when today">Today<small>15:00</small></div>
+          <div><div class="tx">Unblock AAW-190: chase VEND-27 with its owner and agree an unblock date; escalate if no date by Thu 3 Dec 15:00.</div><div class="ow"><b>Priya Raman</b> · delivery lead · <span class="mono">PB-01</span></div></div></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Run <span class="mono">r-20261203-0700-323e</span> · schema insight-report/1.0 · playbook v1.4 · model gbm-e31f5c4448</span><span>343 issues · 1,803 status events · 1,248 worklogs analysed · synthetic demo data</span></div>
+</section>
+
+<!-- ======================= FINDINGS ======================= -->
+<section class="view" id="v-findings">
+  <h2 class="sec-title">All findings · Thu 3 Dec</h2>
+  <div class="fcard" id="F-1c6dbdf9">
+    <div><span class="sev critical">critical</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 97%</div></div>
+    <div><h4><span class="ref mono" style="color:var(--accent)">BFS-166</span> · Premium listing upgrade checkout (part 2) <span class="faint" style="font-weight:500">· BusinessesForSaleWeekly</span></h4>
+      <div class="sig">Overdue since Fri 27 Nov (3.0 days) and carried over from the last sprint; now in progress</div>
+      <div class="ev"><span>status=In progress</span><span>points=8.0</span><span>due=2026-11-27</span><span>days_left=0.0</span><span>logged_h=57.5</span><span>estimate_h=41.0</span><span>overdue_days=3.0</span><span>due_date=Fri 27 Nov</span><span>rules=R-OVERDUE</span></div></div>
+    <div><div class="k faint" style="font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase">Risk model · 98%</div><div class="cb"><span class="cb-l">work left vs days left</span><span class="cb-b" style="width:150px;background:#C2412D"></span><span class="cb-v">+0.79</span></div><div class="cb"><span class="cb-l">time logged vs estimate</span><span class="cb-b" style="width:8px;background:#C2412D"></span><span class="cb-v">+0.04</span></div><div class="cb"><span class="cb-l">estimate</span><span class="cb-b" style="width:7px;background:#C2412D"></span><span class="cb-v">+0.04</span></div></div>
+  </div>
+  <div class="fcard" id="F-99a0149b">
+    <div><span class="sev critical">critical</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 91%</div></div>
+    <div><h4>BFS Sprint 8 <span class="faint" style="font-weight:500">· BusinessesForSaleWeekly</span></h4>
+      <div class="sig">28% chance to finish BFS Sprint 8 on time; median finish Tue 15 Dec (+2 days)</div>
+      <div class="ev"><span>p_on_time=0.284</span><span>remaining=36.0</span><span>days_left=7</span><span>burn_actual=3.0</span><span>burn_needed=5.1</span><span>finish_p50=2026-12-15</span><span>finish_p85=2026-12-21</span><span>linear_slope=-2.7</span><span>linear_slip_days=6.4</span><span>cut_points=17</span><span>cut_keys=BFS-173, BFS-181, BFS-179</span><span>target=80</span><span>sprint=BFS Sprint 8</span><span>mc_runs=10000</span><span>rules=S-FORECAST</span></div></div>
+    <div></div>
+  </div>
+  <div class="fcard" id="F-4cb644a2">
+    <div><span class="sev high">high</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 95%</div></div>
+    <div><h4>BITE Sprint 8 <span class="faint" style="font-weight:500">· BiteBuys</span></h4>
+      <div class="sig">11 pts (+41%) added to BITE Sprint 8 after day 1</div>
+      <div class="ev"><span>committed=27.0</span><span>added_points=11</span><span>added_pct=0.41</span><span>added_keys=BITE#199, BITE#200</span><span>sprint=BITE Sprint 8</span><span>rules=S-SCOPE</span></div></div>
+    <div></div>
+  </div>
+  <div class="fcard" id="F-b7a5695f">
+    <div><span class="sev high">high</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 92%</div></div>
+    <div><h4>BusinessesForSaleWeekly <span class="faint" style="font-weight:500">· BusinessesForSaleWeekly</span></h4>
+      <div class="sig">Velocity down 3 sprints in a row: 40 → 31 pts (−22%)</div>
+      <div class="ev"><span>slope=-2.03</span><span>slope_pct=-0.055</span><span>r2=0.91</span><span>cv=0.107</span><span>drop_pct=22</span><span>window=3</span><span>rules=S-VELOCITY</span></div></div>
+    <div></div>
+  </div>
+  <div class="fcard" id="F-37e0bd81">
+    <div><span class="sev medium">medium</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 90%</div></div>
+    <div><h4>Zara Ahmed <span class="faint" style="font-weight:500">· BiteBuys</span></h4>
+      <div class="sig">Zara Ahmed has 4 items in progress (WIP limit 3)</div>
+      <div class="ev"><span>person=Zara Ahmed</span><span>wip=4</span><span>limit=3</span><span>handover_key=BITE#199</span><span>rules=R-WIP</span></div></div>
+    <div></div>
+  </div>
+  <div class="fcard" id="F-61d41ad1">
+    <div><span class="sev medium">medium</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 87%</div></div>
+    <div><h4><span class="ref mono" style="color:var(--accent)">AAW-190</span> · PPSR vehicle-history check at checkout <span class="faint" style="font-weight:500">· AutoAuctionsWeekly</span></h4>
+      <div class="sig">Blocked 0.9 days by VEND-27; due Tue 8 Dec</div>
+      <div class="ev"><span>status=Blocked</span><span>points=5.0</span><span>due=2026-12-08</span><span>days_left=4.0</span><span>logged_h=6.2</span><span>estimate_h=22.5</span><span>blocked_days=0.9</span><span>blocker=VEND-27</span><span>rules=R-BLOCKED</span></div></div>
+    <div><div class="k faint" style="font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase">Risk model · 97%</div><div class="cb"><span class="cb-l">work left vs days left</span><span class="cb-b" style="width:150px;background:#C2412D"></span><span class="cb-v">+0.11</span></div><div class="cb"><span class="cb-l">blocked</span><span class="cb-b" style="width:125px;background:#C2412D"></span><span class="cb-v">+0.09</span></div><div class="cb"><span class="cb-l">days without activity</span><span class="cb-b" style="width:38px;background:#C2412D"></span><span class="cb-v">+0.03</span></div></div>
+  </div>
+  <div class="fcard" id="F-b7586135">
+    <div><span class="sev medium">medium</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 85%</div></div>
+    <div><h4>BFS Sprint 8 <span class="faint" style="font-weight:500">· BusinessesForSaleWeekly</span></h4>
+      <div class="sig">Committed 45 pts vs a 3-sprint average of 34</div>
+      <div class="ev"><span>committed=45</span><span>avg_velocity=34</span><span>sprint=BFS Sprint 8</span><span>rules=S-OVERCOMMIT</span></div></div>
+    <div></div>
+  </div>
+  <div class="fcard" id="F-ea553797">
+    <div><span class="sev medium">medium</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 81%</div></div>
+    <div><h4><span class="ref mono" style="color:var(--accent)">BFS-172</span> · Premium listing upgrade checkout <span class="faint" style="font-weight:500">· BusinessesForSaleWeekly</span></h4>
+      <div class="sig">In progress, no worklog or status change for 1.8 days</div>
+      <div class="ev"><span>status=In progress</span><span>points=5.0</span><span>due=2026-12-08</span><span>days_left=4.0</span><span>logged_h=4.2</span><span>estimate_h=22.5</span><span>stale_days=1.8</span><span>rules=R-STALE</span></div></div>
+    <div><div class="k faint" style="font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase">Risk model · 88%</div><div class="cb"><span class="cb-l">work left vs days left</span><span class="cb-b" style="width:150px;background:#C2412D"></span><span class="cb-v">+0.38</span></div><div class="cb"><span class="cb-l">in progress</span><span class="cb-b" style="width:22px;background:#2E7D5B"></span><span class="cb-v">-0.06</span></div><div class="cb"><span class="cb-l">sprint elapsed</span><span class="cb-b" style="width:14px;background:#C2412D"></span><span class="cb-v">+0.03</span></div></div>
+  </div>
+  <div class="fcard" id="F-f2b8f3e6">
+    <div><span class="sev medium">medium</span><div class="faint" style="font-size:11.5px;margin-top:6px">conf. 74%</div></div>
+    <div><h4><span class="ref mono" style="color:var(--accent)">BFS-173</span> · Listing valuation calculator v2 <span class="faint" style="font-weight:500">· BusinessesForSaleWeekly</span></h4>
+      <div class="sig">Not started: needs ~6.0 days, 6.0 left before Thu 10 Dec</div>
+      <div class="ev"><span>status=To do</span><span>points=8.0</span><span>due=2026-12-10</span><span>days_left=6.0</span><span>logged_h=0.0</span><span>estimate_h=36.0</span><span>needed_days=6.0</span><span>due_date=Thu 10 Dec</span><span>rules=R-DUE</span></div></div>
+    <div><div class="k faint" style="font:600 10px var(--sans);letter-spacing:.09em;text-transform:uppercase">Risk model · 68%</div><div class="cb"><span class="cb-l">work left vs days left</span><span class="cb-b" style="width:150px;background:#C2412D"></span><span class="cb-v">+0.42</span></div><div class="cb"><span class="cb-l">estimate</span><span class="cb-b" style="width:91px;background:#2E7D5B"></span><span class="cb-v">-0.26</span></div><div class="cb"><span class="cb-l">time logged vs estimate</span><span class="cb-b" style="width:24px;background:#C2412D"></span><span class="cb-v">+0.07</span></div></div>
+  </div>
+</section>
+
+<!-- ======================= ACTIONS ======================= -->
+<section class="view" id="v-actions">
+  <h2 class="sec-title">Actions · owner and deadline for every finding</h2>
+  <div class="card"><ul class="acts">
+    <li><div class="when today">Today<small>12:00</small></div>
+      <div><div class="tx">Re-plan BFS-166: overdue since Fri 27 Nov. Chloe Nguyen to confirm a realistic finish date and tell stakeholders today.</div><div class="ow"><b>Grace O&#39;Neill</b> · delivery lead · BusinessesForSaleWeekly · <span class="mono">PB-08 → F-1c6dbdf9</span></div></div></li>
+    <li><div class="when today">Today<small>12:00</small></div>
+      <div><div class="tx">Rebalance Zara Ahmed: 4 items in progress (limit 3). Hand BITE#199 to a teammate with capacity.</div><div class="ow"><b>Marco Rossi</b> · delivery lead · BiteBuys · <span class="mono">PB-14 → F-37e0bd81</span></div></div></li>
+    <li><div class="when today">Today<small>12:00</small></div>
+      <div><div class="tx">15-minute swarm on BFS-172 with Ben Carter: no activity for 1.8 days. Re-plan or hand over today.</div><div class="ow"><b>Grace O&#39;Neill</b> · delivery lead · BusinessesForSaleWeekly · <span class="mono">PB-02 → F-ea553797</span></div></div></li>
+    <li><div class="when today">Today<small>15:00</small></div>
+      <div><div class="tx">Unblock AAW-190: chase VEND-27 with its owner and agree an unblock date; escalate if no date by Thu 3 Dec 15:00.</div><div class="ow"><b>Priya Raman</b> · delivery lead · AutoAuctionsWeekly · <span class="mono">PB-01 → F-61d41ad1</span></div></div></li>
+    <li><div class="when today">Today<small>17:00</small></div>
+      <div><div class="tx">BFS-173 needs about 6 days but 6 remain before Thu 10 Dec: start it now with a pair, or move the due date.</div><div class="ow"><b>Daniel Kovac</b> · product owner · BusinessesForSaleWeekly · <span class="mono">PB-04 → F-f2b8f3e6</span></div></div></li>
+    <li><div class="when ">Fri 4 Dec<small>12:00</small></div>
+      <div><div class="tx">Hold a scope call for BFS Sprint 8: drop or defer about 17 pts (BFS-173, BFS-181, BFS-179) to restore an 80% on-time chance.</div><div class="ow"><b>Daniel Kovac</b> · product owner · BusinessesForSaleWeekly · <span class="mono">PB-10 → F-99a0149b</span></div></div></li>
+    <li><div class="when ">Fri 4 Dec<small>12:00</small></div>
+      <div><div class="tx">Freeze BITE Sprint 8 scope: 11 pts were added after day 1. Swap out equal points or move BITE#199, BITE#200 to the next sprint.</div><div class="ow"><b>Emily Tran</b> · product owner · BiteBuys · <span class="mono">PB-11 → F-4cb644a2</span></div></div></li>
+    <li><div class="when ">Wed 9 Dec<small>12:00</small></div>
+      <div><div class="tx">BFS Sprint 8 is committed at 45 pts against a 3-sprint average of 34: plan the next sprint at or below 34 pts.</div><div class="ow"><b>Daniel Kovac</b> · product owner · BusinessesForSaleWeekly · <span class="mono">PB-13 → F-b7586135</span></div></div></li>
+    <li><div class="when ">Wed 9 Dec<small>16:00</small></div>
+      <div><div class="tx">Velocity has fallen 22% over 3 sprints. Review capacity, interruptions and on-call load at Friday&#39;s retro.</div><div class="ow"><b>Ruth Okafor</b> · engineering manager · BusinessesForSaleWeekly · <span class="mono">PB-12 → F-b7a5695f</span></div></div></li>
+  </ul></div>
+</section>
+
+<!-- ======================= AUDIT ======================= -->
+<section class="view" id="v-audit">
+  <div class="hd" style="display:flex;justify-content:space-between;align-items:baseline"><h2 class="sec-title">Audit trail · run r-20261203-0700-323e</h2>
+    <span class="faint" style="font-size:12px">append-only · SHA-256 hash chain · verify with <span class="mono">insight audit verify</span> or <span class="mono">GET /audit/verify</span></span></div>
+  <div class="audit-grid" style="grid-template-columns:1fr 1.12fr">
+    <div>
+    <div class="card"><h2>Inputs <small>raw API snapshots, archived by SHA-256</small></h2>
+      <table class="kv" style="margin-top:8px"><tr><td>jira-cloud <span class="faint">· fixture, 6 requests</span></td><td><span class="mono">971e4f9c27ff…</span> <span class="faint" style="font-size:11.5px">· 175 issues, 726 events</span></td></tr><tr><td>gitlab-bitebuys <span class="faint">· fixture, 310 requests</span></td><td><span class="mono">e26829e13847…</span> <span class="faint" style="font-size:11.5px">· 102 issues, 634 events</span></td></tr><tr><td>gitlab-rlw <span class="faint">· fixture, 201 requests</span></td><td><span class="mono">a1d21b9dc05a…</span> <span class="faint" style="font-size:11.5px">· 66 issues, 443 events</span></td></tr><tr><td>timesheets <span class="faint">· file, 1 request</span></td><td><span class="mono">c353f9d58ebb…</span> <span class="faint" style="font-size:11.5px">· 617 time entries</span></td></tr></table>
+    </div>
+    <div class="card" style="margin-top:16px"><h2>Data quality <small>fixes are explicit and logged, never silent</small></h2>
+      <table class="kv" style="margin-top:6px"><tr><td>story points present</td><td><span class="warn">fixed</span> · 1 <span class="faint">missing story points / weight set to the team median</span></td></tr><tr><td>estimate present</td><td><span class="ok">pass</span> <span class="faint"></span></td></tr><tr><td>worklogs matched</td><td><span class="warn">warn</span> · 1 <span class="faint">time entries that match no issue were excluded</span></td></tr><tr><td>worklog hours valid</td><td><span class="ok">pass</span> <span class="faint"></span></td></tr><tr><td>status mapped</td><td><span class="ok">pass</span> <span class="faint"></span></td></tr><tr><td>issue keys unique</td><td><span class="ok">pass</span> <span class="faint"></span></td></tr></table>
+    </div>
+    <div class="card" style="margin-top:16px"><h2>Hash chain <small>3 earlier records · this run is appended after its outputs are hashed</small></h2>
+      <table class="kv" style="margin-top:6px">
+<tr><td><b>#1</b> · Mon 30 Nov 07:00 · weekly</td><td class="mono">7bc574433bccfd75… <span class="faint">← 00000000…</span></td></tr><tr><td><b>#2</b> · Tue 1 Dec 07:00 · daily</td><td class="mono">c6790028a486b33f… <span class="faint">← 7bc57443…</span></td></tr><tr><td><b>#3</b> · Wed 2 Dec 07:00 · daily</td><td class="mono">99f4e4286ab54749… <span class="faint">← c6790028…</span></td></tr>      <tr><td><b>#4</b> · Thu 3 Dec 07:00 · daily <span class="pill on_track" style="margin-left:4px"><i></i>this run</span></td><td class="mono"><span class="faint">← 99f4e428…</span></td></tr>
+      </table>
+    </div>
+    </div>
+    <div>
+    <div class="card"><h2>Reasoning record <small>BFS-166 · as written to audit.jsonl</small></h2>
+      <pre class="code" style="margin-top:8px;max-height:none;font-size:12px;line-height:1.62">{
+  &#34;finding_id&#34;: &#34;F-1c6dbdf9&#34;,
+  &#34;kind&#34;: &#34;overdue&#34;,
+  &#34;key&#34;: &#34;BFS-166&#34;,
+  &#34;severity&#34;: &#34;critical&#34;,
+  &#34;confidence&#34;: 0.97,
+  &#34;rules&#34;: [&#34;R-OVERDUE&#34;],
+  &#34;evidence&#34;: {
+    &#34;status&#34;: &#34;In progress&#34;,
+    &#34;points&#34;: 8.0,
+    &#34;due&#34;: &#34;2026-11-27&#34;,
+    &#34;days_left&#34;: 0.0,
+    &#34;logged_h&#34;: 57.5,
+    &#34;estimate_h&#34;: 41.0,
+    &#34;overdue_days&#34;: 3.0,
+    &#34;due_date&#34;: &#34;Fri 27 Nov&#34;
+  },
+  &#34;model_probability&#34;: 0.985,
+  &#34;feature_contributions&#34;: [
+    {&#34;label&#34;: &#34;work left vs days left&#34;, &#34;value&#34;: 1.45, &#34;contribution&#34;: 0.789},
+    {&#34;label&#34;: &#34;time logged vs estimate&#34;, &#34;value&#34;: 1.4, &#34;contribution&#34;: 0.04},
+    {&#34;label&#34;: &#34;estimate&#34;, &#34;value&#34;: 41.0, &#34;contribution&#34;: 0.036}
+  ],
+  &#34;action_id&#34;: &#34;A-1c6dbdf9&#34;
+}</pre></div>
+    <div class="card" style="margin-top:16px"><h2>Model card <small>retrained every run on closed sprints only</small></h2>
+      <table class="kv" style="margin-top:6px"><tr><td>Model</td><td>gradient boosting · <span class="mono">gbm-e31f5c4448</span></td></tr><tr><td>Training rows</td><td>1852 daily snapshots (late share 39%)</td></tr>
+<tr><td>Holdout: latest closed sprint</td><td>AUC 0.733 · precision 0.926 · recall 0.394</td></tr>        <tr><td>Config · playbook</td><td class="mono">4ad018d066e3… · v1.4 d40c97ce36…</td></tr></table>
+    </div>
+    </div>
+  </div>
+</section>
+</main>
+<script>
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+t.dataset.v));});
+document.querySelectorAll('.tc').forEach(c=>c.onclick=()=>{const i=c.dataset.team;document.querySelectorAll('.tc').forEach(x=>x.classList.toggle('sel',x===c));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.dataset.panel===i));});
+document.querySelectorAll('tr.go').forEach(r=>r.onclick=()=>{document.querySelector('.tab[data-v="findings"]').click();
+  const c=document.getElementById(r.dataset.f);if(c){document.querySelectorAll('.fcard').forEach(x=>x.classList.remove('hit'));c.classList.add('hit');c.scrollIntoView({block:'center'});}});
+const q=new URLSearchParams(location.search);if(q.get('view')){const t=document.querySelector('.tab[data-v="'+q.get('view')+'"]');t&&t.click();}
+if(q.get('team')){const c=document.querySelector('.tc[data-team="'+q.get('team')+'"]');c&&c.click();}
+</script>
+</body>
+</html>

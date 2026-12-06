@@ -1,0 +1,96 @@
+# Rule-based playbook: every finding kind maps to one concrete next step with an owner and a deadline.
+# Placeholders are filled only with computed facts from the finding's evidence.
+# owner: a team role (delivery_lead | product_owner | engineering_manager) or "assignee".
+# due:   business days after the run, plus a cut-off time.
+version: "1.4"
+rules:
+  - id: PB-01
+    when: {kind: blocked}
+    action: "Unblock {key}: chase {blocker} with its owner and agree an unblock date; escalate if no date by {due}."
+    owner: delivery_lead
+    due: {bdays: 0, time: "15:00"}
+    priority: 1
+
+  - id: PB-02
+    when: {kind: stale}
+    action: "15-minute swarm on {key} with {assignee}: no activity for {stale_days} days. Re-plan or hand over today."
+    owner: delivery_lead
+    due: {bdays: 0, time: "12:00"}
+    priority: 2
+
+  - id: PB-03
+    when: {kind: overrun}
+    action: "Re-estimate {key} ({logged_h}h logged vs {estimate_h}h estimated) and agree a cut line with {product_owner}."
+    owner: assignee
+    due: {bdays: 1, time: "10:00"}
+    priority: 2
+
+  - id: PB-04
+    when: {kind: due_risk}
+    action: "{key} needs about {needed_days} days but {days_left} remain before {due_date}: start it now with a pair, or move the due date."
+    owner: product_owner
+    due: {bdays: 0, time: "17:00"}
+    priority: 2
+
+  - id: PB-05
+    when: {kind: review_wait}
+    action: "Assign a second reviewer to {key} (waiting {review_days} days) and hold the 24-hour review SLA."
+    owner: delivery_lead
+    due: {bdays: 0, time: "12:00"}
+    priority: 3
+
+  - id: PB-06
+    when: {kind: reopened}
+    action: "Root-cause the QA failure on {key} with QA and {assignee}; add the missing test before re-review."
+    owner: assignee
+    due: {bdays: 1, time: "12:00"}
+    priority: 3
+
+  - id: PB-08
+    when: {kind: overdue}
+    action: "Re-plan {key}: overdue since {due_date}. {assignee} to confirm a realistic finish date and tell stakeholders today."
+    owner: delivery_lead
+    due: {bdays: 0, time: "12:00"}
+    priority: 1
+
+  - id: PB-07
+    when: {kind: model_risk}
+    action: "Check {key} at stand-up: the risk model scores it {probability} likely to slip ({top_factor})."
+    owner: delivery_lead
+    due: {bdays: 0, time: "10:00"}
+    priority: 4
+
+  - id: PB-10
+    when: {kind: forecast}
+    action: "Hold a scope call for {sprint}: drop or defer about {cut_points} pts ({cut_keys}) to restore an {target}% on-time chance."
+    owner: product_owner
+    due: {bdays: 1, time: "12:00"}
+    priority: 1
+
+  - id: PB-11
+    when: {kind: scope_creep}
+    action: "Freeze {sprint} scope: {added_points} pts were added after day 1. Swap out equal points or move {added_keys} to the next sprint."
+    owner: product_owner
+    due: {bdays: 1, time: "12:00"}
+    priority: 2
+
+  - id: PB-12
+    when: {kind: velocity_trend}
+    action: "Velocity has fallen {drop_pct}% over {window} sprints. Review capacity, interruptions and on-call load at Friday's retro."
+    owner: engineering_manager
+    due: {bdays: 4, time: "16:00"}
+    priority: 3
+
+  - id: PB-13
+    when: {kind: overcommit}
+    action: "{sprint} is committed at {committed} pts against a 3-sprint average of {avg_velocity}: plan the next sprint at or below {avg_velocity} pts."
+    owner: product_owner
+    due: {bdays: 4, time: "12:00"}
+    priority: 3
+
+  - id: PB-14
+    when: {kind: wip}
+    action: "Rebalance {person}: {wip} items in progress (limit {limit}). Hand {handover_key} to a teammate with capacity."
+    owner: delivery_lead
+    due: {bdays: 0, time: "12:00"}
+    priority: 2

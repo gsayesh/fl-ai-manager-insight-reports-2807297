@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Delivery Insight Report · {{ r.as_of|day }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+{% include "_base.css.j2" %}
+@page{size:A4;margin:0}
+html,body{background:#fff;width:210mm}
+body{font-size:9.6pt}
+.page{width:210mm;height:297mm;padding:13mm 14mm 11mm;position:relative;overflow:hidden;page-break-after:always;background:#fff}
+.page:last-child{page-break-after:auto}
+.mast{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:5px}
+.mast .t{font:600 25pt/1 var(--serif);letter-spacing:-.01em}
+.mast .t em{font-style:italic;font-weight:400;color:var(--ink2)}
+.mast .m{text-align:right;font:500 8pt var(--sans);color:var(--ink2);line-height:1.5}
+.rule2{border-top:2.2pt solid var(--ink);border-bottom:.6pt solid var(--ink);height:3.6pt;margin:2px 0 3px}
+.dateline{display:flex;justify-content:space-between;font:600 7.4pt var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);padding:3px 0 9px;border-bottom:.6pt solid var(--rule)}
+.dateline .demo{color:var(--amber)}
+h1{font:500 19.5pt/1.16 var(--serif);letter-spacing:-.01em;margin:12px 0 6px}
+.lede{font:400 10.6pt/1.48 var(--serif);color:#2E3545;columns:2;column-gap:7mm;margin-bottom:10px}
+h2{font:600 7.6pt var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--ink);border-top:1.2pt solid var(--ink);padding-top:5px;margin:12px 0 6px;display:flex;justify-content:space-between}
+h2 span{color:var(--ink3);font-weight:500;letter-spacing:.04em;text-transform:none}
+table{width:100%;border-collapse:collapse}
+th{font:600 6.8pt var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--ink3);text-align:left;padding:3px 6px 4px 0;border-bottom:.6pt solid var(--rule)}
+td{padding:5px 6px 5px 0;border-bottom:.5pt solid var(--rule2);vertical-align:top;font-size:8.6pt}
+td.n{text-align:right;font-weight:600;white-space:nowrap}
+.pill{font-size:6.6pt;padding:2px 6px} .sev{font-size:6.4pt;min-width:44px;padding:2px 4px}
+.big{font:600 12.5pt var(--sans);letter-spacing:-.02em}
+.ref{font:500 7.8pt var(--mono);color:var(--accent)}
+.two{display:grid;grid-template-columns:1.32fr 1fr;gap:7mm}
+.figure{border:.6pt solid var(--rule);border-radius:4px;padding:6px 8px 2px}
+.figure .cap{font:500 7.6pt var(--sans);color:var(--ink2);display:flex;justify-content:space-between;margin-bottom:2px}
+.figure .cap b{color:var(--ink);font-weight:600}
+.chart .ax{font-size:8.6px}
+ol.dec{list-style:none;counter-reset:d}
+ol.dec li{counter-increment:d;display:grid;grid-template-columns:16px 1fr;gap:6px;padding:5px 0;border-bottom:.5pt solid var(--rule2);font-size:8.5pt;line-height:1.36}
+ol.dec li:before{content:counter(d);font:600 8pt var(--sans);color:#fff;background:var(--ink);width:15px;height:15px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px}
+ol.dec .ow{color:var(--ink2);font-size:7.8pt;margin-top:1px} ol.dec .ow b{color:var(--ink)}
+.minis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4mm}
+.mini svg{width:100%;height:auto;display:block}
+.mini{border:.6pt solid var(--rule);border-radius:4px;padding:5px 7px 3px}
+.mini .h{display:flex;justify-content:space-between;align-items:center;font:600 8pt var(--sans)}
+.mini .p{font:600 14pt var(--sans);letter-spacing:-.02em;margin-top:2px}
+.mini .s{font-size:7.4pt;color:var(--ink2)}
+.foot{position:absolute;left:14mm;right:14mm;bottom:7mm;display:flex;justify-content:space-between;font:500 7pt var(--sans);color:var(--ink3);border-top:.5pt solid var(--rule);padding-top:4px}
+.kv td{font-size:8pt;padding:3px 6px 3px 0} .kv td:first-child{color:var(--ink2);width:34%}
+.note{font:italic 400 8.4pt/1.45 var(--serif);color:var(--ink2)}
+.p2 td{padding:3.5px 6px 3.5px 0;font-size:8.2pt;line-height:1.32}
+.p2 .acts2 td{font-size:7.9pt;padding:3px 6px 3px 0}
+.p2 h2{margin:8px 0 3px}
+.prov td{font-size:7.8pt;padding:2.5px 6px 2.5px 0} .prov td:first-child{width:24mm;color:var(--ink2);white-space:nowrap}
+.p2 .mast .t{font-size:14pt}
+</style>
+</head>
+<body>
+<!-- ============================== PAGE 1 ============================== -->
+<section class="page">
+  <div class="mast">
+    <div class="t">Delivery Insight <em>Weekly</em></div>
+    <div class="m">{{ r.portfolio.projects }} products · {{ r.portfolio.issues_in_history|num }} issues analysed<br>Run <span class="mono" style="font-size:7.4pt">{{ r.run_id }}</span></div>
+  </div>
+  <div class="rule2"></div>
+  <div class="dateline"><span>{{ r.as_of|longdate }} · Week {{ week }} · {{ r.as_of|hm }} AEDT</span><span>{% if r.demo_data %}<span class="demo">Demo data · </span>{% endif %}Leadership edition</span></div>
+
+  <h1>{{ r.narrative.headline }}</h1>
+  <p class="lede">{{ r.narrative.lede }}</p>
+
+  <h2>Portfolio at a glance <span>Monte Carlo, 10,000 runs per sprint</span></h2>
+  <table>
+    <tr><th style="width:44mm">Product</th><th style="width:21mm">Status</th><th style="width:15mm">Sprint</th><th style="width:19mm;text-align:right">On time</th><th style="width:13mm;text-align:right">Left</th><th style="width:19mm">P50 finish</th><th style="width:16mm;text-align:right">Velocity</th><th>Biggest risk</th></tr>
+    {% for t in teams %}
+    {% set tf = r.findings|selectattr('team','equalto',t.team)|list %}
+    <tr><td><b>{{ t.team }}</b><div class="faint" style="font-size:7.4pt">{{ 'Jira' if t.sprint_id.startswith('jira') else 'GitLab' }} · {{ short[t.team] }}</div></td>
+      <td style="white-space:nowrap"><span class="pill {{ t.status }}"><i></i>{{ {'at_risk':'At risk','watch':'Watch','on_track':'On track'}[t.status] }}</span></td>
+      <td style="white-space:nowrap">S{{ t.sprint.split()[-1] }}<div class="faint" style="font-size:7.4pt">day {{ t.day }}/{{ t.days_total }}</div></td>
+      <td class="n"><span class="big c-{{ t.status }}">{{ t.forecast.p_on_time|pct }}</span></td>
+      <td class="n">{{ t.remaining|int }}<span class="faint" style="font-weight:400">/{{ t.scope|int }}</span></td>
+      <td style="white-space:nowrap">{{ t.forecast.finish_p50_date|day }}</td>
+      <td class="n {{ 'c-at_risk' if t.velocity.slope_pct < -0.03 else '' }}">{{ '%+.1f'|format(t.velocity.slope_pct * 100) }}%</td>
+      <td style="font-size:7.9pt;color:var(--ink2);line-height:1.35">{{ (tf|rejectattr('kind','equalto','forecast')|first).headline if tf|rejectattr('kind','equalto','forecast')|list else '—' }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <div class="two" style="margin-top:4px">
+    <div>
+      <h2>Focus · {{ focus.team }} <span>{{ focus.sprint }}</span></h2>
+      <div class="figure">
+        <div class="cap"><span><b>{{ focus.remaining|int }} pts</b> left of {{ focus.scope|int }} · burning <b>{{ focus.burn_actual }}</b>/day, needs <b>{{ focus.burn_needed }}</b></span><span>P85 finish <b>{{ focus.forecast.finish_p85_date|day }}</b></span></div>
+        {{ burndown(focus, 400, 172)|safe }}
+      </div>
+      <p class="note" style="margin-top:5px">Solid line: points remaining. Shaded cone: 80 % of 10,000 simulated finishes, resampling each remaining day's throughput from the same day of the last {{ focus.forecast.history_sprints }} sprints.</p>
+    </div>
+    <div>
+      <h2>Decisions this week <span>owner · deadline</span></h2>
+      <ol class="dec">
+        {% for a in r.actions[:4] %}
+        <li><div><div>{{ a.text }}</div><div class="ow"><b>{{ a.owner }}</b> · {{ a.owner_role }} · due {{ a.due_label }}</div></div></li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+
+  <h2 style="margin-top:10px">All four sprints <span>remaining points · forecast cone</span></h2>
+  <div class="minis">
+    {% for t in teams %}
+    <div class="mini"><div class="h"><span>{{ short[t.team] }} · S{{ t.sprint.split()[-1] }}</span><span class="pill {{ t.status }}" style="font-size:6pt;white-space:nowrap"><i></i>{{ {'at_risk':'At risk','watch':'Watch','on_track':'On track'}[t.status] }}</span></div>
+      <div class="p c-{{ t.status }}">{{ t.forecast.p_on_time|pct }} <span class="s">on time · {{ t.remaining|int }} pts left</span></div>
+      {{ burndown(t, 150, 50, True)|safe }}</div>
+    {% endfor %}
+  </div>
+  <div class="foot"><span>Insight Engine {{ r.engine_version }} · report schema {{ r.schema }} · playbook v{{ r.playbook.version }}</span><span>Page 1 of 2</span></div>
+</section>
+
+<!-- ============================== PAGE 2 ============================== -->
+<section class="page p2">
+  <div class="mast" style="padding-bottom:3px">
+    <div class="t" style="font-size:15pt">Delivery Insight <em>Weekly</em> · Evidence</div>
+    <div class="m">{{ r.as_of|longdate }}</div>
+  </div>
+  <div class="rule2"></div>
+
+  <h2>Flagged delays <span>{{ issue_findings|length }} items · each traced to rules, evidence and model contributions</span></h2>
+  <table>
+    <tr><th style="width:52px">Severity</th><th style="width:238px">Item</th><th>Why it was flagged</th><th style="width:58px">Due</th><th style="width:38px;text-align:right">Conf.</th><th style="width:42px;text-align:right">Model</th></tr>
+    {% for f in issue_findings %}
+    <tr><td><span class="sev {{ f.severity }}">{{ f.severity }}</span></td>
+      <td><b style="font-size:8.4pt">{{ f.title }}</b><div><span class="ref">{{ f.ref }}</span> <span class="faint" style="font-size:7.4pt">· {{ f.assignee }}</span></div></td>
+      <td style="color:var(--ink2)">{{ f.headline }}{% if f.signals|length > 1 %} <span class="faint">(+{{ f.signals|length - 1 }} signal{{ 's' if f.signals|length > 2 }})</span>{% endif %}</td>
+      <td style="white-space:nowrap">{{ f.due|day }}</td><td class="n">{{ f.confidence|pct }}</td>
+      <td class="n" style="font-weight:500">{{ f.model.probability|pct }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <h2>Sprint and team signals <span>statistics</span></h2>
+  <table>
+    {% for f in r.findings if f.level != 'issue' %}
+    <tr><td style="width:52px"><span class="sev {{ f.severity }}">{{ f.severity }}</span></td><td style="width:150px"><b>{{ f.team }}</b></td><td style="color:var(--ink2)">{{ f.headline }}</td><td class="n" style="width:40px">{{ f.confidence|pct }}</td></tr>
+    {% endfor %}
+  </table>
+
+  <h2>Further actions <span>{{ r.actions|length - 4 }} more · playbook v{{ r.playbook.version }}</span></h2>
+  <table class="acts2">
+    {% for a in r.actions[4:] %}
+    <tr><td style="width:25mm;white-space:nowrap"><b>{{ a.due_label }}</b></td><td>{{ a.text }} <span class="faint">— {{ a.owner }}</span></td></tr>
+    {% endfor %}
+  </table>
+
+  <h2>How this report was made <span>inputs · model · data quality</span></h2>
+  <table class="prov">
+    <tr><td>Inputs</td><td>{% for s in r.sources %}{{ s.source }} <span class="mono" style="font-size:6.6pt;color:var(--ink3)">{{ s.sha256[:10] }}</span> ({{ s.rows.issues or s.rows.worklogs }} {{ 'issues' if s.rows.issues else 'time entries' }}){{ ' · ' if not loop.last }}{% endfor %}</td></tr>
+    <tr><td>Risk model</td><td>Gradient boosting · {{ r.model.training_rows }} training rows from closed sprints · holdout AUC {{ r.model.holdout_latest_sprint.auc if r.model.holdout_latest_sprint else '–' }} · {{ r.model.version }}</td></tr>
+    <tr><td>Data quality</td><td>{% set fx = r.data_quality|rejectattr('status','equalto','pass')|list %}{{ r.data_quality|length - fx|length }} checks passed{% for q in fx %} · {{ q.check|replace('_',' ') }}: {{ q.count }} {{ 'fixed' if q.status == 'fixed' else 'warning' }}{% endfor %} · full trace in audit.jsonl</td></tr>
+  </table>
+  <div class="foot"><span>Generated automatically {{ r.generated_at[:16]|replace('T',' ') }} · narrative: {{ r.narrative.mode }} · config {{ r.config_sha256[:12] }}</span><span>Page 2 of 2</span></div>
+</section>
+</body>
+</html>
